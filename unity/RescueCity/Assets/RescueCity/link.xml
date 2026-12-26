@@ -1,6 +1,7 @@
 <!-- Installers are created via reflection; keep every Rescue City assembly intact under IL2CPP.
      Streams: add your assembly name here when you create a new asmdef. -->
 <linker>
+  <assembly fullname="RescueCity.Audio" preserve="all" />
   <assembly fullname="RescueCity.Bootstrap" preserve="all" />
   <assembly fullname="RescueCity.CityWorld" preserve="all" />
   <assembly fullname="RescueCity.Contracts" preserve="all" />
