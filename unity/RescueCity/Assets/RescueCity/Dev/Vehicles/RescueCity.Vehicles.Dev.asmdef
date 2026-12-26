@@ -1,0 +1,21 @@
+{
+    "name": "RescueCity.Vehicles.Dev",
+    "rootNamespace": "RescueCity.Vehicles.Dev",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts",
+        "RescueCity.Vehicles",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_EDITOR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
