@@ -21,6 +21,16 @@ namespace RescueCity.CityWorld
         [Tooltip("Ask the PrefabCatalog for buildings/props first; empty slots fall back to procedural placeholders.")]
         public bool useCatalog = true;
         public PrefabCatalog catalog;
+        [Tooltip("Catalog slots that are ignored in favour of the procedural version (visual review: these looked worse, " +
+                 "did not match the data, e.g. single-colour containers, a construction crane in the harbour, or lose features " +
+                 "such as night glow on lamps).")]
+        public string[] proceduralKeys = DefaultProceduralKeys;
+
+        public static readonly string[] DefaultProceduralKeys =
+        {
+            CatalogKeys.BuildingTower, CatalogKeys.BuildingOffice, CatalogKeys.PropContainer, CatalogKeys.PropCrane,
+            CatalogKeys.PropPlayground, CatalogKeys.PropFountain, CatalogKeys.PropLamp, CatalogKeys.PropTrafficLight,
+        };
         [Tooltip("Compress generated textures (DXT). Slower build, much less memory.")]
         public bool compressTextures = true;
         [Tooltip("Keep CPU copies of textures (editor baking saves them as assets).")]
@@ -85,6 +95,16 @@ namespace RescueCity.CityWorld
             public readonly Palette palette = new Palette();
             public readonly MaterialFactory mf = new MaterialFactory();
             public PrefabCatalog catalog;
+        [Tooltip("Catalog slots that are ignored in favour of the procedural version (visual review: these looked worse, " +
+                 "did not match the data, e.g. single-colour containers, a construction crane in the harbour, or lose features " +
+                 "such as night glow on lamps).")]
+        public string[] proceduralKeys = DefaultProceduralKeys;
+
+        public static readonly string[] DefaultProceduralKeys =
+        {
+            CatalogKeys.BuildingTower, CatalogKeys.BuildingOffice, CatalogKeys.PropContainer, CatalogKeys.PropCrane,
+            CatalogKeys.PropPlayground, CatalogKeys.PropFountain, CatalogKeys.PropLamp, CatalogKeys.PropTrafficLight,
+        };
 
             // Per-chunk accumulators.
             public readonly MeshAccumulator[,] ground, buildings, groundCol;
@@ -142,7 +162,7 @@ namespace RescueCity.CityWorld
                 return t;
             }
 
-            public bool HasCatalog(string key) => catalog && catalog.Has(key);
+            public bool HasCatalog(string key) => catalog && catalog.Has(key) && System.Array.IndexOf(opt.proceduralKeys ?? System.Array.Empty<string>(), key) < 0;
 
             public CityTextureLibrary tex;
 
@@ -257,13 +277,13 @@ namespace RescueCity.CityWorld
             vis.sea = ctx.sea;
             vis.pond = ctx.pond;
             vis.lampPositions = ctx.lampLights.ToArray();
-            vis.ownedMeshes = res.meshes;
-            vis.ownedMaterials = ctx.mf.Created;
-            vis.ownedTextures = res.textures;
+            // Only objects this build created; catalog prefab meshes/materials are shared assets and must never be destroyed.
+            vis.ownedMeshes = new List<Mesh>(res.meshes);
+            vis.ownedMaterials = new List<Material>(ctx.mf.Created);
+            vis.ownedTextures = new List<Texture2D>(res.textures);
             vis.propDistanceScale = ctx.opt.propDistanceScale;
             vis.citySeed = ctx.city.seed;
-            foreach (var b in vis.batches)
-                if (b.mesh && !res.meshes.Contains(b.mesh)) res.meshes.Add(b.mesh);
+
             vis.SetNight(0f);
             vis.SetSignals(SignalColor.Green, SignalColor.Red);
             res.visuals = vis;

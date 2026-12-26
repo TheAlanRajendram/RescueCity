@@ -101,4 +101,32 @@ namespace RescueCity.CityWorld
         /// <summary>Which axis a signal approach belongs to: traffic moving along z is North-South.</summary>
         public static bool IsNorthSouthApproach(float fx, float fz) => Math.Abs(fz) > Math.Abs(fx);
     }
+
+    /// <summary>Rules for placing catalog art on generated lots without distorting it.</summary>
+    public static class CatalogFit
+    {
+        /// <summary>Allowed range of the uniform scale applied to a prefab.</summary>
+        public const float MinUniform = 0.85f, MaxUniform = 1.25f;
+        /// <summary>Maximum extra non-uniform stretch per horizontal axis on top of the uniform scale.</summary>
+        public const float MaxStretch = 0.15f;
+
+        /// <summary>
+        /// Scale that makes a prefab footprint (px, pz) fill a lot (w, d): uniform part within [0.85, 1.25] and at most 15%
+        /// extra stretch per horizontal axis; height follows the uniform part. Returns false if the lot can't be filled reasonably.
+        /// </summary>
+        public static bool TryFit(float px, float pz, float w, float d, out UnityEngine.Vector3 scale, out float error)
+        {
+            scale = UnityEngine.Vector3.one;
+            error = float.MaxValue;
+            if (px <= 0.01f || pz <= 0.01f) return false;
+            float sx = w / px, sz = d / pz;
+            float s = (float)Math.Sqrt(sx * sz);
+            if (s < MinUniform || s > MaxUniform) return false;
+            float rx = sx / s, rz = sz / s;
+            if (Math.Abs(rx - 1f) > MaxStretch || Math.Abs(rz - 1f) > MaxStretch) return false;
+            scale = new UnityEngine.Vector3(sx, s, sz);
+            error = Math.Abs((float)Math.Log(s)) + Math.Abs(rx - 1f) + Math.Abs(rz - 1f);
+            return true;
+        }
+    }
 }

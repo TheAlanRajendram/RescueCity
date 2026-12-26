@@ -217,6 +217,26 @@ namespace RescueCity.CityWorld
             return variants[Mathf.Abs(variant) % variants.Count];
         }
 
+        /// <summary>Length along x of the first catalog prefab for a key (null when the slot is empty).</summary>
+        static float? CatalogPropLength(Ctx ctx, string key)
+        {
+            var parts = CatalogParts(ctx, key, 0);
+            if (parts == null || parts.Count == 0) return null;
+            float min = float.MaxValue, max = float.MinValue;
+            foreach (var p in parts)
+            {
+                var mb = p.mesh.bounds;
+                for (int i = 0; i < 8; i++)
+                {
+                    var corner = mb.center + Vector3.Scale(mb.extents, new Vector3((i & 1) == 0 ? -1 : 1, (i & 2) == 0 ? -1 : 1, (i & 4) == 0 ? -1 : 1));
+                    float x = p.local.MultiplyPoint3x4(corner).x;
+                    min = Mathf.Min(min, x);
+                    max = Mathf.Max(max, x);
+                }
+            }
+            return max - min;
+        }
+
         /// <summary>Adds an instanced catalog prop; returns false if the slot is empty.</summary>
         static bool AddCatalogProp(Ctx ctx, string key, int variant, Vector3 pos, float yaw, float scale, float maxDist, bool shadows)
         {
@@ -301,7 +321,14 @@ namespace RescueCity.CityWorld
                         for (int s = 0; s < Mathf.Max(1, p.stack); s++)
                         {
                             var cpos = V(p.x, y + s * 2.6f, p.z);
-                            if (AddCatalogProp(ctx, CatalogKeys.PropContainer, p.color + s, cpos, 0f, 1f, 1100f * ds, true)) continue;
+                            // Data containers are 40 ft (12.2 m); a 20 ft catalog box is placed twice end to end.
+                            if (CatalogPropLength(ctx, CatalogKeys.PropContainer) is float clen && clen > 1f)
+                            {
+                                int n = Mathf.Max(1, Mathf.RoundToInt(12.2f / clen));
+                                for (int k = 0; k < n; k++)
+                                    AddCatalogProp(ctx, CatalogKeys.PropContainer, p.color + s + k, cpos + Vector3.right * ((k + 0.5f) * 12.2f / n - 6.1f), 0f, 1f, 1100f * ds, true);
+                                continue;
+                            }
                             ctx.instances.Add(PropMeshes.Container(ctx), ctx.containers[(p.color + s) % ctx.containers.Count], p.x, cpos.y, p.z, 0f, 1f, 1100f * ds, true);
                         }
                         break;
@@ -532,11 +559,8 @@ namespace RescueCity.CityWorld
                     float y = ctx.Ground(px, pz);
                     var pos = V(px, y, pz);
                     int axis = CityLayout.IsNorthSouthApproach(fx, fz) ? 0 : 1;
-                    if (AddCatalogProp(ctx, CatalogKeys.PropTrafficLight, 0, pos, heading, 1f, 450f * ds, true))
-                    {
-                        // Catalog art supplies the pole; still draw our lamps so they follow the signal cycle.
-                    }
-                    else ctx.instances.Add(body, ctx.palInst, px, y, pz, heading, 1f, 450f * ds, true);
+                    // Always procedural: the lamps must be separate meshes that follow the signal cycle.
+                    ctx.instances.Add(body, ctx.palInst, px, y, pz, heading, 1f, 450f * ds, true);
                     for (int k = 0; k < 3; k++) ctx.instances.Add(lamps[k], ctx.signalOff[k], px, y, pz, heading, 1f, 600f * ds, false, axis * 3 + k);
                 }
             }
