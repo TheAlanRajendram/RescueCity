@@ -1,0 +1,44 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Web prototype (also has its own .gitignore)
+node_modules/
+dist/
+dist-*/
+test-results/
+*.log
+
+# Unity (generated / machine-local folders)
+unity/**/[Ll]ibrary/
+unity/**/[Tt]emp/
+unity/**/[Oo]bj/
+unity/**/[Bb]uild/
+unity/**/[Bb]uilds/
+unity/**/[Ll]ogs/
+unity/**/[Uu]ser[Ss]ettings/
+unity/**/[Mm]emoryCaptures/
+unity/**/[Rr]ecordings/
+unity/**/*.csproj
+unity/**/*.sln
+unity/**/*.slnx
+unity/**/*.user
+unity/**/*.userprefs
+unity/**/*.pidb
+unity/**/*.booproj
+unity/**/*.unityproj
+unity/**/*.pdb
+unity/**/*.mdb
+unity/**/*.opendb
+unity/**/*.VC.db
+unity/**/sysinfo.txt
+unity/**/crashlytics-build.properties
+unity/**/[Aa]ssets/[Ss]treamingAssets/aa/
+
+# Large third-party asset packs are re-downloadable; see unity/THIRD_PARTY.md
+unity/**/[Aa]ssets/ThirdParty/**/_Downloads/
