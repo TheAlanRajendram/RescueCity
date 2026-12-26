@@ -18,6 +18,7 @@ namespace RescueCity.Vehicles
         static PhysicsMaterial _physicsMaterial;
         static int _nextSerial;
         int _serial;
+        Vector3 _size, _center;
         static readonly int GroundMask = 1 << Layers.Ground;
 
         [SerializeField] VehicleModel model;
@@ -77,8 +78,8 @@ namespace RescueCity.Vehicles
         public Vector3 Velocity => _rb ? _rb.linearVelocity : Vector3.zero;
         public float ForwardSpeed => Vector3.Dot(Velocity, transform.forward);
         public float SpeedKmh => Mathf.Abs(ForwardSpeed) * 3.6f;
-        public float Length => _spec.length;
-        public float Width => _spec.width;
+        public float Length => _size.z > 0f ? _size.z : _spec.length;
+        public float Width => _size.x > 0f ? _size.x : _spec.width;
 
         public bool SirenOn
         {
@@ -118,7 +119,7 @@ namespace RescueCity.Vehicles
 
         // ------------------------------------------------------------------ setup
 
-        internal void Init(VehicleModel vehicleModel, Color paint, Transform visual, VehicleRig vehicleRig)
+        internal void Init(VehicleModel vehicleModel, Color paint, Transform visual, VehicleRig vehicleRig, Bounds? modelBounds = null)
         {
             model = vehicleModel;
             Paint = paint;
@@ -128,6 +129,18 @@ namespace RescueCity.Vehicles
             _visual = visual;
             rig = vehicleRig;
             gameObject.layer = Layers.Vehicle;
+            // Catalog art may differ from the spec footprint: size the collider (and Length/Width) from the model.
+            if (modelBounds.HasValue && modelBounds.Value.size.x > 0.5f && modelBounds.Value.size.z > 1f && modelBounds.Value.size.y > 0.5f)
+            {
+                var b = modelBounds.Value;
+                _size = new Vector3(Mathf.Min(b.size.x, _spec.width * 1.35f), b.max.y, b.size.z);
+                _center = new Vector3(b.center.x, 0f, b.center.z);
+            }
+            else
+            {
+                _size = new Vector3(_spec.width, _spec.height, _spec.length);
+                _center = Vector3.zero;
+            }
 
             if (!TryGetComponent(out _rb)) _rb = gameObject.AddComponent<Rigidbody>();
             _rb.mass = _spec.mass;
@@ -141,10 +154,10 @@ namespace RescueCity.Vehicles
             _rb.maxDepenetrationVelocity = 6f;
             _rb.centerOfMass = new Vector3(0f, 0.4f, 0f);
 
-            float clearance = Clearance(vehicleModel);
+            float clearance = Mathf.Min(Clearance(vehicleModel), _size.y * 0.25f);
             if (!TryGetComponent(out _box)) _box = gameObject.AddComponent<BoxCollider>();
-            _box.center = new Vector3(0f, clearance + (_spec.height - clearance) / 2f, 0f);
-            _box.size = new Vector3(_spec.width, _spec.height - clearance, _spec.length);
+            _box.center = new Vector3(_center.x, clearance + (_size.y - clearance) / 2f, _center.z);
+            _box.size = new Vector3(_size.x, _size.y - clearance, _size.z);
             _box.sharedMaterial = PhysicsMat;
 
             SetupRig();
@@ -184,15 +197,15 @@ namespace RescueCity.Vehicles
         /// <summary>Driver-seat position along the length (meters from centre), used for exit poses.</summary>
         float SeatZ()
         {
-            float zf = _spec.length / 2f;
+            float zf = _center.z + Length / 2f;
             switch (model)
             {
                 case VehicleModel.Bus: return zf - 1.4f;
                 case VehicleModel.FireTruck: return zf - 1.3f;
                 case VehicleModel.Ambulance:
                 case VehicleModel.Van: return zf - 1.6f;
-                case VehicleModel.Pickup: return 0.4f;
-                default: return 0.1f;
+                case VehicleModel.Pickup: return _center.z + 0.4f;
+                default: return _center.z + 0.1f;
             }
         }
 
@@ -224,15 +237,23 @@ namespace RescueCity.Vehicles
 
         void SetupLights()
         {
-            bool pal = rig.paletteLamps;
-            float baseLevel = pal ? LightLevels.Off : 0f;
-            _head = new LightGroup(rig.headlights, pal ? Color.white : new Color(1f, 0.95f, 0.82f), baseLevel);
-            _brakeLamps = new LightGroup(rig.brakeLights, pal ? Color.white : new Color(1f, 0.05f, 0.04f), baseLevel);
-            _reverse = new LightGroup(rig.reverseLights, Color.white, baseLevel);
-            _red = new LightGroup(rig.sirenRed, pal ? Color.white : new Color(1f, 0.05f, 0.04f), baseLevel);
-            _blue = new LightGroup(rig.sirenBlue, pal ? Color.white : new Color(0.1f, 0.3f, 1f), baseLevel);
-            float off = pal ? LightLevels.Off : 0f;
-            foreach (var g in new[] { _head, _brakeLamps, _reverse, _red, _blue }) g.Set(off);
+            // Generated / procedural lenses use the palette lamp material (white tint, faint base glow); art lamps get colours.
+            var lamp = VehicleMaterials.Lamp;
+            LightGroup Group(List<Renderer> list, Color artTint)
+            {
+                bool pal = list.Count > 0 && list.TrueForAll(r => r && r.sharedMaterial == lamp);
+                var g = new LightGroup(list, pal ? Color.white : artTint, pal ? LightLevels.Off : 0f)
+                {
+                    HideWhenOff = list.Count > 0 && list.TrueForAll(r => r && r.GetComponent<VehicleRigGenerated>()),
+                };
+                g.Set(pal ? LightLevels.Off : 0f);
+                return g;
+            }
+            _head = Group(rig.headlights, new Color(1f, 0.95f, 0.82f));
+            _brakeLamps = Group(rig.brakeLights, new Color(1f, 0.05f, 0.04f));
+            _reverse = Group(rig.reverseLights, Color.white);
+            _red = Group(rig.sirenRed, new Color(1f, 0.05f, 0.04f));
+            _blue = Group(rig.sirenBlue, new Color(0.1f, 0.3f, 1f));
 
             if (!IsService) return;
             var bar = rig.lightbar ? rig.lightbar : rig.body;
@@ -256,7 +277,7 @@ namespace RescueCity.Vehicles
                 l.range = 16f;
                 l.intensity = 6f;
             }
-            _headLight = MakeLight("HeadlightBeam", new Color(1f, 0.94f, 0.82f), rig.body, new Vector3(0f, 1.0f, _spec.length / 2f + 0.2f));
+            _headLight = MakeLight("HeadlightBeam", new Color(1f, 0.94f, 0.82f), rig.body, new Vector3(0f, 1.0f, _center.z + Length / 2f + 0.2f));
             _headLight.transform.localRotation = Quaternion.Euler(6f, 0f, 0f);
             _headLight.type = LightType.Spot;
             _headLight.spotAngle = 80f;
@@ -414,10 +435,10 @@ namespace RescueCity.Vehicles
             HeadlightsOn = HeadlightsOverride ?? (driven && IsDark());
             BrakeLightsOn = driven && ((c.brake > 0.05f && v > -0.3f) || (c.handbrake && Mathf.Abs(v) > 0.5f) || (c.throttle > 0.05f && v < -0.5f));
             ReverseLightsOn = driven && v < -0.4f && c.brake > 0.05f && !c.handbrake;
-            float off = rig.paletteLamps ? LightLevels.Off : 0f;
-            _head.Set(HeadlightsOn ? LightLevels.On : off);
-            _brakeLamps.Set(BrakeLightsOn ? LightLevels.On : HeadlightsOn ? LightLevels.Dim : off);
-            _reverse.Set(ReverseLightsOn ? LightLevels.On : off);
+
+            _head.Set(HeadlightsOn ? LightLevels.On : _head.BaseLevel);
+            _brakeLamps.Set(BrakeLightsOn ? LightLevels.On : HeadlightsOn ? LightLevels.Dim : _brakeLamps.BaseLevel);
+            _reverse.Set(ReverseLightsOn ? LightLevels.On : _reverse.BaseLevel);
             if (_headLight) _headLight.enabled = HeadlightsOn;
         }
 
@@ -431,9 +452,9 @@ namespace RescueCity.Vehicles
             }
             SirenRedLit = red;
             SirenBlueLit = blue;
-            float off = rig && rig.paletteLamps ? LightLevels.Off : 0f;
-            _red?.Set(red ? LightLevels.Siren : off);
-            _blue?.Set(blue ? LightLevels.Siren : off);
+
+            _red?.Set(red ? LightLevels.Siren : _red.BaseLevel);
+            _blue?.Set(blue ? LightLevels.Siren : _blue.BaseLevel);
             if (_redLight) _redLight.enabled = red;
             if (_blueLight) _blueLight.enabled = blue;
         }
@@ -444,15 +465,15 @@ namespace RescueCity.Vehicles
         {
             float side = passengerSide ? 1f : -1f;
             float seat = SeatZ();
-            float hw = _spec.width / 2f, hl = _spec.length / 2f;
+            float hw = Width / 2f, hl = Length / 2f;
             var candidates = new[]
             {
                 new Vector3(side * (hw + 0.85f), 0f, seat),
                 new Vector3(-side * (hw + 0.85f), 0f, seat),
                 new Vector3(side * (hw + 0.85f), 0f, seat - 1.5f),
                 new Vector3(-side * (hw + 0.85f), 0f, seat - 1.5f),
-                new Vector3(0f, 0f, -hl - 1.1f),
-                new Vector3(0f, 0f, hl + 1.1f),
+                new Vector3(0f, 0f, _center.z - hl - 1.1f),
+                new Vector3(0f, 0f, _center.z + hl + 1.1f),
                 new Vector3(side * (hw + 1.8f), 0f, seat),
                 new Vector3(-side * (hw + 1.8f), 0f, seat),
             };

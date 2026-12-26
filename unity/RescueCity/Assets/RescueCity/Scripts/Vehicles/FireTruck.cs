@@ -48,7 +48,7 @@ namespace RescueCity.Vehicles
         public bool LadderDeployed => _pitch > 0.05f || _extend > 0.02f;
 
         /// <summary>Distance from the turntable to the tip at full extension.</summary>
-        public float MaxReach => rig ? rig.ladderBaseLength + rig.ladderFlies.Count * rig.ladderFlyTravel + (rig.ladderFlies.Count > 0 ? 0.6f : 0f) : 22f;
+        public float MaxReach => rig ? rig.ladderBaseLength + rig.ladderFlies.Count * Mathf.Abs(rig.ladderFlyTravel) + (rig.ladderFlies.Count > 0 ? 0.6f : 0f) : 22f;
 
         public Vector3 LadderTip
         {
@@ -56,7 +56,7 @@ namespace RescueCity.Vehicles
             {
                 ApplyLadder();
                 if (rig && rig.ladderTip) return rig.ladderTip.position;
-                if (rig && rig.ladderPivot) return rig.ladderPivot.TransformPoint(0f, 0f, rig.ladderBaseLength);
+                if (rig && rig.ladderPivot) return rig.ladderPivot.TransformPoint(0f, 0f, rig.ladderBaseLength * rig.ladderDirection);
                 return transform.position + Vector3.up * 3f;
             }
         }
@@ -75,7 +75,7 @@ namespace RescueCity.Vehicles
         {
             if (!rig || !rig.ladderPivot) return;
             InitLadder();
-            rig.ladderPivot.localRotation = Quaternion.Euler(-_pitch * Mathf.Rad2Deg, _yaw * Mathf.Rad2Deg, 0f);
+            rig.ladderPivot.localRotation = Quaternion.Euler(-_pitch * Mathf.Rad2Deg * (rig.ladderDirection < 0f ? -1f : 1f), _yaw * Mathf.Rad2Deg, 0f);
             if (rig.ladderFlies.Count > 0)
             {
                 for (int i = 0; i < rig.ladderFlies.Count; i++)

@@ -22,6 +22,7 @@ namespace RescueCity.Vehicles
         }
 
         public bool Empty => _renderers.Count == 0;
+        public float BaseLevel => _baseLevel;
         public float Level => _level;
         public IReadOnlyList<Renderer> Renderers => _renderers;
 
@@ -34,9 +35,13 @@ namespace RescueCity.Vehicles
             foreach (var r in _renderers)
             {
                 if (!r) continue;
+                if (HideWhenOff) r.enabled = level > _baseLevel + 0.01f;
                 if (plain) r.SetPropertyBlock(null);
                 else r.SetPropertyBlock(_mpb);
             }
         }
+
+        /// <summary>Generated lenses on catalog art are only shown while lit (the art paints its own lamps).</summary>
+        public bool HideWhenOff { get; set; }
     }
 }

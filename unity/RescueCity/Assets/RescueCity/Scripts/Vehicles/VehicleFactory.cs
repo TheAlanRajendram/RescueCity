@@ -102,48 +102,101 @@ namespace RescueCity.Vehicles
             Destroy(v.gameObject);
         }
 
-        /// <summary>Creates a vehicle GameObject: catalog art if the slot is filled, otherwise the procedural placeholder.</summary>
+        /// <summary>Creates a vehicle GameObject: catalog art if the slot is filled (and allowed by <see cref="VehicleVisualSettings"/>), otherwise the procedural model.</summary>
         public static Vehicle Create(VehicleModel model, Vector3 position, float heading, Color paint, Transform parent, int variant = 0)
         {
-            var rot = WorldMath.HeadingToRotation(heading);
+            if (VehicleVisualSettings.UseCatalog(model))
+            {
+                Vehicle fromArt = null;
+                try
+                {
+                    fromArt = CreateFromCatalog(model, position, heading, paint, parent, variant);
+                }
+                catch (Exception e)
+                {
+                    Debug.LogWarning($"[Vehicles] Catalog art for {model} could not be used ({e.Message}); using the procedural model.");
+                    fromArt = null;
+                }
+                if (fromArt) return fromArt;
+            }
+            return CreateProcedural(model, position, heading, paint, parent);
+        }
+
+        static GameObject NewRoot(VehicleModel model, Vector3 position, Quaternion rot, Transform parent)
+        {
             var go = new GameObject($"Vehicle_{model}") { layer = Layers.Vehicle };
             go.transform.SetParent(parent, false);
             go.transform.SetPositionAndRotation(position, rot);
+            return go;
+        }
 
-            Transform visual;
-            VehicleRig rig;
-            var art = PrefabCatalog.Instance.Instantiate(VehicleSpecs.CatalogKey(model), position, rot, go.transform, variant);
-            if (art)
+        static Vehicle CreateFromCatalog(VehicleModel model, Vector3 position, float heading, Color paint, Transform parent, int variant)
+        {
+            var rot = WorldMath.HeadingToRotation(heading);
+            var go = NewRoot(model, position, rot, parent);
+            try
             {
+                var art = PrefabCatalog.Instance.Instantiate(VehicleSpecs.CatalogKey(model), position, rot, go.transform, variant);
+                if (!art)
+                {
+                    DestroyNow(go);
+                    return null;
+                }
                 art.name = "Model";
-                visual = art.transform;
-                rig = VehicleRig.AutoMap(art);
+                var bounds = ArtRig.Prepare(art, model, go.transform);
+                var rig = art.GetComponent<VehicleRig>();
                 ApplyArtPaint(art, paint, model);
+                var v = model == VehicleModel.FireTruck ? go.AddComponent<FireTruck>() : go.AddComponent<Vehicle>();
+                v.Init(model, paint, art.transform, rig, bounds);
+                v.Teleport(position, heading);
+                return v;
             }
-            else
+            catch
             {
-                var built = ProceduralVehicles.Build(model, paint, go.transform);
-                visual = built.transform;
-                rig = built.GetComponent<VehicleRig>();
+                DestroyNow(go);
+                throw;
             }
+        }
 
+        static Vehicle CreateProcedural(VehicleModel model, Vector3 position, float heading, Color paint, Transform parent)
+        {
+            var go = NewRoot(model, position, WorldMath.HeadingToRotation(heading), parent);
+            var built = ProceduralVehicles.Build(model, paint, go.transform);
             var v = model == VehicleModel.FireTruck ? go.AddComponent<FireTruck>() : go.AddComponent<Vehicle>();
-            v.Init(model, paint, visual, rig);
+            v.Init(model, paint, built.transform, built.GetComponent<VehicleRig>());
             v.Teleport(position, heading);
             return v;
         }
 
-        /// <summary>Civilian art: materials whose name contains "Paint" are tinted with the requested colour.</summary>
+        static void DestroyNow(GameObject go)
+        {
+            go.SetActive(false);
+            Destroy(go);
+        }
+
+        /// <summary>
+        /// Civilian art: if the main body renderer uses a material whose name contains "Paint", every "Paint" material is
+        /// tinted with the requested colour. Texture-painted bodies keep their own colours (tinting trim only would clash).
+        /// </summary>
         static void ApplyArtPaint(GameObject art, Color paint, VehicleModel model)
         {
             if (VehicleSpecs.IsService(model)) return;
+            Renderer main = null;
+            float best = -1f;
+            foreach (var r in art.GetComponentsInChildren<Renderer>(true))
+            {
+                float vol = r.bounds.size.x * r.bounds.size.y * r.bounds.size.z;
+                if (vol > best) { best = vol; main = r; }
+            }
+            static bool IsPaint(Material m) => m && m.name.IndexOf("Paint", StringComparison.OrdinalIgnoreCase) >= 0;
+            if (!main || !Array.Exists(main.sharedMaterials, IsPaint)) return;
             var mpb = new MaterialPropertyBlock();
             foreach (var r in art.GetComponentsInChildren<Renderer>(true))
             {
                 var mats = r.sharedMaterials;
                 for (int i = 0; i < mats.Length; i++)
                 {
-                    if (!mats[i] || mats[i].name.IndexOf("Paint", StringComparison.OrdinalIgnoreCase) < 0) continue;
+                    if (!IsPaint(mats[i])) continue;
                     r.GetPropertyBlock(mpb, i);
                     mpb.SetColor("_BaseColor", paint);
                     r.SetPropertyBlock(mpb, i);
