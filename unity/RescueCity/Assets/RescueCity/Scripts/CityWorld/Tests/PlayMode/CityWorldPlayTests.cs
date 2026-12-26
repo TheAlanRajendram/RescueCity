@@ -141,6 +141,27 @@ namespace RescueCity.CityWorld.Tests
         }
 
         [UnityTest]
+        public IEnumerator PedestrianNavMesh_SidewalksAndCrosswalksButNotRoads()
+        {
+            float t0 = Time.realtimeSinceStartup;
+            while (!CityNavMesh.Ready && Time.realtimeSinceStartup - t0 < 20f) yield return null;
+            Assert.IsTrue(CityNavMesh.Ready, "navmesh built within 20 s");
+            var nav = _root.GetComponentInChildren<CityNavMesh>();
+            Assert.Less(nav.BuildSeconds, 10f);
+
+            var a = World.City.blocks[CityGen.GRID * 6 + 2];
+            var b = World.City.blocks[CityGen.GRID * 6 + 3];
+            var onWalk = new Vector3(a.x1 - 1.5f, CityLayout.CurbHeight, a.cz + 20f);
+            Assert.IsTrue(UnityEngine.AI.NavMesh.SamplePosition(onWalk, out var hit, 0.5f, UnityEngine.AI.NavMesh.AllAreas), "sidewalk is walkable");
+            var midRoad = new Vector3(CityGen.RoadPos(3) + 3f, 0f, a.cz + 20f);
+            Assert.IsFalse(UnityEngine.AI.NavMesh.SamplePosition(midRoad, out _, 0.5f, UnityEngine.AI.NavMesh.AllAreas), "road between crosswalks is not walkable");
+            var other = new Vector3(b.x0 + 1.5f, CityLayout.CurbHeight, b.cz + 20f);
+            var path = new UnityEngine.AI.NavMeshPath();
+            Assert.IsTrue(UnityEngine.AI.NavMesh.CalculatePath(hit.position, other, UnityEngine.AI.NavMesh.AllAreas, path));
+            Assert.AreEqual(UnityEngine.AI.NavMeshPathStatus.PathComplete, path.status, "can cross the road at a crosswalk");
+        }
+
+        [UnityTest]
         public IEnumerator SetNight_LightsWindowsAndLamps()
         {
             var runtime = _root.GetComponentInChildren<CityWorldRuntime>();

@@ -23,6 +23,8 @@ namespace RescueCity.CityWorld
         public PrefabCatalog catalog;
         [Tooltip("Compress generated textures (DXT). Slower build, much less memory.")]
         public bool compressTextures = true;
+        [Tooltip("Keep CPU copies of textures (editor baking saves them as assets).")]
+        public bool readableTextures;
         [Tooltip("Scale for instanced prop draw distances.")]
         public float propDistanceScale = 1f;
     }
@@ -147,6 +149,7 @@ namespace RescueCity.CityWorld
             public void CreateMaterials()
             {
                 TexPainter.CompressEnabled = opt.compressTextures;
+                TexPainter.KeepReadable = opt.readableTextures;
                 tex = CityTextureLibrary.Generate();
                 result.timings["textures.paint"] = tex.paintMs;
                 result.timings["textures.upload"] = tex.uploadMs;
@@ -258,6 +261,7 @@ namespace RescueCity.CityWorld
             vis.ownedMaterials = ctx.mf.Created;
             vis.ownedTextures = res.textures;
             vis.propDistanceScale = ctx.opt.propDistanceScale;
+            vis.citySeed = ctx.city.seed;
             foreach (var b in vis.batches)
                 if (b.mesh && !res.meshes.Contains(b.mesh)) res.meshes.Add(b.mesh);
             vis.SetNight(0f);

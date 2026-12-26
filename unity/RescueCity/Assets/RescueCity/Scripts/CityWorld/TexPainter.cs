@@ -18,6 +18,9 @@ namespace RescueCity.CityWorld
         /// <summary>Global switch for runtime DXT compression of generated textures.</summary>
         public static bool CompressEnabled = true;
 
+        /// <summary>Keep CPU copies of generated textures (needed when saving them as assets in the editor).</summary>
+        public static bool KeepReadable;
+
         public TexPainter(int w, int h, bool height = false, bool smooth = false)
         {
             W = w;
@@ -204,7 +207,7 @@ namespace RescueCity.CityWorld
             tex.Apply(mipmaps, false);
             if (compress && TexPainter.CompressEnabled && SystemInfo.SupportsTextureFormat(TextureFormat.DXT5) && w % 4 == 0 && h % 4 == 0)
                 tex.Compress(false);
-            tex.Apply(false, true);
+            tex.Apply(false, !TexPainter.KeepReadable);
             px = null;
             return tex;
         }

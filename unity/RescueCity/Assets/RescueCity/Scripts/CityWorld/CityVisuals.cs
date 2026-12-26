@@ -133,6 +133,10 @@ namespace RescueCity.CityWorld
         public Material sea, pond;
         public Vector3[] lampPositions = Array.Empty<Vector3>();
         public float propDistanceScale = 1f;
+        /// <summary>Seed of the city this was built from (a baked scene is reused only for the same seed).</summary>
+        public int citySeed;
+        /// <summary>True when saved into a scene by the editor bake tool (assets on disk).</summary>
+        public bool baked;
         [Range(0, 1)] public float night;
         public SignalColor northSouth = SignalColor.Green, eastWest = SignalColor.Red;
 
