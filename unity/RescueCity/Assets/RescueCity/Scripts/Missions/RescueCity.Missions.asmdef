@@ -1,0 +1,19 @@
+{
+    "name": "RescueCity.Missions",
+    "rootNamespace": "RescueCity.Missions",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts",
+        "RescueCity.Bootstrap",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

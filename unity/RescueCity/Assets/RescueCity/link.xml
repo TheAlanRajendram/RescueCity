@@ -5,6 +5,7 @@
   <assembly fullname="RescueCity.CityWorld" preserve="all" />
   <assembly fullname="RescueCity.Contracts" preserve="all" />
   <assembly fullname="RescueCity.Logic" preserve="all" />
+  <assembly fullname="RescueCity.Missions" preserve="all" />
   <assembly fullname="RescueCity.Pedestrians" preserve="all" />
   <assembly fullname="RescueCity.Player" preserve="all" />
   <assembly fullname="RescueCity.Traffic" preserve="all" />
