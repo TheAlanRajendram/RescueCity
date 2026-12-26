@@ -1,0 +1,47 @@
+{
+ "slug": "fire-station-building",
+ "triangles": 39492,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "fire-station-building.glb",
+   "bytes": 2348440
+  },
+  "blend": {
+   "name": "fire-station-building.blend",
+   "bytes": 1498076
+  },
+  "fbx": {
+   "name": "fire-station-building.fbx",
+   "bytes": 3252428
+  },
+  "obj": {
+   "name": "fire-station-building-obj.zip",
+   "bytes": 1232971
+  },
+  "usdz": {
+   "name": "fire-station-building.usdz",
+   "bytes": 3217232
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "24.000 x 12.000 x 13.970",
+  "triangles": 39492,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "two storey fire station on a 24 x 12 m grid lot, 8.45 m to the parapet, hose tower with siren 14.2 m",
+  "notes": "lot 24 x 12 m, front faces -Y; same storey heights and cornices as police-station-building so both stand side by side on the 12 m grid; side and rear walls flush with the lot lines, facade set back 2 m, nothing extends past the lot; cream ground floor with three 3.6 x 3.6 m engine bays, fire red upper floor, signal yellow reflective band on the parapet; movable bay doors 'fire-station-building_bay1_door_l/_r' to 'bay3' and entrance doors 'fire-station-building_entrance_door_l/_r' (origin on the hinge, rotate around Z); round medallion with a fire helmet relief; hose tower with louvres and siren; engine hall with fire pole and lockers, watch room with desk; lanterns, bay lamps and ceiling lights are emissive (not baked); no text, no numbers, no badge",
+  "set": "Cozy Police & Emergency Services Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

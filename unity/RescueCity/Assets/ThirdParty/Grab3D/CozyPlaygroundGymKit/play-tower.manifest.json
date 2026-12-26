@@ -1,0 +1,55 @@
+{
+ "slug": "play-tower",
+ "triangles": 29094,
+ "texture_px": 2048,
+ "triangles_light": 14547,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "play-tower.glb",
+   "bytes": 1626920
+  },
+  "blend": {
+   "name": "play-tower.blend",
+   "bytes": 1547568
+  },
+  "fbx": {
+   "name": "play-tower.fbx",
+   "bytes": 2923308
+  },
+  "obj": {
+   "name": "play-tower-obj.zip",
+   "bytes": 1515736
+  },
+  "usdz": {
+   "name": "play-tower.usdz",
+   "bytes": 2666530
+  },
+  "glb_light": {
+   "name": "play-tower-light.glb",
+   "bytes": 812940
+  },
+  "fbx_light": {
+   "name": "play-tower-light.fbx",
+   "bytes": 1531836
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.719 x 4.232 x 2.789",
+  "triangles": 29094,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "wooden play tower with slide, climbing ramp and ladder: tower 1.3 x 1.3 m, platform at 1.25 m, ridge approx. 2.9 m; overall approx. 3.2 x 4.1 m footprint",
+  "notes": "light wood posts, rails and plank deck; coral gable roof with yellow gables and blue stars; front: yellow wave slide with steel entry bar and support, green parapets with red hearts; right: sky-blue climbing ramp with coral, yellow and mint holds and a thick knotted rope; back: wooden ladder with steel grab handles; left: blue parapet with a yellow star; small sandbox with bucket and shovel under the platform. No moving parts, no text",
+  "set": "Cozy Playground & Gym Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

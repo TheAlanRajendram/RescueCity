@@ -1,0 +1,455 @@
+{
+    "source": "cozy-villager-shopkeeper.glb",
+    "materials": [
+        {
+            "name": "skin",
+            "baseColor": {
+                "r": 0.12743768095970154,
+                "g": 0.045186202973127365,
+                "b": 0.020288562402129173,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5799999833106995,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "body_secondary",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6600000262260437,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hair",
+            "baseColor": {
+                "r": 0.019382361322641373,
+                "g": 0.01599629409611225,
+                "b": 0.023153366521000862,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "eyes",
+            "baseColor": {
+                "r": 0.04373503103852272,
+                "g": 0.023153366521000862,
+                "b": 0.017641954123973846,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fix_white",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.20000000298023224,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fix_mouth",
+            "baseColor": {
+                "r": 0.14702726900577545,
+                "g": 0.028426039963960648,
+                "b": 0.03688944876194,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fix_blush",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.35640013217926025,
+                "b": 0.38132601976394653,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.75,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fix_dark",
+            "baseColor": {
+                "r": 0.027320891618728638,
+                "g": 0.023153366521000862,
+                "b": 0.03310476616024971,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "top_primary",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.8468732237815857,
+                "b": 0.7379103899002075,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6800000071525574,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "top_secondary",
+            "baseColor": {
+                "r": 0.07818742096424103,
+                "g": 0.1946178376674652,
+                "b": 0.12477181851863861,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6600000262260437,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "top_accent",
+            "baseColor": {
+                "r": 0.028426039963960648,
+                "g": 0.06847816705703735,
+                "b": 0.045186202973127365,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "top_metal",
+            "baseColor": {
+                "r": 0.8069522380828857,
+                "g": 0.533276379108429,
+                "b": 0.10224173218011856,
+                "a": 1.0
+            },
+            "metallic": 0.8500000238418579,
+            "roughness": 0.30000001192092896,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "bottom_primary",
+            "baseColor": {
+                "r": 0.10224173218011856,
+                "g": 0.06847816705703735,
+                "b": 0.04817182570695877,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6800000071525574,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "bottom_secondary",
+            "baseColor": {
+                "r": 0.045186202973127365,
+                "g": 0.04970656707882881,
+                "b": 0.06847816705703735,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6600000262260437,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "shoes_primary",
+            "baseColor": {
+                "r": 0.045186202973127365,
+                "g": 0.04970656707882881,
+                "b": 0.06847816705703735,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6800000071525574,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "shoes_secondary",
+            "baseColor": {
+                "r": 0.019382361322641373,
+                "g": 0.01599629409611225,
+                "b": 0.023153366521000862,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6600000262260437,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "shoes_accent",
+            "baseColor": {
+                "r": 0.10224173218011856,
+                "g": 0.06847816705703735,
+                "b": 0.04817182570695877,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "shoes_metal",
+            "baseColor": {
+                "r": 0.5840784311294556,
+                "g": 0.6172065734863281,
+                "b": 0.672443151473999,
+                "a": 1.0
+            },
+            "metallic": 0.8500000238418579,
+            "roughness": 0.30000001192092896,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

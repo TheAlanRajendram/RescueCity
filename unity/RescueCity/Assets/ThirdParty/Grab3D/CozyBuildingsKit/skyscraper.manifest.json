@@ -1,0 +1,55 @@
+{
+ "slug": "skyscraper",
+ "triangles": 22928,
+ "texture_px": 2048,
+ "triangles_light": 11464,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "skyscraper.glb",
+   "bytes": 2066344
+  },
+  "blend": {
+   "name": "skyscraper.blend",
+   "bytes": 1550565
+  },
+  "fbx": {
+   "name": "skyscraper.fbx",
+   "bytes": 2705372
+  },
+  "obj": {
+   "name": "skyscraper-obj.zip",
+   "bytes": 1528662
+  },
+  "usdz": {
+   "name": "skyscraper.usdz",
+   "bytes": 2763626
+  },
+  "glb_light": {
+   "name": "skyscraper-light.glb",
+   "bytes": 1069216
+  },
+  "fbx_light": {
+   "name": "skyscraper-light.fbx",
+   "bytes": 1382780
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "39.000 x 37.000 x 116.900",
+  "triangles": 22928,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "high-rise office tower, approx. 39 x 37 m incl. plaza, tower 28 x 22 m, 25 floors, 117 m tall incl. spire",
+  "notes": "exterior only (closed volume, opaque glass facade, no interior); front (entrance with canopy and revolving door) faces -Y; no signs, no brand",
+  "set": "Cozy Buildings Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

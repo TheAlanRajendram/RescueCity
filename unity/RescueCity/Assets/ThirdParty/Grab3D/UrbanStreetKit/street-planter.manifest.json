@@ -1,0 +1,47 @@
+{
+ "slug": "street-planter",
+ "triangles": 14468,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "street-planter.glb",
+   "bytes": 3115860
+  },
+  "blend": {
+   "name": "street-planter.blend",
+   "bytes": 3110265
+  },
+  "fbx": {
+   "name": "street-planter.fbx",
+   "bytes": 4762892
+  },
+  "obj": {
+   "name": "street-planter-obj.zip",
+   "bytes": 3878719
+  },
+  "usdz": {
+   "name": "street-planter.usdz",
+   "bytes": 4577836
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.200 x 1.200 x 1.044",
+  "triangles": 14468,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "concrete planter 1.20 x 1.20 x 0.60 m, two boxwood balls approx. 0.54 m and 0.47 m",
+  "notes": "precast concrete planter with 14 mm chamfers and recessed plinth (shadow gap), soil with mulch, two clipped boxwood (Buxus) balls on short stems; baked PBR (concrete pores, rain streaks, grime; leaf variation in a separate texture set)",
+  "set": "Urban Street Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

@@ -1,0 +1,655 @@
+{
+    "source": "police-station-building.glb",
+    "materials": [
+        {
+            "name": "police-station-building_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/police-station-building/police-station-building_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/police-station-building/police-station-building_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/police-station-building/police-station-building_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_police_blue_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3799999952316284,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_plinth_grey_x",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.43415364623069763,
+                "b": 0.4910208582878113,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_wood_x",
+            "baseColor": {
+                "r": 0.48514994978904724,
+                "g": 0.24228112399578094,
+                "b": 0.10702310502529144,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6200000047683716,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_leaf_green_x",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.5711248517036438,
+                "b": 0.3277781009674072,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.699999988079071,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_pink_x",
+            "baseColor": {
+                "r": 0.9046611785888672,
+                "g": 0.38132601976394653,
+                "b": 0.533276379108429,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.550000011920929,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_butter_yellow_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.550000011920929,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_curtain_sky_x",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.699999988079071,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_steel_x",
+            "baseColor": {
+                "r": 0.34191441535949707,
+                "g": 0.3762621283531189,
+                "b": 0.43965718150138855,
+                "a": 1.0
+            },
+            "metallic": 0.44999998807907104,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_concrete_x",
+            "baseColor": {
+                "r": 0.48514994978904724,
+                "g": 0.4564110338687897,
+                "b": 0.423267662525177,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8500000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_door_white_t_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_door_glass_t_x",
+            "baseColor": {
+                "r": 0.7230551242828369,
+                "g": 0.8796223998069763,
+                "b": 0.9046611785888672,
+                "a": 0.1599999964237213
+            },
+            "metallic": 0.0,
+            "roughness": 0.05000000074505806,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "BLEND",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_door_handle_steel_t_x",
+            "baseColor": {
+                "r": 0.34191441535949707,
+                "g": 0.3762621283531189,
+                "b": 0.43965718150138855,
+                "a": 1.0
+            },
+            "metallic": 0.44999998807907104,
+            "roughness": 0.30000001192092896,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_door_blue_t_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_cream_x",
+            "baseColor": {
+                "r": 0.9130986332893372,
+                "g": 0.8631572127342224,
+                "b": 0.7681511640548706,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_mint_x",
+            "baseColor": {
+                "r": 0.38642942905426025,
+                "g": 0.68668532371521,
+                "b": 0.5520114302635193,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_coral_x",
+            "baseColor": {
+                "r": 0.8549926280975342,
+                "g": 0.19806931912899017,
+                "b": 0.14995978772640228,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.550000011920929,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_lantern_metal_l_x",
+            "baseColor": {
+                "r": 0.04970656707882881,
+                "g": 0.05951123684644699,
+                "b": 0.08437620848417282,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_lantern_roof_l_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_clock_rim_l_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_clock_face_l_x",
+            "baseColor": {
+                "r": 0.9130986332893372,
+                "g": 0.8631572127342224,
+                "b": 0.7681511640548706,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_clock_hands_l_x",
+            "baseColor": {
+                "r": 0.04970656707882881,
+                "g": 0.05951123684644699,
+                "b": 0.08437620848417282,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_lantern_glow_l_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.1799517571926117,
+                "g": 0.3296127915382385,
+                "b": 0.7569085955619812,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_ceiling_light_glow_l_x",
+            "baseColor": {
+                "r": 0.9130986332893372,
+                "g": 0.8631572127342224,
+                "b": 0.7681511640548706,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 1.0957183837890625,
+                "g": 1.035788655281067,
+                "b": 0.9217813611030579,
+                "a": 1.0957183837890625
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-station-building_glass_x",
+            "baseColor": {
+                "r": 0.7230551242828369,
+                "g": 0.8796223998069763,
+                "b": 0.9046611785888672,
+                "a": 0.1599999964237213
+            },
+            "metallic": 0.0,
+            "roughness": 0.05000000074505806,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "BLEND",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

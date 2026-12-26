@@ -1,0 +1,255 @@
+{
+    "source": "hotel.glb",
+    "materials": [
+        {
+            "name": "hotel_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/hotel/hotel_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/hotel/hotel_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/hotel/hotel_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_bulb_warm_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 2.7647457122802734,
+                "g": 1.9334392547607422,
+                "b": 0.504808247089386,
+                "a": 2.7647457122802734
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_sandstone_x",
+            "baseColor": {
+                "r": 0.7605245113372803,
+                "g": 0.6104955673217773,
+                "b": 0.38132601976394653,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.75,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_frame_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_glass_blue_x",
+            "baseColor": {
+                "r": 0.3324515223503113,
+                "g": 0.5840784311294556,
+                "b": 0.7758222222328186,
+                "a": 1.0
+            },
+            "metallic": 0.10000000149011612,
+            "roughness": 0.15000000596046448,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_railing_dark_x",
+            "baseColor": {
+                "r": 0.07227185368537903,
+                "g": 0.09084171056747437,
+                "b": 0.11697066575288773,
+                "a": 1.0
+            },
+            "metallic": 0.30000001192092896,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_gold_x",
+            "baseColor": {
+                "r": 0.8631572127342224,
+                "g": 0.5457244515419006,
+                "b": 0.10224173218011856,
+                "a": 1.0
+            },
+            "metallic": 0.44999998807907104,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_pot_wood_x",
+            "baseColor": {
+                "r": 0.6514056324958801,
+                "g": 0.3277781009674072,
+                "b": 0.11443537473678589,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_concrete_x",
+            "baseColor": {
+                "r": 0.68668532371521,
+                "g": 0.672443151473999,
+                "b": 0.6444796919822693,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8500000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "hotel_plants_sage_x",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.5711248517036438,
+                "b": 0.3277781009674072,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.800000011920929,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

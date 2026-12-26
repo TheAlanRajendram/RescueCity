@@ -1,0 +1,55 @@
+{
+ "slug": "factory",
+ "triangles": 44916,
+ "texture_px": 2048,
+ "triangles_light": 22928,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "factory.glb",
+   "bytes": 4276080
+  },
+  "blend": {
+   "name": "factory.blend",
+   "bytes": 3181214
+  },
+  "fbx": {
+   "name": "factory.fbx",
+   "bytes": 6135548
+  },
+  "obj": {
+   "name": "factory-obj.zip",
+   "bytes": 3481320
+  },
+  "usdz": {
+   "name": "factory.usdz",
+   "bytes": 6033093
+  },
+  "glb_light": {
+   "name": "factory-light.glb",
+   "bytes": 1924988
+  },
+  "fbx_light": {
+   "name": "factory-light.fbx",
+   "bytes": 3016412
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "49.000 x 27.500 x 24.430",
+  "triangles": 44916,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "factory hall 30 x 20 m with saw-tooth roof (10 m ridge), two-storey annex 8 x 12 m, striped chimneys 24.5 m and 18 m tall, yard 49 x 27.5 m",
+  "notes": "exterior only (closed building, opaque windows, no interior); saw-tooth roof glazing faces +X; front faces -Y; no brand, no text",
+  "set": "Cozy Buildings Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

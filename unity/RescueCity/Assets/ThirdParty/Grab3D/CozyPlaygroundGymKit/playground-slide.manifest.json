@@ -1,0 +1,47 @@
+{
+ "slug": "playground-slide",
+ "triangles": 15988,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "playground-slide.glb",
+   "bytes": 1042952
+  },
+  "blend": {
+   "name": "playground-slide.blend",
+   "bytes": 987561
+  },
+  "fbx": {
+   "name": "playground-slide.fbx",
+   "bytes": 1824492
+  },
+  "obj": {
+   "name": "playground-slide-obj.zip",
+   "bytes": 1014308
+  },
+  "usdz": {
+   "name": "playground-slide.usdz",
+   "bytes": 1729566
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.011 x 3.867 x 2.058",
+  "triangles": 15988,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "kids playground slide with platform, deck at 1.20 m, overall approx. 1.0 x 3.3 x 2.06 m; chute 2.4 m long, 50 cm inner width",
+  "notes": "light wood tower with four corner posts and coral ball caps, sky-blue side panels with yellow star inlays, plank deck, rear ladder with wide steps and steel grab handles, steel entry bar; glossy yellow plastic chute with raised side walls, curved run-out and a steel support. Chute faces -Y. No moving parts, no text",
+  "set": "Cozy Playground & Gym Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

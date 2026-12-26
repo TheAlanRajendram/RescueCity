@@ -1,0 +1,480 @@
+{
+    "source": "city-bus.glb",
+    "materials": [
+        {
+            "name": "city-bus_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyVehiclesKit/Textures/city-bus/city-bus_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyVehiclesKit/Textures/city-bus/city-bus_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyVehiclesKit/Textures/city-bus/city-bus_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_display_butter_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.7372655272483826,
+                "g": 0.5155837535858154,
+                "b": 0.13461552560329437,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_window_glass_x.001",
+            "baseColor": {
+                "r": 0.09305896610021591,
+                "g": 0.15896083414554596,
+                "b": 0.2622506618499756,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_light_butter_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.30000001192092896,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_trim_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_taillight_coral_x",
+            "baseColor": {
+                "r": 0.8549926280975342,
+                "g": 0.19806931912899017,
+                "b": 0.14995978772640228,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.30000001192092896,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_tire_x",
+            "baseColor": {
+                "r": 0.03433980792760849,
+                "g": 0.03688944876194,
+                "b": 0.04817182570695877,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_trim_white_x.001",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_paint_sky_x",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.41999998688697815,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_tire_x.002",
+            "baseColor": {
+                "r": 0.03433980792760849,
+                "g": 0.03688944876194,
+                "b": 0.04817182570695877,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_trim_white_x.003",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_paint_sky_x.002",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.41999998688697815,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_tire_x.001",
+            "baseColor": {
+                "r": 0.03433980792760849,
+                "g": 0.03688944876194,
+                "b": 0.04817182570695877,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_trim_white_x.002",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_paint_sky_x.001",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.41999998688697815,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_tire_x.003",
+            "baseColor": {
+                "r": 0.03433980792760849,
+                "g": 0.03688944876194,
+                "b": 0.04817182570695877,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_trim_white_x.004",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_paint_sky_x.003",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.41999998688697815,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "city-bus_window_glass_x",
+            "baseColor": {
+                "r": 0.09305896610021591,
+                "g": 0.15896083414554596,
+                "b": 0.2622506618499756,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "sedan",
+ "triangles": 31011,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "sedan.glb",
+   "bytes": 1245772
+  },
+  "blend": {
+   "name": "sedan.blend",
+   "bytes": 1130704
+  },
+  "fbx": {
+   "name": "sedan.fbx",
+   "bytes": 2437836
+  },
+  "obj": {
+   "name": "sedan-obj.zip",
+   "bytes": 991904
+  },
+  "usdz": {
+   "name": "sedan.usdz",
+   "bytes": 2138171
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.856 x 4.696 x 1.490",
+  "triangles": 31011,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "compact sedan, approx. 4.5 x 1.8 x 1.5 m (L x W x H), wheel diameter 0.66 m",
+  "notes": "front faces -Y; 4 wheels are separate objects with origin on the axle (rotate around local X to roll); opaque tinted windows, no interior; no brand, no text",
+  "set": "Cozy Vehicles Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

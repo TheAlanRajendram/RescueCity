@@ -1,0 +1,130 @@
+{
+    "source": "bus-stop-shelter.glb",
+    "materials": [
+        {
+            "name": "bus-stop-shelter_glass_clear",
+            "baseColor": {
+                "r": 0.8148465752601624,
+                "g": 0.8879231214523315,
+                "b": 0.8631572127342224,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.019999999552965164,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "bus-stop-shelter_glass_frit",
+            "baseColor": {
+                "r": 0.8549926280975342,
+                "g": 0.8713670969009399,
+                "b": 0.8549926280975342,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "bus-stop-shelter_bench_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/bus-stop-shelter/bus-stop-shelter_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/bus-stop-shelter/bus-stop-shelter_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/bus-stop-shelter/bus-stop-shelter_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "bus-stop-shelter_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/bus-stop-shelter/bus-stop-shelter_4_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/bus-stop-shelter/bus-stop-shelter_3_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/bus-stop-shelter/bus-stop-shelter_5_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "bus-stop-shelter_info_light",
+            "baseColor": {
+                "r": 0.8879231214523315,
+                "g": 0.9046611785888672,
+                "b": 0.8713670969009399,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 2.261652946472168,
+                "g": 2.2827465534210205,
+                "b": 2.157893180847168,
+                "a": 2.2827465534210205
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

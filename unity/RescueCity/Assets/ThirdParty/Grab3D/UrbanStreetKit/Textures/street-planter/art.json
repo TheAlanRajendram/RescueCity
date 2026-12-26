@@ -1,0 +1,55 @@
+{
+    "source": "street-planter.glb",
+    "materials": [
+        {
+            "name": "street-planter_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/street-planter/street-planter_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/street-planter/street-planter_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/street-planter/street-planter_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "street-planter_boxwood_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/street-planter/street-planter_4_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/street-planter/street-planter_3_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/UrbanStreetKit/Textures/street-planter/street-planter_5_mr.jpg",
+            "emissiveTex": ""
+        }
+    ]
+}

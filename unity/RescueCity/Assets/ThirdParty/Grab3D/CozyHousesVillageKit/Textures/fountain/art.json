@@ -1,0 +1,80 @@
+{
+    "source": "fountain.glb",
+    "materials": [
+        {
+            "name": "fountain_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyHousesVillageKit/Textures/fountain/fountain_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyHousesVillageKit/Textures/fountain/fountain_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyHousesVillageKit/Textures/fountain/fountain_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fountain_water_x",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.07999999821186066,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fountain_foam_x",
+            "baseColor": {
+                "r": 0.7230551242828369,
+                "g": 0.8796223998069763,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.20000000298023224,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

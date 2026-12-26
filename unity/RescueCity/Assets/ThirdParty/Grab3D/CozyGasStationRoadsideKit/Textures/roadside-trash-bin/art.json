@@ -1,0 +1,80 @@
+{
+    "source": "roadside-trash-bin.glb",
+    "materials": [
+        {
+            "name": "roadside-trash-bin_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyGasStationRoadsideKit/Textures/roadside-trash-bin/roadside-trash-bin_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyGasStationRoadsideKit/Textures/roadside-trash-bin/roadside-trash-bin_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyGasStationRoadsideKit/Textures/roadside-trash-bin/roadside-trash-bin_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "roadside-trash-bin_paint_red_x",
+            "baseColor": {
+                "r": 0.7454041838645935,
+                "g": 0.1946178376674652,
+                "b": 0.14702726900577545,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "roadside-trash-bin_chrome_x",
+            "baseColor": {
+                "r": 0.4793201684951782,
+                "g": 0.5149176716804504,
+                "b": 0.5647115111351013,
+                "a": 1.0
+            },
+            "metallic": 0.5,
+            "roughness": 0.1599999964237213,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

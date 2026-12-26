@@ -1,0 +1,780 @@
+{
+    "source": "mixed-use-building.glb",
+    "materials": [
+        {
+            "name": "mixed-use-building_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/mixed-use-building/mixed-use-building_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/mixed-use-building/mixed-use-building_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/mixed-use-building/mixed-use-building_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_plaster_cream_x",
+            "baseColor": {
+                "r": 0.9046611785888672,
+                "g": 0.838798999786377,
+                "b": 0.7230551242828369,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8500000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_awning_red_x",
+            "baseColor": {
+                "r": 0.7454041838645935,
+                "g": 0.1946178376674652,
+                "b": 0.14702726900577545,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_awning_green_x",
+            "baseColor": {
+                "r": 0.21223075687885284,
+                "g": 0.520995557308197,
+                "b": 0.32314321398735046,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_metal_x",
+            "baseColor": {
+                "r": 0.07227185368537903,
+                "g": 0.09084171056747437,
+                "b": 0.11697066575288773,
+                "a": 1.0
+            },
+            "metallic": 0.30000001192092896,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_wood_x",
+            "baseColor": {
+                "r": 0.6514056324958801,
+                "g": 0.3277781009674072,
+                "b": 0.11443537473678589,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_roof_x",
+            "baseColor": {
+                "r": 0.68668532371521,
+                "g": 0.672443151473999,
+                "b": 0.6444796919822693,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8500000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_fruit_yellow_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_det_door_x",
+            "baseColor": {
+                "r": 0.2622506618499756,
+                "g": 0.10224173218011856,
+                "b": 0.045186202973127365,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_metal_x",
+            "baseColor": {
+                "r": 0.07227185368537903,
+                "g": 0.09084171056747437,
+                "b": 0.11697066575288773,
+                "a": 1.0
+            },
+            "metallic": 0.30000001192092896,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_wood_x",
+            "baseColor": {
+                "r": 0.6514056324958801,
+                "g": 0.3277781009674072,
+                "b": 0.11443537473678589,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_flowers_x",
+            "baseColor": {
+                "r": 0.9046611785888672,
+                "g": 0.38132601976394653,
+                "b": 0.533276379108429,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_bread_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.46207699179649353,
+                "b": 0.27049779891967773,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_cream_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.8468732237815857,
+                "b": 0.7379103899002075,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_fruit_red_x",
+            "baseColor": {
+                "r": 0.8549926280975342,
+                "g": 0.19806931912899017,
+                "b": 0.14995978772640228,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_fruit_yellow_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_fruit_green_x",
+            "baseColor": {
+                "r": 0.2746773064136505,
+                "g": 0.6514056324958801,
+                "b": 0.4677838087081909,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_door_x",
+            "baseColor": {
+                "r": 0.2622506618499756,
+                "g": 0.10224173218011856,
+                "b": 0.045186202973127365,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_plum_x",
+            "baseColor": {
+                "r": 0.4677838087081909,
+                "g": 0.37123769521713257,
+                "b": 0.7454041838645935,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_goods_crust_x",
+            "baseColor": {
+                "r": 0.6514056324958801,
+                "g": 0.3277781009674072,
+                "b": 0.11443537473678589,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6499999761581421,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_plant_leaves_x",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.5711248517036438,
+                "b": 0.3277781009674072,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.75,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_plant_flowers_x",
+            "baseColor": {
+                "r": 0.9046611785888672,
+                "g": 0.38132601976394653,
+                "b": 0.533276379108429,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_plant_fruit_yellow_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_plant_leaves_mint_x",
+            "baseColor": {
+                "r": 0.2746773064136505,
+                "g": 0.6514056324958801,
+                "b": 0.4677838087081909,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.699999988079071,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_win_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_win_glass_x",
+            "baseColor": {
+                "r": 0.3324515223503113,
+                "g": 0.5840784311294556,
+                "b": 0.7758222222328186,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.15000000596046448,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_win_metal_x",
+            "baseColor": {
+                "r": 0.07227185368537903,
+                "g": 0.09084171056747437,
+                "b": 0.11697066575288773,
+                "a": 1.0
+            },
+            "metallic": 0.30000001192092896,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_win_fruit_yellow_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "mixed-use-building_win_door_x",
+            "baseColor": {
+                "r": 0.2622506618499756,
+                "g": 0.10224173218011856,
+                "b": 0.045186202973127365,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

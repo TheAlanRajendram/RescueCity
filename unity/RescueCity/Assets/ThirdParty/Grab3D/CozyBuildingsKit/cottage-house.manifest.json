@@ -1,0 +1,55 @@
+{
+ "slug": "cottage-house",
+ "triangles": 28008,
+ "texture_px": 2048,
+ "triangles_light": 14003,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "cottage-house.glb",
+   "bytes": 1532628
+  },
+  "blend": {
+   "name": "cottage-house.blend",
+   "bytes": 1487235
+  },
+  "fbx": {
+   "name": "cottage-house.fbx",
+   "bytes": 3026140
+  },
+  "obj": {
+   "name": "cottage-house-obj.zip",
+   "bytes": 1267821
+  },
+  "usdz": {
+   "name": "cottage-house.usdz",
+   "bytes": 2457553
+  },
+  "glb_light": {
+   "name": "cottage-house-light.glb",
+   "bytes": 728588
+  },
+  "fbx_light": {
+   "name": "cottage-house-light.fbx",
+   "bytes": 1571868
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "8.840 x 7.516 x 6.901",
+  "triangles": 28008,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "single-storey cottage, approx. 8.8 x 7.2 m footprint incl. roof overhang, 7.1 m tall",
+  "notes": "exterior only (closed building, opaque windows, no interior); front faces -Y; no signs, no text",
+  "set": "Cozy Buildings Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

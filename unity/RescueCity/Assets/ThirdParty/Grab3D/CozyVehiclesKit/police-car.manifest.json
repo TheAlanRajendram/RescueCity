@@ -1,0 +1,47 @@
+{
+ "slug": "police-car",
+ "triangles": 34797,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "police-car.glb",
+   "bytes": 1514860
+  },
+  "blend": {
+   "name": "police-car.blend",
+   "bytes": 1308699
+  },
+  "fbx": {
+   "name": "police-car.fbx",
+   "bytes": 2861244
+  },
+  "obj": {
+   "name": "police-car-obj.zip",
+   "bytes": 1241043
+  },
+  "usdz": {
+   "name": "police-car.usdz",
+   "bytes": 2531103
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.896 x 4.985 x 1.660",
+  "triangles": 34797,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "police car, approx. 4.9 x 1.9 x 1.6 m (L x W x H incl. light bar), wheel diameter 0.68 m",
+  "notes": "front faces -Y; 4 wheels are separate objects with origin on the axle (rotate around local X to roll); opaque tinted windows, no interior; generic word POLICE in grab3d's own stroke lettering (no font), no brand, no other text",
+  "set": "Cozy Vehicles Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

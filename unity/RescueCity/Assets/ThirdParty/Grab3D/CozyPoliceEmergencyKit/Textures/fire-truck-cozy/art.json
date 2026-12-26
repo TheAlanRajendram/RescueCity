@@ -1,0 +1,280 @@
+{
+    "source": "fire-truck-cozy.glb",
+    "materials": [
+        {
+            "name": "fire-truck-cozy_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/fire-truck-cozy/fire-truck-cozy_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/fire-truck-cozy/fire-truck-cozy_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/fire-truck-cozy/fire-truck-cozy_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_ladder_steel_x",
+            "baseColor": {
+                "r": 0.34191441535949707,
+                "g": 0.3762621283531189,
+                "b": 0.43965718150138855,
+                "a": 1.0
+            },
+            "metallic": 0.44999998807907104,
+            "roughness": 0.3199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_ladder_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_ladder_red_x",
+            "baseColor": {
+                "r": 0.7605245113372803,
+                "g": 0.13563333451747894,
+                "b": 0.10702310502529144,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.36000001430511475,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_lightbar_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_lightbar_base_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_beacon_blue_glow_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.1649557650089264,
+                "g": 0.3021450340747833,
+                "b": 0.6938328742980957,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_tire_x",
+            "baseColor": {
+                "r": 0.04970656707882881,
+                "g": 0.05951123684644699,
+                "b": 0.08437620848417282,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_paint_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_paint_fire_red_x",
+            "baseColor": {
+                "r": 0.7605245113372803,
+                "g": 0.13563333451747894,
+                "b": 0.10702310502529144,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.36000001430511475,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "fire-truck-cozy_window_glass_x",
+            "baseColor": {
+                "r": 0.09305896610021591,
+                "g": 0.15896083414554596,
+                "b": 0.2622506618499756,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

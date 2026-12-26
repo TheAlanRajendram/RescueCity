@@ -1,0 +1,47 @@
+{
+ "slug": "suv",
+ "triangles": 35368,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "suv.glb",
+   "bytes": 1537784
+  },
+  "blend": {
+   "name": "suv.blend",
+   "bytes": 1375289
+  },
+  "fbx": {
+   "name": "suv.fbx",
+   "bytes": 2982460
+  },
+  "obj": {
+   "name": "suv-obj.zip",
+   "bytes": 1331415
+  },
+  "usdz": {
+   "name": "suv.usdz",
+   "bytes": 2607202
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.176 x 4.648 x 1.819",
+  "triangles": 35368,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "SUV, approx. 4.6 x 1.9 x 1.8 m (L x W x H incl. roof rails), wheel diameter 0.75 m",
+  "notes": "front faces -Y; 4 wheels are separate objects with origin on the axle (rotate around local X to roll); spare wheel on the rear is static; opaque tinted windows, no interior; no brand, no text",
+  "set": "Cozy Vehicles Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

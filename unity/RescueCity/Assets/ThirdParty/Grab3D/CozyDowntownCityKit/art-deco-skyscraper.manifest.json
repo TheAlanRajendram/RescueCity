@@ -1,0 +1,55 @@
+{
+ "slug": "art-deco-skyscraper",
+ "triangles": 57508,
+ "texture_px": 2048,
+ "triangles_light": 28754,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "art-deco-skyscraper.glb",
+   "bytes": 4046952
+  },
+  "blend": {
+   "name": "art-deco-skyscraper.blend",
+   "bytes": 2417151
+  },
+  "fbx": {
+   "name": "art-deco-skyscraper.fbx",
+   "bytes": 4171020
+  },
+  "obj": {
+   "name": "art-deco-skyscraper-obj.zip",
+   "bytes": 2165003
+  },
+  "usdz": {
+   "name": "art-deco-skyscraper.usdz",
+   "bytes": 5241297
+  },
+  "glb_light": {
+   "name": "art-deco-skyscraper-light.glb",
+   "bytes": 1999512
+  },
+  "fbx_light": {
+   "name": "art-deco-skyscraper-light.fbx",
+   "bytes": 2147868
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "24.000 x 24.548 x 106.670",
+  "triangles": 57508,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "art deco skyscraper on a 24 x 24 m lot, ground floor 4.5 m + 25 upper floors (3.2 m), setbacks 24 / 20 / 16 / 12 m, stepped crown with sunburst arches and gold spire, approx. 108 m tall",
+  "notes": "exterior only (closed volume, opaque glass, no interior); generic art deco design, not a replica of any real building; front with portal faces -Y; facades flush with the 24 x 24 m lot (12 m grid of the Cozy Downtown City Kit); wall lanterns project 0.45 m; no text, no brand; no movable parts",
+  "set": "Cozy Downtown City Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

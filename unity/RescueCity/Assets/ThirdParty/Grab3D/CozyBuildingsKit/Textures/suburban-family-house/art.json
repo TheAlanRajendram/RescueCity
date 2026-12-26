@@ -1,0 +1,180 @@
+{
+    "source": "suburban-family-house.glb",
+    "materials": [
+        {
+            "name": "suburban-family-house_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyBuildingsKit/Textures/suburban-family-house/suburban-family-house_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyBuildingsKit/Textures/suburban-family-house/suburban-family-house_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyBuildingsKit/Textures/suburban-family-house/suburban-family-house_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "suburban-family-house_window_glass_x.002",
+            "baseColor": {
+                "r": 0.09305896610021591,
+                "g": 0.15896083414554596,
+                "b": 0.2622506618499756,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "suburban-family-house_trim_white_x.002",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "suburban-family-house_roof_charcoal_x.002",
+            "baseColor": {
+                "r": 0.045186202973127365,
+                "g": 0.04970656707882881,
+                "b": 0.06847816705703735,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.75,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "suburban-family-house_roof_charcoal_x",
+            "baseColor": {
+                "r": 0.045186202973127365,
+                "g": 0.04970656707882881,
+                "b": 0.06847816705703735,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.75,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "suburban-family-house_wall_sage_x.001",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.5711248517036438,
+                "b": 0.3277781009674072,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.800000011920929,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "suburban-family-house_trim_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyBuildingsKit/Textures/suburban-family-house/suburban-family-house_4_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyBuildingsKit/Textures/suburban-family-house/suburban-family-house_3_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyBuildingsKit/Textures/suburban-family-house/suburban-family-house_5_mr.jpg",
+            "emissiveTex": ""
+        }
+    ]
+}

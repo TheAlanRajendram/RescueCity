@@ -1,0 +1,47 @@
+{
+ "slug": "maple-tree",
+ "triangles": 17078,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "maple-tree.glb",
+   "bytes": 1680176
+  },
+  "blend": {
+   "name": "maple-tree.blend",
+   "bytes": 1812127
+  },
+  "fbx": {
+   "name": "maple-tree.fbx",
+   "bytes": 3096988
+  },
+  "obj": {
+   "name": "maple-tree-obj.zip",
+   "bytes": 2259544
+  },
+  "usdz": {
+   "name": "maple-tree.usdz",
+   "bytes": 2819205
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "6.780 x 5.714 x 4.726",
+  "triangles": 17078,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "stylized japanese maple, approx. 6 m wide, 5 m tall",
+  "notes": "trunk base at origin; short trunk splitting into four gracefully curved limbs, broad layered flat foliage pads in coral and pink (red maple), no alpha cards",
+  "set": "Cozy Nature Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

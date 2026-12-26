@@ -1,0 +1,47 @@
+{
+ "slug": "rescue-van-cozy",
+ "triangles": 37475,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "rescue-van-cozy.glb",
+   "bytes": 1500756
+  },
+  "blend": {
+   "name": "rescue-van-cozy.blend",
+   "bytes": 1258175
+  },
+  "fbx": {
+   "name": "rescue-van-cozy.fbx",
+   "bytes": 2810716
+  },
+  "obj": {
+   "name": "rescue-van-cozy-obj.zip",
+   "bytes": 1081817
+  },
+  "usdz": {
+   "name": "rescue-van-cozy.usdz",
+   "bytes": 2529246
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.340 x 5.463 x 2.810",
+  "triangles": 37475,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "cozy rescue van, approx. 5.4 x 2.2 x 2.7 m (L x W x H incl. mirrors, rear step and light bar), wheel diameter 0.72 m",
+  "notes": "front faces -Y; white body with a mint sill and side band, a thin peach (orange) line and a round mint plaque with a white heart (no cross, no star of life, no text); light bar on the front of the box and two rear beacons are emissive (not baked, no flashing); two rear doors 'rescue-van-cozy_rear_door_l/_r' with origin on the hinge (rotate around Z); 4 wheels are separate objects with origin on the axle (rotate around local X to roll); opaque tinted windows, no interior; no numbers",
+  "set": "Cozy Police & Emergency Services Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

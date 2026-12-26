@@ -1,0 +1,55 @@
+{
+ "slug": "hospital",
+ "triangles": 27114,
+ "texture_px": 2048,
+ "triangles_light": 16121,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "hospital.glb",
+   "bytes": 1802976
+  },
+  "blend": {
+   "name": "hospital.blend",
+   "bytes": 1208538
+  },
+  "fbx": {
+   "name": "hospital.fbx",
+   "bytes": 2300028
+  },
+  "obj": {
+   "name": "hospital-obj.zip",
+   "bytes": 959620
+  },
+  "usdz": {
+   "name": "hospital.usdz",
+   "bytes": 2469886
+  },
+  "glb_light": {
+   "name": "hospital-light.glb",
+   "bytes": 984388
+  },
+  "fbx_light": {
+   "name": "hospital-light.fbx",
+   "bytes": 1272220
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "27.300 x 24.000 x 19.840",
+  "triangles": 27114,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "five-storey hospital, main block 26 x 14 m, approx. 27.3 x 24 m incl. emergency canopy and driveway, 19.8 m tall at the stair core",
+  "notes": "exterior only (closed building, opaque windows, no interior); front faces -Y; neutral 'H' signs in grab3d's own stroke font, no red cross, no Star of Life, no brand; rooftop helipad with circle and H marking; no movable parts",
+  "set": "Cozy Buildings Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

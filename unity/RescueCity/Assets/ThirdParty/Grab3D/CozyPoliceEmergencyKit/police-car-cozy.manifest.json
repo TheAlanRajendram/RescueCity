@@ -1,0 +1,47 @@
+{
+ "slug": "police-car-cozy",
+ "triangles": 33982,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "police-car-cozy.glb",
+   "bytes": 1342224
+  },
+  "blend": {
+   "name": "police-car-cozy.blend",
+   "bytes": 1202243
+  },
+  "fbx": {
+   "name": "police-car-cozy.fbx",
+   "bytes": 2617820
+  },
+  "obj": {
+   "name": "police-car-cozy-obj.zip",
+   "bytes": 1048024
+  },
+  "usdz": {
+   "name": "police-car-cozy.usdz",
+   "bytes": 2276466
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.067 x 4.396 x 1.825",
+  "triangles": 33982,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "cozy police patrol car, approx. 4.4 x 2.07 x 1.83 m (L x W x H incl. mirrors and light bar), wheel diameter 0.68 m",
+  "notes": "front faces -Y; soft police blue body with white cabin and a white door band with a blue and white check pattern; 4 wheels are separate objects with origin on the axle (rotate around local X to roll); light bar beacons are emissive (not baked, no flashing); opaque tinted windows, no interior; no text, no numbers, no badge",
+  "set": "Cozy Police & Emergency Services Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "fire-truck-cozy",
+ "triangles": 44711,
+ "texture_px": 2048,
+ "triangles_light": 30177,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "fire-truck-cozy.glb",
+   "bytes": 1972144
+  },
+  "blend": {
+   "name": "fire-truck-cozy.blend",
+   "bytes": 1749762
+  },
+  "fbx": {
+   "name": "fire-truck-cozy.fbx",
+   "bytes": 3606364
+  },
+  "obj": {
+   "name": "fire-truck-cozy-obj.zip",
+   "bytes": 1584526
+  },
+  "usdz": {
+   "name": "fire-truck-cozy.usdz",
+   "bytes": 3096213
+  },
+  "glb_light": {
+   "name": "fire-truck-cozy-light.glb",
+   "bytes": 1160016
+  },
+  "fbx_light": {
+   "name": "fire-truck-cozy-light.fbx",
+   "bytes": 2282060
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.770 x 7.099 x 3.050",
+  "triangles": 44711,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "cozy fire engine, approx. 7.1 x 2.8 x 3.05 m (L x W x H incl. mirrors, rear hose reel and light bar), wheel diameter 0.96 m",
+  "notes": "front faces -Y; fire red with signal yellow stripes and a white cab roof; ladder is a separate object 'fire-truck-cozy_ladder' with origin on its hinge above the turntable (rotate around local X to raise it); 4 wheels are separate objects with origin on the axle; hose reel at the rear; light bar and rear beacons are emissive (not baked, no flashing); opaque tinted windows, no interior; no text, no numbers, no badge",
+  "set": "Cozy Police & Emergency Services Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

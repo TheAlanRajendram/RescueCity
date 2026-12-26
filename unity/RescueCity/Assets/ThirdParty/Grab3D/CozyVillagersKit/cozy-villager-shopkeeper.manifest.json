@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-shopkeeper",
+ "triangles": 12866,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-shopkeeper.glb",
+   "bytes": 254504
+  },
+  "blend": {
+   "name": "cozy-villager-shopkeeper.blend",
+   "bytes": 349189
+  },
+  "fbx": {
+   "name": "cozy-villager-shopkeeper.fbx",
+   "bytes": 293308
+  },
+  "obj": {
+   "name": "cozy-villager-shopkeeper-obj.zip",
+   "bytes": 157304
+  },
+  "usdz": {
+   "name": "cozy-villager-shopkeeper.usdz",
+   "bytes": 553192
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.149 x 0.849 x 1.898",
+  "triangles": 12866,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

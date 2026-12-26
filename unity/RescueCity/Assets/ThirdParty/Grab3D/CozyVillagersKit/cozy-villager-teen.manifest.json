@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-teen",
+ "triangles": 12146,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-teen.glb",
+   "bytes": 241300
+  },
+  "blend": {
+   "name": "cozy-villager-teen.blend",
+   "bytes": 339259
+  },
+  "fbx": {
+   "name": "cozy-villager-teen.fbx",
+   "bytes": 290716
+  },
+  "obj": {
+   "name": "cozy-villager-teen-obj.zip",
+   "bytes": 160592
+  },
+  "usdz": {
+   "name": "cozy-villager-teen.usdz",
+   "bytes": 523590
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.025 x 0.729 x 1.613",
+  "triangles": 12146,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-police-officer",
+ "triangles": 12190,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-police-officer.glb",
+   "bytes": 240304
+  },
+  "blend": {
+   "name": "cozy-villager-police-officer.blend",
+   "bytes": 340038
+  },
+  "fbx": {
+   "name": "cozy-villager-police-officer.fbx",
+   "bytes": 291244
+  },
+  "obj": {
+   "name": "cozy-villager-police-officer-obj.zip",
+   "bytes": 165599
+  },
+  "usdz": {
+   "name": "cozy-villager-police-officer.usdz",
+   "bytes": 524640
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.136 x 1.043 x 1.823",
+  "triangles": 12190,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}
