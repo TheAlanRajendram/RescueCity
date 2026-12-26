@@ -164,6 +164,9 @@ namespace RescueCity.CityWorld
         static void Destroy(UnityEngine.Object o)
         {
             if (!o) return;
+#if UNITY_EDITOR
+            if (UnityEditor.EditorUtility.IsPersistent(o)) return;
+#endif
             if (Application.isPlaying) UnityEngine.Object.Destroy(o);
             else DestroyImmediate(o);
         }

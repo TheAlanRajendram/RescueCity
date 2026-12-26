@@ -76,22 +76,43 @@ namespace RescueCity.CityWorld
 
         static bool SpawnBuildingPrefab(Ctx ctx, Building b, Block blk, string key, Transform parent)
         {
+            var entry = ctx.catalog.Find(key);
+            if (entry == null) return false;
             var side = b.kind == BuildingKind.Police || b.kind == BuildingKind.Fire || b.kind == BuildingKind.Hospital ? Vector3.back : RoadSide(b, blk);
-            var rot = Quaternion.LookRotation(side, Vector3.up);
-            var go = ctx.catalog.Instantiate(key, Vector3.zero, Quaternion.identity, parent, b.variant);
-            if (!go) return false;
+            bool swap = Mathf.Abs(side.x) > 0.5f;
+            float w = swap ? b.d : b.w, d = swap ? b.w : b.d;
+
+            // Pick the variant that fits the lot best (preferring the data's variant); reject anything that would need
+            // a strong or non-uniform stretch so the art keeps its proportions.
+            int best = -1;
+            Vector3 bestScale = Vector3.one;
+            float bestErr = float.MaxValue;
+            int count = entry.prefabs.Count;
+            for (int k = 0; k < count; k++)
+            {
+                int idx = (Mathf.Abs(b.variant) + k) % count;
+                var prefab = entry.prefabs[idx];
+                if (!prefab || !TryPrefabBounds(prefab, out var pb)) continue;
+                var size = pb.size * entry.scale;
+                if (!CatalogFit.TryFit(size.x, size.z, w, d, out var scale, out float err)) continue;
+                if (k == 0) err *= 0.8f;
+                if (err < bestErr)
+                {
+                    bestErr = err;
+                    best = idx;
+                    bestScale = scale;
+                }
+            }
+            if (best < 0) return false;
+
+            var go = Object.Instantiate(entry.prefabs[best], Vector3.zero, Quaternion.identity, parent);
             go.name = $"Building {b.id} ({key})";
+            go.transform.localScale = Vector3.Scale(go.transform.localScale * entry.scale, bestScale);
+            go.transform.rotation = Quaternion.LookRotation(side, Vector3.up);
             var renderers = go.GetComponentsInChildren<Renderer>();
             if (renderers.Length > 0)
             {
                 var bb = renderers[0].bounds;
-                foreach (var r in renderers) bb.Encapsulate(r.bounds);
-                bool swap = Mathf.Abs(side.x) > 0.5f;
-                float w = swap ? b.d : b.w, d = swap ? b.w : b.d;
-                var s = go.transform.localScale;
-                go.transform.localScale = new Vector3(s.x * w / Mathf.Max(0.01f, bb.size.x), s.y * b.h / Mathf.Max(0.01f, bb.size.y), s.z * d / Mathf.Max(0.01f, bb.size.z));
-                go.transform.rotation = rot;
-                bb = renderers[0].bounds;
                 foreach (var r in renderers) bb.Encapsulate(r.bounds);
                 go.transform.position += new Vector3(b.x - bb.center.x, CityLayout.CurbHeight - 0.05f - bb.min.y, b.z - bb.center.z);
             }
@@ -101,6 +122,25 @@ namespace RescueCity.CityWorld
             return true;
         }
 
+        static bool TryPrefabBounds(GameObject prefab, out Bounds b)
+        {
+            b = default;
+            var rs = prefab.GetComponentsInChildren<Renderer>(true);
+            if (rs.Length == 0) return false;
+            var inv = prefab.transform.worldToLocalMatrix;
+            bool first = true;
+            foreach (var r in rs)
+            {
+                var rb = r.bounds;
+                var c = inv.MultiplyPoint3x4(rb.center);
+                var e = inv.MultiplyVector(rb.extents);
+                var lb = new Bounds(c, new Vector3(Mathf.Abs(e.x), Mathf.Abs(e.y), Mathf.Abs(e.z)) * 2f);
+                if (first) b = lb;
+                else b.Encapsulate(lb);
+                first = false;
+            }
+            return true;
+        }
         // ------------------------------------------------------------------ shared pieces
 
         const float StoreEps = 1.5f / 1280f;

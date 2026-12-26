@@ -66,6 +66,16 @@ namespace RescueCity.CityWorld.Tests
     public class GeometryHelperTests
     {
         [Test]
+        public void CatalogFit_RejectsStretchAndExtremeScale()
+        {
+            Assert.IsTrue(CatalogFit.TryFit(13f, 11f, 13.5f, 11.5f, out var s, out _));
+            Assert.AreEqual(s.y, Mathf.Sqrt(s.x * s.z), 1e-4f, "height follows the uniform part");
+            Assert.IsFalse(CatalogFit.TryFit(12f, 12f, 74f, 42f, out _, out _), "toy-sized station on a 74x42 lot");
+            Assert.IsFalse(CatalogFit.TryFit(12f, 13.4f, 26f, 26f, out _, out _), "small shop on a big lot");
+            Assert.IsFalse(CatalogFit.TryFit(10f, 10f, 12f, 8.5f, out _, out _), "more than 15% non-uniform stretch");
+        }
+
+        [Test]
         public void FloorRect_FacesUp_AndWallFacing_FacesOutward()
         {
             var acc = new MeshAccumulator();
