@@ -1,0 +1,16 @@
+{
+    "name": "RescueCity.Contracts",
+    "rootNamespace": "RescueCity.Contracts",
+    "references": [
+        "RescueCity.Logic"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

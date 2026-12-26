@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd818f3beaf392b42ab5201763bb8be2, type: 3}
+  m_Name: PrefabCatalog
+  m_EditorClassIdentifier: RescueCity.Contracts::RescueCity.Contracts.PrefabCatalog
+  entries:
+  - key: building/tower
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/office
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/shop
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/house
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/warehouse
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/police
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/fire
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: building/hospital
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/sedan
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/hatch
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/van
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/pickup
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/bus
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/police
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/firetruck
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: vehicle/ambulance
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: character/adult
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: character/child
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: character/police
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: character/firefighter
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: character/paramedic
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: animal/cat
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: animal/dog
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: animal/bird
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/tree
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/lamp
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/hydrant
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/bench
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/bush
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/container
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/bin
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/planter
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/fountain
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/playground
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/crane
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/trafficlight
+    prefabs: []
+    scale: 1
+    notes: 
+  - key: prop/busstop
+    prefabs: []
+    scale: 1
+    notes: 
