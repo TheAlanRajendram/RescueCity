@@ -1,0 +1,47 @@
+{
+ "slug": "swing-set",
+ "triangles": 19740,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "swing-set.glb",
+   "bytes": 2071072
+  },
+  "blend": {
+   "name": "swing-set.blend",
+   "bytes": 1705798
+  },
+  "fbx": {
+   "name": "swing-set.fbx",
+   "bytes": 3567340
+  },
+  "obj": {
+   "name": "swing-set-obj.zip",
+   "bytes": 2300095
+  },
+  "usdz": {
+   "name": "swing-set.usdz",
+   "bytes": 3460289
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "3.600 x 2.018 x 2.430",
+  "triangles": 19740,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "wooden double swing set, 3.6 m beam at 2.3 m, frame footprint approx. 3.6 x 2.0 m, seats 47 cm wide at 44 cm height",
+  "notes": "light wood A-frame with steel gusset plates and bolts; two swings on thick steel chains (19 links each), rubber belt seats in coral red and sky blue. Swings are separate objects 'swing-set_swing_a' / 'swing-set_swing_b' with their origin on the bearing bolt axis (rotate around local X to swing, about +-60 degrees). Front faces -Y; no text",
+  "set": "Cozy Playground & Gym Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

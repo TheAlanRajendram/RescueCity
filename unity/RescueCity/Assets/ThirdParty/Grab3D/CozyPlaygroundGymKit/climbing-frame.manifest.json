@@ -1,0 +1,55 @@
+{
+ "slug": "climbing-frame",
+ "triangles": 27468,
+ "texture_px": 2048,
+ "triangles_light": 13734,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "climbing-frame.glb",
+   "bytes": 1594576
+  },
+  "blend": {
+   "name": "climbing-frame.blend",
+   "bytes": 1564060
+  },
+  "fbx": {
+   "name": "climbing-frame.fbx",
+   "bytes": 2913932
+  },
+  "obj": {
+   "name": "climbing-frame-obj.zip",
+   "bytes": 1619080
+  },
+  "usdz": {
+   "name": "climbing-frame.usdz",
+   "bytes": 2669684
+  },
+  "glb_light": {
+   "name": "climbing-frame-light.glb",
+   "bytes": 767420
+  },
+  "fbx_light": {
+   "name": "climbing-frame-light.fbx",
+   "bytes": 1514220
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.283 x 1.826 x 2.192",
+  "triangles": 27468,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "wooden climbing frame / jungle gym cube 1.8 x 1.8 x 2.0 m (with fireman's pole 2.3 m wide), inner platform at 1.0 m",
+  "notes": "light wood posts and rails with yellow ball caps; front: sky-blue climbing wall with coral, yellow and mint holds; right: rope climbing net of thick strands with coral cross connectors; back: steel ladder rungs; top: steel monkey bars; inside: half platform; left: fireman's pole. No moving parts, no text",
+  "set": "Cozy Playground & Gym Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

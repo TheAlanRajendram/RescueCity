@@ -1,0 +1,205 @@
+{
+    "source": "police-car-cozy.glb",
+    "materials": [
+        {
+            "name": "police-car-cozy_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/police-car-cozy/police-car-cozy_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/police-car-cozy/police-car-cozy_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyPoliceEmergencyKit/Textures/police-car-cozy/police-car-cozy_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_lightbar_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_lightbar_base_blue_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_beacon_blue_glow_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.23993565142154694,
+                "g": 0.4394837021827698,
+                "b": 1.0092114210128784,
+                "a": 1.0092114210128784
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_tire_x",
+            "baseColor": {
+                "r": 0.04970656707882881,
+                "g": 0.05951123684644699,
+                "b": 0.08437620848417282,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8199999928474426,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_paint_white_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.9301108717918396,
+                "b": 0.9046611785888672,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_paint_police_blue_x",
+            "baseColor": {
+                "r": 0.14995978772640228,
+                "g": 0.2746773064136505,
+                "b": 0.6307571530342102,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.36000001430511475,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "police-car-cozy_window_glass_x",
+            "baseColor": {
+                "r": 0.09305896610021591,
+                "g": 0.15896083414554596,
+                "b": 0.2622506618499756,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

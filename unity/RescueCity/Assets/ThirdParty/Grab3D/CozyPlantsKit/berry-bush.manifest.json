@@ -1,0 +1,47 @@
+{
+ "slug": "berry-bush",
+ "triangles": 14742,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "berry-bush.glb",
+   "bytes": 1433752
+  },
+  "blend": {
+   "name": "berry-bush.blend",
+   "bytes": 1462427
+  },
+  "fbx": {
+   "name": "berry-bush.fbx",
+   "bytes": 2557244
+  },
+  "obj": {
+   "name": "berry-bush-obj.zip",
+   "bytes": 1680326
+  },
+  "usdz": {
+   "name": "berry-bush.usdz",
+   "bytes": 2214660
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "0.882 x 0.876 x 0.871",
+  "triangles": 14742,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-10-19",
+  "real_size": "berry bush, approx. 0.85 m wide, 0.9 m tall",
+  "notes": "bush centred on the origin, soil mound base at z = 0; short woody stems branching into many twigs with oval softly serrated leaves, glossy berry clusters on the outside: hanging red currant strings and bunches of blue berries with small crowns; thick two-sided leaves (no alpha cards); no moving parts",
+  "set": "Cozy Plants Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

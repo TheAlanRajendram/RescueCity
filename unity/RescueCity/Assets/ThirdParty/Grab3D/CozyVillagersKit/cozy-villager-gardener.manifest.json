@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-gardener",
+ "triangles": 13792,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-gardener.glb",
+   "bytes": 274536
+  },
+  "blend": {
+   "name": "cozy-villager-gardener.blend",
+   "bytes": 378202
+  },
+  "fbx": {
+   "name": "cozy-villager-gardener.fbx",
+   "bytes": 330588
+  },
+  "obj": {
+   "name": "cozy-villager-gardener-obj.zip",
+   "bytes": 186808
+  },
+  "usdz": {
+   "name": "cozy-villager-gardener.usdz",
+   "bytes": 593593
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.159 x 1.013 x 1.689",
+  "triangles": 13792,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

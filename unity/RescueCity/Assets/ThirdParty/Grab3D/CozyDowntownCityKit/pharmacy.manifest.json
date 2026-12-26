@@ -1,0 +1,55 @@
+{
+ "slug": "pharmacy",
+ "triangles": 32574,
+ "texture_px": 2048,
+ "triangles_light": 18828,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "pharmacy.glb",
+   "bytes": 1969300
+  },
+  "blend": {
+   "name": "pharmacy.blend",
+   "bytes": 1344777
+  },
+  "fbx": {
+   "name": "pharmacy.fbx",
+   "bytes": 2559052
+  },
+  "obj": {
+   "name": "pharmacy-obj.zip",
+   "bytes": 1028451
+  },
+  "usdz": {
+   "name": "pharmacy.usdz",
+   "bytes": 2755582
+  },
+  "glb_light": {
+   "name": "pharmacy-light.glb",
+   "bytes": 1139988
+  },
+  "fbx_light": {
+   "name": "pharmacy-light.fbx",
+   "bytes": 1626780
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "12.000 x 13.385 x 8.760",
+  "triangles": 32574,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "two-storey pharmacy on a 12 x 12 m city lot, 9.1 m tall to the parapet",
+  "notes": "exterior only (closed building, no interior); front faces -Y, flush with the front lot line; side and rear walls stay inside the 12 x 12 m lot so buildings line up seamlessly; transparent shop windows with shelves of small tins and bottles; round blade sign with a two-tone capsule symbol, no cross, no text, no brand; no movable parts",
+  "set": "Cozy Downtown City Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

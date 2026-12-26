@@ -1,0 +1,47 @@
+{
+ "slug": "taxi",
+ "triangles": 33009,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "taxi.glb",
+   "bytes": 1485176
+  },
+  "blend": {
+   "name": "taxi.blend",
+   "bytes": 1326483
+  },
+  "fbx": {
+   "name": "taxi.fbx",
+   "bytes": 2856524
+  },
+  "obj": {
+   "name": "taxi-obj.zip",
+   "bytes": 1310696
+  },
+  "usdz": {
+   "name": "taxi.usdz",
+   "bytes": 2494603
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.896 x 4.786 x 1.740",
+  "triangles": 33009,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "taxi (sedan), approx. 4.7 x 1.8 x 1.7 m (L x W x H incl. roof sign), wheel diameter 0.66 m",
+  "notes": "front faces -Y; 4 wheels are separate objects with origin on the axle (rotate around local X to roll); opaque tinted windows, no interior; generic word TAXI on the roof sign in grab3d's own stroke lettering (no font), neutral checker band, no brand, no other text",
+  "set": "Cozy Vehicles Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

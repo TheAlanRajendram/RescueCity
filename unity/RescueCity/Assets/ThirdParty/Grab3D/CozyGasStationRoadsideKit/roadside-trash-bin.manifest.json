@@ -1,0 +1,47 @@
+{
+ "slug": "roadside-trash-bin",
+ "triangles": 9440,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "roadside-trash-bin.glb",
+   "bytes": 773332
+  },
+  "blend": {
+   "name": "roadside-trash-bin.blend",
+   "bytes": 647887
+  },
+  "fbx": {
+   "name": "roadside-trash-bin.fbx",
+   "bytes": 1465116
+  },
+  "obj": {
+   "name": "roadside-trash-bin-obj.zip",
+   "bytes": 784448
+  },
+  "usdz": {
+   "name": "roadside-trash-bin.usdz",
+   "bytes": 1343264
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "0.600 x 0.600 x 1.052",
+  "triangles": 9440,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "retro roadside trash bin, approx. 0.62 m diameter, 1.06 m tall",
+  "notes": "original cozy 1950s style litter bin: round mint drum on a slate base with chrome strip, cream middle band between two chrome rings, red round emblem with a cream star, chrome speed lines on both sides, red domed hood with chrome rim and knob and a front opening; movable swing flap 'roadside-trash-bin_flap' (origin on the top hinge, rotate about X, swings inward); no text, no brand",
+  "set": "Cozy Gas Station & Roadside Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

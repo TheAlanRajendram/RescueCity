@@ -1,0 +1,280 @@
+{
+    "source": "office-tower.glb",
+    "materials": [
+        {
+            "name": "office-tower_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/office-tower/office-tower_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/office-tower/office-tower_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/office-tower/office-tower_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_glass_blue_x",
+            "baseColor": {
+                "r": 0.3324515223503113,
+                "g": 0.5840784311294556,
+                "b": 0.7758222222328186,
+                "a": 1.0
+            },
+            "metallic": 0.10000000149011612,
+            "roughness": 0.15000000596046448,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_band_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_mullion_dark_x",
+            "baseColor": {
+                "r": 0.07227185368537903,
+                "g": 0.09084171056747437,
+                "b": 0.11697066575288773,
+                "a": 1.0
+            },
+            "metallic": 0.30000001192092896,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_plants_sage_x",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.5711248517036438,
+                "b": 0.3277781009674072,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.800000011920929,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_accent_sky_x",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_helipad_dark_x",
+            "baseColor": {
+                "r": 0.1119324266910553,
+                "g": 0.13286831974983215,
+                "b": 0.16202937066555023,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.75,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_star_butter_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.44999998807907104,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_concrete_x",
+            "baseColor": {
+                "r": 0.68668532371521,
+                "g": 0.672443151473999,
+                "b": 0.6444796919822693,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8500000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_planter_cream_x",
+            "baseColor": {
+                "r": 0.9046611785888672,
+                "g": 0.838798999786377,
+                "b": 0.7230551242828369,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.699999988079071,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "office-tower_lamp_mint_x",
+            "baseColor": {
+                "r": 0.2746773064136505,
+                "g": 0.6514056324958801,
+                "b": 0.4677838087081909,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

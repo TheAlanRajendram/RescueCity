@@ -1,0 +1,55 @@
+{
+ "slug": "fire-station",
+ "triangles": 23604,
+ "texture_px": 2048,
+ "triangles_light": 13500,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "fire-station.glb",
+   "bytes": 1677500
+  },
+  "blend": {
+   "name": "fire-station.blend",
+   "bytes": 1154927
+  },
+  "fbx": {
+   "name": "fire-station.fbx",
+   "bytes": 2140060
+  },
+  "obj": {
+   "name": "fire-station-obj.zip",
+   "bytes": 992286
+  },
+  "usdz": {
+   "name": "fire-station.usdz",
+   "bytes": 2300200
+  },
+  "glb_light": {
+   "name": "fire-station-light.glb",
+   "bytes": 895812
+  },
+  "fbx_light": {
+   "name": "fire-station-light.fbx",
+   "bytes": 1218460
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "20.350 x 17.800 x 18.280",
+  "triangles": 23604,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "two-storey fire station, hall 16 x 12 m (8.9 m tall) with three 3.6 x 4.2 m bay doors, hose tower 18.3 m tall; overall approx. 20.4 x 17.8 m incl. apron",
+  "notes": "exterior only (closed building, opaque windows, no interior); front faces -Y; generic 'FIRE' lettering in grab3d's own stroke font, no brand; bay doors closed, no movable parts",
+  "set": "Cozy Buildings Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

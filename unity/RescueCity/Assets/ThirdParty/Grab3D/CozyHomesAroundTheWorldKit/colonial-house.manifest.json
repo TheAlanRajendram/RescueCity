@@ -1,0 +1,55 @@
+{
+ "slug": "colonial-house",
+ "triangles": 39867,
+ "texture_px": 2048,
+ "triangles_light": 21294,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "colonial-house.glb",
+   "bytes": 3052728
+  },
+  "blend": {
+   "name": "colonial-house.blend",
+   "bytes": 2004718
+  },
+  "fbx": {
+   "name": "colonial-house.fbx",
+   "bytes": 3525372
+  },
+  "obj": {
+   "name": "colonial-house-obj.zip",
+   "bytes": 1853285
+  },
+  "usdz": {
+   "name": "colonial-house.usdz",
+   "bytes": 3988853
+  },
+  "glb_light": {
+   "name": "colonial-house-light.glb",
+   "bytes": 1604536
+  },
+  "fbx_light": {
+   "name": "colonial-house-light.fbx",
+   "bytes": 1829932
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "14.330 x 12.094 x 10.320",
+  "triangles": 39867,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-10-19",
+  "real_size": "two-storey colonial house with full-width double gallery, 12 x 8 m house, approx. 14.3 x 12.1 m incl. gallery, steps and roof overhang, 10.3 m tall incl. chimneys",
+  "notes": "exterior only (closed building, opaque windows, no interior); front faces -Y; the front door (colonial-house_door_l) is a separate object with its origin on the hinge axis (left side seen from outside), rotate around local Z to open outwards; door frame is colonial-house_frame; no signs, no house number, no text",
+  "set": "Cozy Homes Around the World Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

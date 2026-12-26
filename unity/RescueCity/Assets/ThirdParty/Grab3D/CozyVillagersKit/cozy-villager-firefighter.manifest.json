@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-firefighter",
+ "triangles": 12368,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-firefighter.glb",
+   "bytes": 245184
+  },
+  "blend": {
+   "name": "cozy-villager-firefighter.blend",
+   "bytes": 347078
+  },
+  "fbx": {
+   "name": "cozy-villager-firefighter.fbx",
+   "bytes": 297308
+  },
+  "obj": {
+   "name": "cozy-villager-firefighter-obj.zip",
+   "bytes": 168911
+  },
+  "usdz": {
+   "name": "cozy-villager-firefighter.usdz",
+   "bytes": 532672
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.189 x 1.042 x 1.846",
+  "triangles": 12368,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

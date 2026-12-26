@@ -1,0 +1,380 @@
+{
+    "source": "pharmacy.glb",
+    "materials": [
+        {
+            "name": "pharmacy_body_pbr",
+            "baseColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "metallic": 1.0,
+            "roughness": 1.0,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/pharmacy/pharmacy_1_basecolor.jpg",
+            "normalTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/pharmacy/pharmacy_0_normal.jpg",
+            "ormTex": "Assets/ThirdParty/Grab3D/CozyDowntownCityKit/Textures/pharmacy/pharmacy_2_mr.jpg",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_white_x",
+            "baseColor": {
+                "r": 0.9646862745285034,
+                "g": 0.9386857151985168,
+                "b": 0.8962693810462952,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_mint_x",
+            "baseColor": {
+                "r": 0.2746773064136505,
+                "g": 0.6514056324958801,
+                "b": 0.4677838087081909,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_window_glass_x",
+            "baseColor": {
+                "r": 0.3324515223503113,
+                "g": 0.5840784311294556,
+                "b": 0.7758222222328186,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.11999999731779099,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_metal_dark_x",
+            "baseColor": {
+                "r": 0.07227185368537903,
+                "g": 0.09084171056747437,
+                "b": 0.11697066575288773,
+                "a": 1.0
+            },
+            "metallic": 0.30000001192092896,
+            "roughness": 0.4000000059604645,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_stone_x",
+            "baseColor": {
+                "r": 0.48514994978904724,
+                "g": 0.4564110338687897,
+                "b": 0.423267662525177,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.8500000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_coral_x",
+            "baseColor": {
+                "r": 0.8549926280975342,
+                "g": 0.19806931912899017,
+                "b": 0.14995978772640228,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_brass_x",
+            "baseColor": {
+                "r": 0.8631572127342224,
+                "g": 0.5457244515419006,
+                "b": 0.10224173218011856,
+                "a": 1.0
+            },
+            "metallic": 0.4000000059604645,
+            "roughness": 0.3499999940395355,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_pink_x",
+            "baseColor": {
+                "r": 0.9046611785888672,
+                "g": 0.38132601976394653,
+                "b": 0.533276379108429,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_sage_x",
+            "baseColor": {
+                "r": 0.3967552185058594,
+                "g": 0.5711248517036438,
+                "b": 0.3277781009674072,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_sky_blue_x",
+            "baseColor": {
+                "r": 0.20507873594760895,
+                "g": 0.48514994978904724,
+                "b": 0.8069522380828857,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_butter_yellow_x",
+            "baseColor": {
+                "r": 0.9215818643569946,
+                "g": 0.6444796919822693,
+                "b": 0.16826939582824707,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_lavender_x",
+            "baseColor": {
+                "r": 0.4677838087081909,
+                "g": 0.37123769521713257,
+                "b": 0.7454041838645935,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_peach_x",
+            "baseColor": {
+                "r": 0.9301108717918396,
+                "g": 0.46207699179649353,
+                "b": 0.27049779891967773,
+                "a": 1.0
+            },
+            "metallic": 0.0,
+            "roughness": 0.6000000238418579,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "OPAQUE",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        },
+        {
+            "name": "pharmacy_shop_glass_x",
+            "baseColor": {
+                "r": 0.7230551242828369,
+                "g": 0.8796223998069763,
+                "b": 0.9046611785888672,
+                "a": 0.10000000149011612
+            },
+            "metallic": 0.0,
+            "roughness": 0.05000000074505806,
+            "emissive": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 1.0
+            },
+            "alphaMode": "BLEND",
+            "alphaCutoff": 0.5,
+            "doubleSided": true,
+            "normalScale": 1.0,
+            "baseTex": "",
+            "normalTex": "",
+            "ormTex": "",
+            "emissiveTex": ""
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "police-station-building",
+ "triangles": 35400,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "police-station-building.glb",
+   "bytes": 2107108
+  },
+  "blend": {
+   "name": "police-station-building.blend",
+   "bytes": 1340359
+  },
+  "fbx": {
+   "name": "police-station-building.fbx",
+   "bytes": 2801900
+  },
+  "obj": {
+   "name": "police-station-building-obj.zip",
+   "bytes": 1050635
+  },
+  "usdz": {
+   "name": "police-station-building.usdz",
+   "bytes": 2878589
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "12.000 x 12.000 x 11.000",
+  "triangles": 35400,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "two storey police station on a 12 x 12 m grid lot, 8.45 m to the parapet, radio mast top 11.0 m",
+  "notes": "lot 12 x 12 m, front faces -Y; side and rear walls flush with the lot lines, facade set back 2 m, nothing extends past the lot; soft police blue ground floor, cream upper floor, blue and white check band on the parapet; movable glass entrance doors 'police-station-building_entrance_door_l/_r' and garage doors 'police-station-building_garage_door_l/_r' (origin on the hinge, rotate around Z); waiting hall with check floor, counter, notice board and bench, garage with cone shelf; blue lanterns, canopy and ceiling lights are emissive (not baked); clock without numerals; roof with radio mast, siren, AC unit and skylight; no text, no numbers, no badge",
+  "set": "Cozy Police & Emergency Services Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "police-station",
+ "triangles": 17736,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "police-station.glb",
+   "bytes": 1344916
+  },
+  "blend": {
+   "name": "police-station.blend",
+   "bytes": 898188
+  },
+  "fbx": {
+   "name": "police-station.fbx",
+   "bytes": 1654812
+  },
+  "obj": {
+   "name": "police-station-obj.zip",
+   "bytes": 748538
+  },
+  "usdz": {
+   "name": "police-station.usdz",
+   "bytes": 1844481
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "15.340 x 14.340 x 13.900",
+  "triangles": 17736,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "two-storey police station, approx. 15.3 x 14.3 m incl. entrance steps, 13.9 m tall to the top of the radio mast (7.9 m to the parapet)",
+  "notes": "exterior only (closed building, opaque windows, no interior); front faces -Y; generic 'POLICE' lettering in grab3d's own stroke font, no badge, no brand; no movable parts",
+  "set": "Cozy Buildings Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

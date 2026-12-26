@@ -14,150 +14,226 @@ MonoBehaviour:
   m_EditorClassIdentifier: RescueCity.Contracts::RescueCity.Contracts.PrefabCatalog
   entries:
   - key: building/tower
-    prefabs: []
+    prefabs:
+    - {fileID: 1253998349600722581, guid: 7c922b3ed441d7440a6ab677a4f52528, type: 3}
+    - {fileID: 6491506909648234929, guid: 5162cc2f4a522e94d9af23844b4e54a1, type: 3}
+    - {fileID: 9009839345451900481, guid: cdce524136f305b4399fcbf26d009cbd, type: 3}
+    - {fileID: 1492887072262655946, guid: 6dc1b381a2bbab641b8cfd8132f8b0d5, type: 3}
     scale: 1
-    notes: 
+    notes: 'Grab3D Cozy kits (CC0). Real size, pivot ground-centre, entrance faces +Z. Native footprints 24-39 m, 51-117 m tall: scale X/Z/Y to the CityGen AABB (non-uniform is fine). BoxCollider on Building layer.'
   - key: building/office
-    prefabs: []
+    prefabs:
+    - {fileID: 2157312637736874351, guid: 5be67dc24dc6f0648bc0db68c7fe023a, type: 3}
+    - {fileID: 2835856501074076423, guid: 5719fb00f26582848a522ee5bd0ae3da, type: 3}
+    - {fileID: 1472755430690942217, guid: 88a6bb62710999240be9a621e0796f61, type: 3}
+    - {fileID: 7872447262924562755, guid: 740511c5c6e39c744999b99d14c818f9, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 24-36 m wide, 17-30 m tall. Scale to the lot. BoxCollider on Building layer.
   - key: building/shop
-    prefabs: []
+    prefabs:
+    - {fileID: 5797764430501074166, guid: e5dec5ae70ac4be458bf60063b0c03c6, type: 3}
+    - {fileID: 869465012602085786, guid: 0bdea8c8b19b80b4d844b911f74cdb78, type: 3}
+    - {fileID: 2626835671349182642, guid: b0c8f5c9476c9644398deff84f608a6c, type: 3}
+    - {fileID: 1166120846900250157, guid: cec7250efb0a18b49963bc132d652ee1, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). ~12-13 m lots, 5.7-16 m tall. Scale to the lot. BoxCollider on Building layer.
   - key: building/house
-    prefabs: []
+    prefabs:
+    - {fileID: 1286171182950173809, guid: 7ae337b2e9efb10498b780d5e0ba36b3, type: 3}
+    - {fileID: 8485483875641462121, guid: 75defb442d2cd1540a0eb5d3daa4be61, type: 3}
+    - {fileID: 1671424326913310023, guid: 23dbc662c8fcdbc46a39e60eace1655a, type: 3}
+    - {fileID: 974773115466310333, guid: 69932e007528a4643a7b6cbc42467a3b, type: 3}
+    - {fileID: 7157975330863660403, guid: 26ab30ff31b246d4fa9d3e0f219ba2de, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 9-15 m wide, 6-10 m tall incl. roof. Front door faces +Z. BoxCollider on Building layer.
   - key: building/warehouse
-    prefabs: []
+    prefabs:
+    - {fileID: 980126169644179648, guid: e4b8d0580e582f9408f90c971b8a47a2, type: 3}
+    - {fileID: 7685755202814368682, guid: 2db408615118931419c0d8d44a5b9113, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 44x39x9.5 m hall, 49x27.5x24 m factory. Scale to the lot.
   - key: building/police
-    prefabs: []
+    prefabs:
+    - {fileID: 1648892268879336080, guid: fa9c83454e7c5bc489de00b0f9d98161, type: 3}
+    - {fileID: 8027576074786913607, guid: 1e362ecc1462e2f4eb6f3f2190489d64, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Police & Emergency kit (CC0). 12x12x11 m (variant 0), 15x14x14 m (variant 1); CityGen station lots are 74x42 m - scale up or place on part of the lot.
   - key: building/fire
-    prefabs: []
+    prefabs:
+    - {fileID: 2527964464241439163, guid: ebd786ab6f9c1a24aaca471b1cca5ba5, type: 3}
+    - {fileID: 1582091239552317356, guid: 8aab888163c4d6e42b47e57f6e9495f6, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 24x12x14 m with 3 engine bays (variant 0), 20x18x18 m (variant 1).
   - key: building/hospital
-    prefabs: []
+    prefabs:
+    - {fileID: 2722397262045509446, guid: dc1c7dc31d5c27b46a768f84db9b20fc, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 27x24x20 m, helipad on roof, neutral 'H' signs (no red cross).
   - key: vehicle/sedan
-    prefabs: []
+    prefabs:
+    - {fileID: 6869153986767678734, guid: 9f6e8fab7c8a09a4ba841d757c5161f5, type: 3}
+    - {fileID: 6793596482628855038, guid: 0ff8a24f5d1229a42a9d3eaca85eef45, type: 3}
+    - {fileID: 6753080983523063589, guid: 9069e4fb9eeb10e4eb94eeb10f3a7f6d, type: 3}
     scale: 1
-    notes: 
+    notes: 'Grab3D Cozy Vehicles (CC0). Visual only: Body, Wheel_FL/FR/RL/RR (pivot on axle, roll around local X), Headlights, BrakeLights markers. Forward +Z, pivot ground-centre.'
   - key: vehicle/hatch
-    prefabs: []
+    prefabs:
+    - {fileID: 5083568170840764300, guid: 459b7463e93e4d44dbf0b948ed04a6e1, type: 3}
+    - {fileID: 8532752308685720669, guid: dca0edc209d05a6408fed14d1f8787cb, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). Same rig names as sedan.
   - key: vehicle/van
-    prefabs: []
+    prefabs:
+    - {fileID: 6508667122479690742, guid: fc80ac5d82dacc048a8f0c13ba5e0e09, type: 3}
+    - {fileID: 8614753899774948397, guid: 6f4b43369006e03468af6949599b92f1, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). Same rig names as sedan.
   - key: vehicle/pickup
-    prefabs: []
+    prefabs:
+    - {fileID: 2004440591945386637, guid: 9455338e02c15e547840cc1ddc6dde1b, type: 3}
+    - {fileID: 5903618245327754811, guid: 3ae2352de731a5f4f9a6e0c8177447bf, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). Same rig names as sedan.
   - key: vehicle/bus
-    prefabs: []
+    prefabs:
+    - {fileID: 3712160218243329210, guid: 9e107f6cb6f2e294cb6c8cd4ad44ab89, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 12.4 m city bus. Same rig names as sedan.
   - key: vehicle/police
-    prefabs: []
+    prefabs:
+    - {fileID: 7250085143419769765, guid: 0af5260fbd76c3b47a876e70dd1920c4, type: 3}
+    - {fileID: 4609166954634237860, guid: 5059fb9d207076e49b0ce38c8208d384, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). Adds Siren_Red/Siren_Blue markers on the light bar.
   - key: vehicle/firetruck
-    prefabs: []
+    prefabs:
+    - {fileID: 3867409413629694738, guid: ff4256afe46e7ed4b8443c225de93c26, type: 3}
+    - {fileID: 2180201573455542212, guid: fc63e6cec88486143892203b4d0d96dc, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). LadderPivot holds the ladder (rotate around local X to raise), HoseMount at the rear, Siren_Red/Siren_Blue on the light bar.
   - key: vehicle/ambulance
-    prefabs: []
+    prefabs:
+    - {fileID: 7177854935872031315, guid: 2fe55297471a4ab48af081574b4b301d, type: 3}
+    - {fileID: 5898718327133238910, guid: 5992799ec1f11704a814c12c0f86a23d, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). Siren_Red/Siren_Blue markers.
   - key: character/adult
-    prefabs: []
+    prefabs:
+    - {fileID: 4165536860375532579, guid: 2771acabfc638cd40a9ce6d92a5f29ec, type: 3}
+    - {fileID: 5205371849530879493, guid: 7b62b9719dacfa044bbe07160cc12f0d, type: 3}
+    - {fileID: 6282055864992799480, guid: 18e24693404c65f4f9f86d747b1e6452, type: 3}
+    - {fileID: 7953887426217026272, guid: d8a208ac014bbb44a889ded543eec905, type: 3}
+    - {fileID: 6585086566725067712, guid: 0065930580d330647855dd96af4d85b3, type: 3}
+    - {fileID: 1101755971769205235, guid: 1fed2b2103b74d64088ce8f68bd335ee, type: 3}
+    - {fileID: 8517196869330099780, guid: b34db5cf22db20148b7df51b6e7ad758, type: 3}
+    - {fileID: 7784005099231867750, guid: 59cfe4d89ed97ba4380b5cbf71436bf3, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Cozy Villagers (CC0), auto-rigged as Humanoid by ArtLibraryBuilder; Animator 'Character' (Speed m/s, Grounded, Jump, InVehicle, Spray, Wave) with Quaternius UAL clips (CC0).
   - key: character/child
-    prefabs: []
+    prefabs:
+    - {fileID: 4872526841640550070, guid: 89f962e0d91245944918c16c3be92d57, type: 3}
+    - {fileID: 4545036710377476125, guid: 528ddeb0f7945634f90e7d38be537dec, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Cozy Villagers kid/teen (CC0), Humanoid, same Animator as adults.
   - key: character/police
-    prefabs: []
+    prefabs:
+    - {fileID: 3897756823277570431, guid: 4705bd9b649cec341bc85d55b6e0032f, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D cozy police officer (CC0), Humanoid, same Animator.
   - key: character/firefighter
-    prefabs: []
+    prefabs:
+    - {fileID: 6963735357071648564, guid: c046ed23ed1081744b469920a24e1286, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D cozy firefighter (CC0), Humanoid, same Animator.
   - key: character/paramedic
-    prefabs: []
+    prefabs:
+    - {fileID: 5910059690684033895, guid: d669c75115e0402408b6ba03913e9781, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D cozy doctor (white coat, CC0) used as paramedic, Humanoid, same Animator.
   - key: animal/cat
-    prefabs: []
+    prefabs:
+    - {fileID: 5392150575019128710, guid: ac4e94ec740cd0c46953fbcc065500de, type: 3}
     scale: 1
-    notes: 
+    notes: Vuena free low-poly animals (CC0). Generic rig; Animator 'Animal_Cat' (Speed, Grounded, Jump) on the Model child.
   - key: animal/dog
-    prefabs: []
+    prefabs:
+    - {fileID: 8585121023582315284, guid: d465fe5a307213b459c0509443da2b66, type: 3}
     scale: 1
-    notes: 
+    notes: Quaternius Shiba Inu (CC0, via poly.pizza). Generic rig; Animator 'Animal_Dog' (Speed, Grounded, Jump) on the Model child.
   - key: animal/bird
-    prefabs: []
+    prefabs:
+    - {fileID: 8051068820769852798, guid: 12b1e9f51432bad4fa0a6e42ccaa6b0f, type: 3}
     scale: 1
-    notes: 
+    notes: 'Vuena owl (CC0) - no CC0 pigeon/sparrow found. Generic rig; Animator ''Animal_Bird'' (Speed: 0 idle, >0 fly).'
   - key: prop/tree
-    prefabs: []
+    prefabs:
+    - {fileID: 4944010196831519150, guid: 0a84376a94b216a4ea6c7cd6024b25ea, type: 3}
+    - {fileID: 7868896627946753592, guid: 7c629d1fe22040a4b8f126e2e4f15886, type: 3}
+    - {fileID: 7234412189104126084, guid: 9c12169d2c37e1a44a38bf5b2b801787, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Cozy Nature (CC0). 6-8 m wide stylised trees, trunk CapsuleCollider on Prop layer.
   - key: prop/lamp
-    prefabs: []
+    prefabs:
+    - {fileID: 7986123675574762440, guid: d68389566e627e348823183781fad79c, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Urban Street (CC0). 8 m street light, arm points +Z; LED panel child 'street-light_led_panel' is emissive.
   - key: prop/hydrant
-    prefabs: []
+    prefabs:
+    - {fileID: 6595830140203367754, guid: 5b408ce4f903c864685e7832cb9d0b22, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Urban Street (CC0). 0.74 m.
   - key: prop/bench
-    prefabs: []
+    prefabs:
+    - {fileID: 4359480929701922879, guid: 134b997684f94f34cb8ab5cb86a9f3fc, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Urban Street (CC0). 1.8 m, seat faces +Z.
   - key: prop/bush
-    prefabs: []
+    prefabs:
+    - {fileID: 1541621098836386689, guid: 9f1b14e875b2fe945a0e825d6aa166cf, type: 3}
+    - {fileID: 6628639779881043620, guid: a587ea2ad68f51a40904c335c5cea253, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). ~1 m bushes.
   - key: prop/container
-    prefabs: []
+    prefabs:
+    - {fileID: 777911018994667881, guid: f28d2a9d9761a9147a9fa0485a746370, type: 3}
     scale: 1
-    notes: 
+    notes: 'Grab3D (CC0). 20 ft ISO container (6.1 m long along Z). CityGen uses 12.2 m (40 ft) footprints: scale Z by 2 or place two.'
   - key: prop/bin
-    prefabs: []
+    prefabs:
+    - {fileID: 5141592861539008665, guid: 07858c2419e068f429a3c7019be10539, type: 3}
+    - {fileID: 7953948670259338849, guid: 4bb866fe67d56b948b9b3fab1ba8cda0, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). ~1 m bins.
   - key: prop/planter
-    prefabs: []
+    prefabs:
+    - {fileID: 6734269907061131194, guid: 5494ac537891c28499c8ce39d6fd7003, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Urban Street (CC0). 1.2 m square planter.
   - key: prop/fountain
-    prefabs: []
+    prefabs:
+    - {fileID: 9008261010021453254, guid: ed1584b09aa08cf43ae7165b13e98aaf, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D (CC0). 3.4 m village fountain; 'fountain_water' child can be swapped for an animated water material.
   - key: prop/playground
-    prefabs: []
+    prefabs:
+    - {fileID: 3220466540608867214, guid: 93055d905a453844882af266e7b45774, type: 3}
+    - {fileID: 2259694240460933670, guid: 47fe1e3194fea634fbede1b3b72458e9, type: 3}
+    - {fileID: 1292059795287444679, guid: ea411c3319da2594ba5d550ee3cf4093, type: 3}
+    - {fileID: 6105982504543006486, guid: 506ec39b30613e7479c96faae5627faf, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Playground kit (CC0). Play tower, slide, climbing frame, swing set (swings are separate children).
   - key: prop/crane
-    prefabs: []
-    scale: 1
-    notes: 
+    prefabs:
+    - {fileID: 7219070822403958081, guid: 0aa3be2558cf83b47a8162d26fee4653, type: 3}
+    scale: 2.5
+    notes: Grab3D (CC0). Game-scale tower crane, 14 m high; catalog scale 2.5 brings it near CityGen's 40 m mast. 'construction-crane_upper' rotates around local Y.
   - key: prop/trafficlight
-    prefabs: []
+    prefabs:
+    - {fileID: 1096798960588955455, guid: b8a46eca23276794496b4c98eb704413, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Urban Street (CC0). 3.5 m pole; lens children traffic-light_lens_red/yellow/green have their own emissive materials. Signal faces +Z.
   - key: prop/busstop
-    prefabs: []
+    prefabs:
+    - {fileID: 5289807966334688914, guid: a7f9fac5875b350488ea778abcdd346f, type: 3}
     scale: 1
-    notes: 
+    notes: Grab3D Urban Street (CC0). 3.1 m shelter, open side faces +Z.

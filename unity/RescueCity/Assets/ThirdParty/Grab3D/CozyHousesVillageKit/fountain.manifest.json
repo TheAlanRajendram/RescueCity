@@ -1,0 +1,47 @@
+{
+ "slug": "fountain",
+ "triangles": 19440,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "fountain.glb",
+   "bytes": 1202596
+  },
+  "blend": {
+   "name": "fountain.blend",
+   "bytes": 1057921
+  },
+  "fbx": {
+   "name": "fountain.fbx",
+   "bytes": 2077372
+  },
+  "obj": {
+   "name": "fountain-obj.zip",
+   "bytes": 999761
+  },
+  "usdz": {
+   "name": "fountain.usdz",
+   "bytes": 1867363
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "3.380 x 3.380 x 2.182",
+  "triangles": 19440,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "village fountain, basin 3.3 m diameter and 66 cm high, 2.2 m tall",
+  "notes": "stylised solid water (no particles): glossy sky-blue surfaces in the basin and both bowls, overflow tongues over both bowl rims (8 + 6), five small arcs from the top, soft rings where they hit; the water is a separate unbaked object (fountain_water) with its own material - easy to swap for an animated water shader or hide for a dry fountain; no text",
+  "set": "Cozy Houses & Village Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

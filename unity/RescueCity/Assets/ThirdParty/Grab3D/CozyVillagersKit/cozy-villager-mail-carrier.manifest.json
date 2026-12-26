@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-mail-carrier",
+ "triangles": 13236,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-mail-carrier.glb",
+   "bytes": 260972
+  },
+  "blend": {
+   "name": "cozy-villager-mail-carrier.blend",
+   "bytes": 361596
+  },
+  "fbx": {
+   "name": "cozy-villager-mail-carrier.fbx",
+   "bytes": 315580
+  },
+  "obj": {
+   "name": "cozy-villager-mail-carrier-obj.zip",
+   "bytes": 179139
+  },
+  "usdz": {
+   "name": "cozy-villager-mail-carrier.usdz",
+   "bytes": 569452
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.152 x 0.951 x 1.802",
+  "triangles": 13236,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

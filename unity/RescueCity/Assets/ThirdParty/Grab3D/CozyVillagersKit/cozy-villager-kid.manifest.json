@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-kid",
+ "triangles": 12270,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-kid.glb",
+   "bytes": 243536
+  },
+  "blend": {
+   "name": "cozy-villager-kid.blend",
+   "bytes": 341282
+  },
+  "fbx": {
+   "name": "cozy-villager-kid.fbx",
+   "bytes": 292668
+  },
+  "obj": {
+   "name": "cozy-villager-kid-obj.zip",
+   "bytes": 162716
+  },
+  "usdz": {
+   "name": "cozy-villager-kid.usdz",
+   "bytes": 528559
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "0.777 x 0.616 x 1.178",
+  "triangles": 12270,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

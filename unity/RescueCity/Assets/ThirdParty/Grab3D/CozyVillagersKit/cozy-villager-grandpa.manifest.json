@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-grandpa",
+ "triangles": 11748,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-grandpa.glb",
+   "bytes": 234160
+  },
+  "blend": {
+   "name": "cozy-villager-grandpa.blend",
+   "bytes": 335709
+  },
+  "fbx": {
+   "name": "cozy-villager-grandpa.fbx",
+   "bytes": 285452
+  },
+  "obj": {
+   "name": "cozy-villager-grandpa-obj.zip",
+   "bytes": 161129
+  },
+  "usdz": {
+   "name": "cozy-villager-grandpa.usdz",
+   "bytes": 506507
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.118 x 0.745 x 1.751",
+  "triangles": 11748,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

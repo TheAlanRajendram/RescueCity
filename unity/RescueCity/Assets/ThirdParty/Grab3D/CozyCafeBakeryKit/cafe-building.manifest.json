@@ -1,0 +1,55 @@
+{
+ "slug": "cafe-building",
+ "triangles": 39878,
+ "texture_px": 2048,
+ "triangles_light": 26576,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "cafe-building.glb",
+   "bytes": 2265728
+  },
+  "blend": {
+   "name": "cafe-building.blend",
+   "bytes": 1567595
+  },
+  "fbx": {
+   "name": "cafe-building.fbx",
+   "bytes": 3256460
+  },
+  "obj": {
+   "name": "cafe-building-obj.zip",
+   "bytes": 1245466
+  },
+  "usdz": {
+   "name": "cafe-building.usdz",
+   "bytes": 3227179
+  },
+  "glb_light": {
+   "name": "cafe-building-light.glb",
+   "bytes": 1528700
+  },
+  "fbx_light": {
+   "name": "cafe-building-light.fbx",
+   "bytes": 2126492
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "12.000 x 13.385 x 10.836",
+  "triangles": 39878,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "two-storey cafe on a 12 x 12 m city lot, 8.5 m to the parapet, 11.3 m to the top of the oven chimney",
+  "notes": "exterior only (closed building, no interior); 12 m grid like the Cozy Downtown City Kit: front faces -Y and is flush with the lot line, side and rear walls flush with the lot lines, awnings, sign and outdoor furniture within 1.5 m in front; coffee-brown shopfront with a large three-part shop window (cake stands, cup shelf, pendant lamps) and a small copper espresso machine in the right window; pink and coffee-brown striped awnings; round wall sign and projecting sign with a coffee cup symbol, no text; two marble bistro tables with four bentwood chairs, A-frame board with a drawn cup, planters; 'cafe-building_door' is a separate object with its origin on the left hinge axis (rotate around Z, negative = inwards)",
+  "set": "Cozy Cafe & Bakery Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

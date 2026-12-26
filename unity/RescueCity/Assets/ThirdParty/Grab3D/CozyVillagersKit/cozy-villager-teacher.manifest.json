@@ -1,0 +1,45 @@
+{
+ "slug": "cozy-villager-teacher",
+ "triangles": 11966,
+ "texture_px": 0,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "cozy-villager-teacher.glb",
+   "bytes": 238036
+  },
+  "blend": {
+   "name": "cozy-villager-teacher.blend",
+   "bytes": 329125
+  },
+  "fbx": {
+   "name": "cozy-villager-teacher.fbx",
+   "bytes": 273804
+  },
+  "obj": {
+   "name": "cozy-villager-teacher-obj.zip",
+   "bytes": 143863
+  },
+  "usdz": {
+   "name": "cozy-villager-teacher.usdz",
+   "bytes": 515223
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "generator": "Created by grab3d",
+  "set": "Cozy Villagers Kit",
+  "created": "2026-12-01",
+  "dimensions_m": "1.186 x 0.859 x 1.920",
+  "triangles": 11966,
+  "textures": "none (flat color materials)"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "park-bench",
+ "triangles": 8656,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "park-bench.glb",
+   "bytes": 964980
+  },
+  "blend": {
+   "name": "park-bench.blend",
+   "bytes": 955279
+  },
+  "fbx": {
+   "name": "park-bench.fbx",
+   "bytes": 1686300
+  },
+  "obj": {
+   "name": "park-bench-obj.zip",
+   "bytes": 1069206
+  },
+  "usdz": {
+   "name": "park-bench.usdz",
+   "bytes": 1554546
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.800 x 0.704 x 0.884",
+  "triangles": 8656,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "1.80 m park bench, seat height 0.45 m, overall 1.80 x 0.70 x 0.88 m",
+  "notes": "two painted cast-iron end frames with armrests, 5 seat + 3 back hardwood slats with chamfered edges, dome-head carriage bolts; baked PBR (wood grain, paint wear)",
+  "set": "Urban Street Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}
