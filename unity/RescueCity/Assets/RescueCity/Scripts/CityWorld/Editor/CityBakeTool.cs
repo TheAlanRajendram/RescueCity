@@ -27,7 +27,7 @@ namespace RescueCity.CityWorld.EditorTools
         [MenuItem("Rescue City/City World/Remove Baked City From Open Scene")]
         public static void RemoveFromOpenScene()
         {
-            foreach (var v in Object.FindObjectsByType<CityVisuals>(FindObjectsSortMode.None))
+            foreach (var v in Object.FindObjectsByType<CityVisuals>(FindObjectsInactive.Include))
                 if (v.baked) Object.DestroyImmediate(v.gameObject);
             EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
         }
@@ -65,14 +65,13 @@ namespace RescueCity.CityWorld.EditorTools
             }
             AssetDatabase.SaveAssets();
 
-            const StaticEditorFlags flags = StaticEditorFlags.ContributeGI | StaticEditorFlags.BatchingStatic | StaticEditorFlags.OccluderStatic |
-                                            StaticEditorFlags.OccludeeStatic | StaticEditorFlags.ReflectionProbeStatic;
+            const StaticEditorFlags flags = StaticEditorFlags.ContributeGI | StaticEditorFlags.BatchingStatic | StaticEditorFlags.ReflectionProbeStatic;
             foreach (var mr in root.GetComponentsInChildren<MeshRenderer>())
             {
                 GameObjectUtility.SetStaticEditorFlags(mr.gameObject, flags);
                 mr.receiveGI = ReceiveGI.Lightmaps;
             }
-            foreach (var c in root.GetComponentsInChildren<Collider>()) GameObjectUtility.SetStaticEditorFlags(c.gameObject, StaticEditorFlags.NavigationStatic);
+            foreach (var c in root.GetComponentsInChildren<Collider>()) c.gameObject.isStatic = true;
             EditorSceneManager.MarkSceneDirty(root.scene);
             Debug.Log($"[CityBakeTool] Baked {res} into '{root.scene.name}', assets in {assetFolder}");
             return root;

@@ -17,8 +17,8 @@ namespace RescueCity.CityWorld
         public bool nightFromClock = true;
         [Tooltip("Real point lights placed at the nearest street lamps at night.")]
         public int streetLightPool = 10;
-        public float streetLightRange = 16f;
-        public float streetLightIntensity = 6f;
+        public float streetLightRange = 22f;
+        public float streetLightIntensity = 45f;
 
         readonly List<Light> _pool = new List<Light>();
         float _night = -1f, _scanTimer;

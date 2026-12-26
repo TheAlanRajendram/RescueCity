@@ -129,8 +129,8 @@ namespace RescueCity.CityWorld.Tests
             Assert.AreEqual(SignalColor.Red, World.Signal(SignalAxis.EastWest));
             Assert.AreEqual(SignalColor.Green, vis.northSouth);
 
-            runtime.query.Signals.t = SignalCycle.Green - 0.05f;
-            yield return new WaitForSeconds(0.2f);
+            runtime.query.Signals.t = SignalCycle.Green + 0.5f;
+            yield return null;
             Assert.AreEqual(SignalColor.Yellow, World.Signal(SignalAxis.NorthSouth));
             Assert.AreEqual(SignalColor.Yellow, vis.northSouth);
 

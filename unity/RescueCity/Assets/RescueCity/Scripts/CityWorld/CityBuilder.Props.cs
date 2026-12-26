@@ -333,8 +333,55 @@ namespace RescueCity.CityWorld
                         break;
                 }
             }
+            // A cargo ship moored between the first two cranes.
+            var cranes = city.decor.FindAll(d => d.kind == DecorKind.Crane);
+            if (cranes.Count >= 2)
+            {
+                cranes.Sort((a, b) => a.x.CompareTo(b.x));
+                Ship(ctx, (cranes[0].x + cranes[1].x) / 2f, CityGen.WATER_Z - 14f);
+            }
             PropMeshes.Release(ctx);
             CatalogPartsCache.Clear();
+        }
+
+        static void Ship(Ctx ctx, float x, float z)
+        {
+            var a = StaticAt(ctx, x, CityGen.CITY_MIN + 1f);
+            var hull = ctx.palette.UV("#24466b");
+            var red = ctx.palette.UV("#b03a2e");
+            var deck = ctx.palette.UV("#6b6f73");
+            var white = ctx.palette.UV("#f2f2ee");
+            var glass = ctx.palette.UV("#2c3e50");
+            const float len = 120f, beam = 22f, wl = CityLayout.SeaLevel;
+            float bottom = wl - 2.5f, deckY = wl + 8f;
+            float sx = x - len / 2f, bowX = x + len / 2f, bowTip = bowX + 14f;
+            // Midship box (red below the waterline stripe, blue above) and a pointed bow.
+            a.BoxFlat(ctx.pal, V(sx, bottom, z - beam / 2), V(bowX, wl + 0.8f, z + beam / 2), red, 8);
+            a.BoxFlat(ctx.pal, V(sx, wl + 0.8f, z - beam / 2), V(bowX, deckY, z + beam / 2), hull, 4 | 8 | 1);
+            a.FloorRectFlat(ctx.pal, sx, z - beam / 2, bowX, z + beam / 2, deckY, deck);
+            var p0 = V(bowX, 0, z - beam / 2);
+            var p1 = V(bowTip, 0, z);
+            var p2 = V(bowX, 0, z + beam / 2);
+            a.WallFacingFlat(ctx.pal, p0, p1, bottom, deckY + 1.2f, V(1, 0, -1), hull);
+            a.WallFacingFlat(ctx.pal, p1, p2, bottom, deckY + 1.2f, V(1, 0, 1), hull);
+            a.TriUpFlat(ctx.pal, V(bowX, deckY + 1.2f, z - beam / 2), V(bowTip, deckY + 1.2f, z), V(bowX, deckY + 1.2f, z + beam / 2), deck);
+            a.WallFacingFlat(ctx.pal, V(bowX, 0, z - beam / 2), V(bowX, 0, z + beam / 2), deckY, deckY + 1.2f, Vector3.left, hull);
+            // Bridge house at the stern with a window band and a funnel.
+            a.BoxFlat(ctx.pal, V(sx + 3f, deckY, z - 9f), V(sx + 17f, deckY + 14f, z + 9f), white, 8);
+            a.BoxFlat(ctx.pal, V(sx + 2.9f, deckY + 11f, z - 9.1f), V(sx + 17.1f, deckY + 12.6f, z + 9.1f), glass, 8 | 4);
+            a.BoxFlat(ctx.pal, V(sx + 16f, deckY + 13f, z - 11f), V(sx + 18f, deckY + 13.6f, z + 11f), white);
+            Shapes.Cylinder(a, ctx.pal, V(sx + 7f, deckY + 14f, z), 2.2f, 2f, 6f, 12, red);
+            Shapes.Cylinder(a, ctx.pal, V(sx + 7f, deckY + 19.2f, z), 2.05f, 2.05f, 0.8f, 12, ctx.palette.UV("#1d1f21"));
+            // Containers on deck (instanced, shared with the harbour stacks).
+            var cont = PropMeshes.Container(ctx);
+            int ci = 0;
+            for (float cx = sx + 26f; cx < bowX - 6f; cx += 13f)
+            for (int row = -3; row <= 3; row++)
+            {
+                int stack = 1 + (int)(Noise.Hash((int)cx, row, 7) * 3f);
+                for (int s = 0; s < stack; s++, ci++)
+                    ctx.instances.Add(cont, ctx.containers[(ci * 7 + row + 11) % ctx.containers.Count], cx, deckY + s * 2.6f, z + row * 2.6f, 0f, 1f, 1500f, true);
+            }
         }
 
         // ------------------------------------------------------------------ hero props (merged into chunk meshes)

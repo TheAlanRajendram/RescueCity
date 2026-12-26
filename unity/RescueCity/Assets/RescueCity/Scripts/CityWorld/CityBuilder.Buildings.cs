@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using RescueCity.Contracts;
 using RescueCity.Core;
 using RescueCity.World;
@@ -59,6 +60,8 @@ namespace RescueCity.CityWorld
                     default: Station(ctx, acc, b, rng); break;
                 }
             }
+            foreach (var blk in ctx.city.blocks)
+                if (!blk.hasSpecial && blk.district == District.Suburbs) SuburbHedges(ctx, blk);
         }
 
         /// <summary>Direction (unit x or z) from the block centre to the nearest road for a building.</summary>
@@ -248,8 +251,10 @@ namespace RescueCity.CityWorld
             float su0 = col / (float)CityTextures.SignCols, su1 = (col + 1f) / CityTextures.SignCols;
             float sv1 = 1f - srow / (float)CityTextures.SignRows, sv0 = 1f - (srow + 1f) / CityTextures.SignRows;
             float sw = Mathf.Min(faceLen - 3f, 7.2f) / 2f, sh = 0.85f;
-            var sA = faceC - t * sw + Vector3.up * (y0 + 3.5f) + n * 0.06f;
-            var sB = faceC + t * sw + Vector3.up * (y0 + 3.5f) + n * 0.06f;
+            // Left-to-right as seen from the street so the text is not mirrored.
+            var right = new Vector3(-n.z, 0, n.x);
+            var sA = faceC - right * sw + Vector3.up * (y0 + 3.5f) + n * 0.06f;
+            var sB = faceC + right * sw + Vector3.up * (y0 + 3.5f) + n * 0.06f;
             acc.QuadFacing(ctx.shopSigns, sA, sA + Vector3.up * sh, sB + Vector3.up * sh, sB, n,
                 new Vector2(su0, sv0), new Vector2(su0, sv1), new Vector2(su1, sv1), new Vector2(su1, sv0));
             var bk0 = faceC - t * (sw + 0.1f) + Vector3.up * (y0 + 3.42f);
@@ -257,6 +262,50 @@ namespace RescueCity.CityWorld
             acc.BoxFlat(ctx.pal, Vector3.Min(bk0, bk1), Vector3.Max(bk0, bk1), ctx.palette.UV("#3b3f45"));
         }
 
+        /// <summary>Low hedges around a suburban block interior with gaps where house paths reach the sidewalk.</summary>
+        static void SuburbHedges(Ctx ctx, Block blk)
+        {
+            var (ci, cj) = ctx.Chunk(blk);
+            var acc = ctx.buildings[ci, cj];
+            var green = ctx.palette.UV("#3f7f34");
+            var top = ctx.palette.UV("#4c9140");
+            float y = CityLayout.CurbHeight, h = 0.85f, t = 0.7f, inset = CityGen.SIDEWALK + 0.45f;
+            float x0 = blk.x0 + inset, x1 = blk.x1 - inset, z0 = blk.z0 + inset, z1 = blk.z1 - inset;
+            // Gap positions per side: 0 south, 1 north, 2 west, 3 east.
+            var gaps = new[] { new List<float>(), new List<float>(), new List<float>(), new List<float>() };
+            foreach (var b in ctx.city.buildings)
+            {
+                if (b.block != blk.index || b.kind != BuildingKind.House) continue;
+                var n = RoadSide(b, blk);
+                if (n.z < -0.5f) gaps[0].Add(b.x);
+                else if (n.z > 0.5f) gaps[1].Add(b.x);
+                else if (n.x < -0.5f) gaps[2].Add(b.z);
+                else gaps[3].Add(b.z);
+            }
+            void Segment(bool alongX, float fc, float a, float bnd)
+            {
+                if (bnd - a < 0.5f) return;
+                var min = alongX ? V(a, y, fc - t / 2) : V(fc - t / 2, y, a);
+                var max = alongX ? V(bnd, y + h, fc + t / 2) : V(fc + t / 2, y + h, bnd);
+                acc.BoxFlat(ctx.pal, min, max, green, 8 | 4);
+                acc.FloorRectFlat(ctx.pal, min.x, min.z, max.x, max.z, y + h, top);
+            }
+            void Run(bool alongX, float fixedCoord, float a0, float a1, List<float> cuts)
+            {
+                cuts.Sort();
+                float s = a0;
+                foreach (var cpos in cuts)
+                {
+                    Segment(alongX, fixedCoord, s, cpos - 1.4f);
+                    s = cpos + 1.4f;
+                }
+                Segment(alongX, fixedCoord, s, a1);
+            }
+            Run(true, z0, x0, x1, gaps[0]);
+            Run(true, z1, x0, x1, gaps[1]);
+            Run(false, x0, z0 + t / 2, z1 - t / 2, gaps[2]);
+            Run(false, x1, z0 + t / 2, z1 - t / 2, gaps[3]);
+        }
         static void House(Ctx ctx, MeshAccumulator acc, Building b, Block blk, Rng rng)
         {
             string tint = HouseTints[b.color % HouseTints.Length];
@@ -295,7 +344,7 @@ namespace RescueCity.CityWorld
                 var pmin = Vector3.Min(start - t * 0.65f, end + t * 0.65f);
                 var pmax = Vector3.Max(start - t * 0.65f, end + t * 0.65f);
                 acc.FloorRect(ctx.pavers, pmin.x, pmin.z, pmax.x, pmax.z, CityLayout.CurbHeight + 0.012f, 4f);
-                var mb = end - n * 0.6f + t * 1.2f;
+                var mb = end - n * 0.6f + t * 0.95f;
                 Shapes.Box(acc, ctx.pal, mb + Vector3.up * (CityLayout.CurbHeight + 0.5f), V(0.08f, 1f, 0.08f), ctx.palette.UV("#4a4f55"));
                 Shapes.Box(acc, ctx.pal, mb + Vector3.up * (CityLayout.CurbHeight + 1.08f), V(0.3f, 0.25f, 0.45f), ctx.palette.UV(rng.Pick(new[] { "#2f6fb7", "#d9443a", "#2e9b57", "#333333" })));
             }
@@ -470,6 +519,17 @@ namespace RescueCity.CityWorld
             g.FloorRectFlat(ctx.pal, v.x - hw, v.z - hl, v.x - hw + 0.15f, v.z + hl, py, yellow);
             g.FloorRectFlat(ctx.pal, v.x + hw - 0.15f, v.z - hl, v.x + hw, v.z + hl, py, yellow);
             g.FloorRectFlat(ctx.pal, v.x - hw + 0.15f, v.z + hl - 0.15f, v.x + hw - 0.15f, v.z + hl, py, yellow);
+
+            // Visitor parking stalls along the south edge of the apron, clear of the vehicle's exit.
+            var stallWhite = ctx.palette.UV("#eeeeea");
+            var blk = ctx.city.blocks[b.block];
+            float sz0 = blk.z0 + CityGen.SIDEWALK + 1.5f, sz1 = sz0 + 5.5f;
+            float ix0 = blk.x0 + CityGen.SIDEWALK + 3f, ix1 = blk.x1 - CityGen.SIDEWALK - 3f;
+            for (float x = ix0; x <= ix1; x += 2.7f)
+            {
+                if (Mathf.Abs(x - v.x) < 9f) continue;
+                g.FloorRectFlat(ctx.pal, x - 0.06f, sz0, x + 0.06f, sz1, py, stallWhite);
+            }
         }
     }
 }
