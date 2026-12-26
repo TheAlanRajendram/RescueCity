@@ -28,6 +28,9 @@ namespace RescueCity.UI.Tests
             base.Setup();
             _kb = InputSystem.AddDevice<Keyboard>();
             GameServices.Clear();
+            // Earlier tests may leave a loaded Main scene with its own UI on the same panel; remove it.
+            foreach (var r in Object.FindObjectsByType<UiRoot>()) Object.DestroyImmediate(r.gameObject);
+            foreach (var es in Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>()) Object.DestroyImmediate(es.gameObject);
             PlayerPrefs.DeleteKey(TestKey);
             UiInstaller.SettingsKey = TestKey;
             Time.timeScale = 1f;
@@ -227,6 +230,61 @@ namespace RescueCity.UI.Tests
             Assert.IsNotNull(Ui.Root.Q<Button>("quality-Ultra"));
             Assert.IsNotNull(Ui.Root.Q("bindings").Q<Button>(className: "binding__key"), "keyboard bindings are listed for rebinding");
             AudioListener.volume = 1f;
+        }
+
+        [UnityTest]
+        public IEnumerator Menus_KeyboardNavigation_MovesFocusAndSubmits()
+        {
+            _state.Mode = GameMode.Title;
+            yield return Frames(3);
+            var fc = Ui.Root.panel.focusController;
+            Assert.AreEqual("new-game", (fc.focusedElement as VisualElement)?.name, "first button is focused for keyboard / gamepad players");
+            Press(_kb.downArrowKey);
+            yield return null;
+            Release(_kb.downArrowKey);
+            yield return Frames(3);
+            Assert.AreEqual("settings", (fc.focusedElement as VisualElement)?.name, "down arrow moves to the next button");
+            Press(_kb.enterKey);
+            yield return null;
+            Release(_kb.enterKey);
+            yield return Frames(3);
+            Assert.AreEqual(MenuController.Screen.Settings, Ui.Menus.Current);
+            Press(_kb.escapeKey);
+            yield return null;
+            Release(_kb.escapeKey);
+            yield return Frames(3);
+            Assert.AreEqual(MenuController.Screen.Title, Ui.Menus.Current, "Esc goes back");
+        }
+
+        [UnityTest]
+        public IEnumerator Settings_KeyRebinding_SavesOverridesAndResets()
+        {
+            _state.Mode = GameMode.Pause;
+            yield return null;
+            Ui.Menus.Push(MenuController.Screen.Settings);
+            yield return Frames();
+            var interact = Ui.Input.Action("Interact");
+            int index = -1;
+            for (int i = 0; i < interact.bindings.Count && index < 0; i++)
+                if (UiInput.IsKeyboardMousePath(interact.bindings[i].effectivePath)) index = i;
+            var button = Ui.Root.Q<Button>($"bind-Interact-{index}");
+            Assert.IsNotNull(button, "Interact is listed for rebinding");
+            Submit(button);
+            yield return null;
+            Assert.IsTrue(Ui.Menus.RebindInProgress);
+            Press(_kb.kKey);
+            yield return null;
+            Release(_kb.kKey);
+            for (int i = 0; i < 30 && Ui.Menus.RebindInProgress; i++) yield return null;
+            Assert.IsFalse(Ui.Menus.RebindInProgress);
+            Assert.AreEqual("<Keyboard>/k", interact.bindings[index].effectivePath);
+            var svc = GameServices.Get<ISettingsService>();
+            StringAssert.Contains("<Keyboard>/k", svc.Current.bindingOverrides);
+            Assert.AreEqual("K", Ui.Input.Glyph("Interact", false));
+            Submit(Ui.Root.Q<Button>("reset-keys"));
+            yield return null;
+            Assert.AreNotEqual("<Keyboard>/k", interact.bindings[index].effectivePath);
+            Assert.AreEqual("", svc.Current.bindingOverrides);
         }
 
         [UnityTest]

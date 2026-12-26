@@ -29,6 +29,7 @@ namespace RescueCity.UI
         readonly Label _location;
         readonly Glyph _setGlyph, _clearGlyph, _closeGlyph;
         readonly List<MapIcon> _iconPool = new List<MapIcon>();
+        readonly List<(Vector2 world, Color col, string text, IconKind kind, bool small)> _iconBuffer = new List<(Vector2, Color, string, IconKind, bool)>();
         readonly List<Label> _stationLabels = new List<Label>();
         readonly MapProjection _proj = new MapProjection(CityMapRenderer.DefaultPixelsPerMeter);
         City _city;
@@ -260,7 +261,8 @@ namespace RescueCity.UI
             bool dirty = _route.Version != _routeVersion;
             _routeVersion = _route.Version;
             int areaCount = 0;
-            var icons = new List<(Vector2 world, Color col, string text, IconKind kind, bool small)>();
+            var icons = _iconBuffer;
+            icons.Clear();
             if (_city != null)
                 foreach (var st in _city.stations)
                     icons.Add((new Vector2(st.entrance.x, st.entrance.z), RoleInfo.ColorOf(st.role), RoleInfo.StationLetter(st.role), IconKind.None, false));

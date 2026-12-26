@@ -106,8 +106,16 @@ namespace RescueCity.UI
             Add(_label);
         }
 
+        Color _color = new Color(-1, 0, 0);
+        string _text;
+        IconKind _kind = (IconKind)(-1);
+
         public void Set(Color color, string text, IconKind icon = IconKind.None)
         {
+            if (color == _color && text == _text && icon == _kind) return;
+            _color = color;
+            _text = text;
+            _kind = icon;
             style.backgroundColor = color;
             _label.text = icon == IconKind.None ? text : "";
             _icon.Kind = icon;
@@ -228,6 +236,7 @@ namespace RescueCity.UI
         readonly PlayerArrow _arrow;
         readonly Label _north;
         readonly List<MapIcon> _iconPool = new List<MapIcon>();
+        readonly List<(Vector2 world, Color col, string text, IconKind kind, bool small)> _iconBuffer = new List<(Vector2, Color, string, IconKind, bool)>();
         City _city;
         int _routeVersion = -1;
         float _yaw;
@@ -290,7 +299,8 @@ namespace RescueCity.UI
             _routeVersion = Route.Version;
             var areas = _overlay.Areas;
             int areaCount = 0;
-            var icons = new List<(Vector2 world, Color col, string text, IconKind kind, bool small)>();
+            var icons = _iconBuffer;
+            icons.Clear();
             foreach (var st in _city.stations)
                 icons.Add((new Vector2(st.entrance.x, st.entrance.z), RoleInfo.ColorOf(st.role), RoleInfo.StationLetter(st.role), IconKind.None, true));
             if (GameServices.TryGet<IMarkerService>(out var ms) && ms != null)
