@@ -18,6 +18,7 @@ import {
   type Building, type City,
 } from "./cityGen";
 import * as T from "./textures";
+import { NIGHT_TILES, facadeSet } from "./facades";
 import { Rng } from "../core/rng";
 
 export const hex = (h: string) => Color3.FromHexString(h);
@@ -117,9 +118,12 @@ export function buildCity(scene: Scene, city: City): CityVisuals {
   const facadeKinds: T.FacadeKind[] = ["tower", "office", "shop", "house", "warehouse", "station"];
   const facadeMats = new Map<T.FacadeKind, StandardMaterial>();
   for (const k of facadeKinds) {
-    const m = mat(scene, `facade-${k}`, "#ffffff", { tex: T.facadeTexture(scene, k), spec: k === "tower" ? 0.35 : 0.06 });
+    const fs = facadeSet(scene, k);
+    fs.night.uScale = fs.night.vScale = 1 / NIGHT_TILES;
+    const m = mat(scene, `facade-${k}`, "#ffffff", { tex: fs.albedo, spec: k === "tower" ? 0.35 : 0.06 });
     m.specularPower = 48;
-    m.emissiveTexture = T.facadeNightTexture(scene, k);
+    m.bumpTexture = fs.normal;
+    m.emissiveTexture = fs.night;
     m.emissiveColor = Color3.Black();
     facadeMats.set(k, m);
   }
