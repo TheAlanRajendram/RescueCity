@@ -42,6 +42,8 @@ namespace RescueCity.Vehicles
         public float ladderFlyTravel = 5.2f;
         [Tooltip("Length of the retracted ladder (used when there is no LadderTip transform).")]
         public float ladderBaseLength = 6.8f;
+        [Tooltip("+1 when the ladder lies along local +Z at rest, -1 when it points along -Z.")]
+        public float ladderDirection = 1f;
         public Transform ladderTip;
         public Transform hoseMount;
 

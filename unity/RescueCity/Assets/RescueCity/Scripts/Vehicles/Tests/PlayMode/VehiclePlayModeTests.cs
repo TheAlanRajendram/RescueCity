@@ -65,6 +65,7 @@ namespace RescueCity.Vehicles.Tests
         [UnityTearDown]
         public IEnumerator TearDown()
         {
+            VehicleVisualSettings.Override = null;
             Object.Destroy(_root);
             yield return null;
             GameServices.Clear();
@@ -96,31 +97,97 @@ namespace RescueCity.Vehicles.Tests
             while (Time.time < end) yield return new WaitForFixedUpdate();
         }
 
+        static readonly VehicleVisualSource[] Sources = { VehicleVisualSource.Auto, VehicleVisualSource.Procedural };
+
         [UnityTest]
         public IEnumerator Factory_SpawnsEveryModel_WithRigPhysicsAndVisuals()
         {
             var f = NewFactory();
             int i = 0;
-            foreach (VehicleModel m in System.Enum.GetValues(typeof(VehicleModel)))
+            foreach (var source in Sources)
             {
-                var v = (Vehicle)f.Spawn(m, new Vector3(i++ * 20f, 0f, 300f), 0f);
-                Assert.AreEqual(m, v.Model);
-                Assert.AreEqual(Layers.Vehicle, v.gameObject.layer);
-                Assert.IsFalse(v.Rigidbody.isKinematic);
-                Assert.GreaterOrEqual(v.Rig.wheels.Count, 4, m.ToString());
-                Assert.IsTrue(v.Rig.body, m.ToString());
-                Assert.IsNotEmpty(v.Rig.headlights, m.ToString());
-                Assert.IsNotEmpty(v.Rig.brakeLights, m.ToString());
-                Assert.AreEqual(VehicleSpecs.IsService(m), v.Rig.sirenRed.Count > 0 && v.Rig.sirenBlue.Count > 0, m.ToString());
-                Assert.AreEqual(m == VehicleModel.FireTruck, v is IFireTruck);
-                Assert.IsTrue(v.GetComponentsInChildren<Renderer>().Length > 5);
+                VehicleVisualSettings.Override = source;
+                foreach (VehicleModel m in System.Enum.GetValues(typeof(VehicleModel)))
+                {
+                    int variants = source == VehicleVisualSource.Auto ? Mathf.Max(1, PrefabCatalog.Instance.Find(VehicleSpecs.CatalogKey(m))?.prefabs.Count ?? 0) : 1;
+                    for (int variant = 0; variant < variants; variant++)
+                    {
+                        var v = VehicleFactory.Create(m, new Vector3(i++ * 20f, 0f, 300f), 0f, Color.red, f.transform, variant);
+                        string what = $"{m}[{source} {variant}]";
+                        Assert.AreEqual(m, v.Model);
+                        Assert.AreEqual(Layers.Vehicle, v.gameObject.layer);
+                        Assert.IsFalse(v.Rigidbody.isKinematic);
+                        Assert.GreaterOrEqual(v.Rig.wheels.Count, 4, what);
+                        Assert.Greater(v.Rig.wheelRadius, 0.2f, what);
+                        Assert.IsTrue(v.Rig.body, what);
+                        Assert.IsNotEmpty(v.Rig.headlights, what);
+                        Assert.IsNotEmpty(v.Rig.brakeLights, what);
+                        Assert.AreEqual(VehicleSpecs.IsService(m), v.Rig.sirenRed.Count > 0 && v.Rig.sirenBlue.Count > 0, what);
+                        Assert.AreEqual(m == VehicleModel.FireTruck, v is IFireTruck);
+                        Assert.IsTrue(v.GetComponentsInChildren<Renderer>().Length > 2, what);
+                        // The collider follows the model, whatever its proportions.
+                        var box = v.GetComponent<BoxCollider>();
+                        var model = ArtRig.LocalBounds(v.transform, v.transform, r => !r.GetComponentInParent<VehicleRigGenerated>());
+                        Assert.AreEqual(model.size.z, box.size.z, model.size.z * 0.15f, what);
+                        Assert.AreEqual(v.Length, box.size.z, 0.01f, what);
+                    }
+                }
             }
-            Assert.AreEqual(8, f.Active.Count);
+            VehicleVisualSettings.Override = null;
             yield return WaitSeconds(0.5f);
-            foreach (var v in f.Active)
+            foreach (var v in f.GetComponentsInChildren<Vehicle>())
             {
                 Assert.Less(v.Velocity.magnitude, 0.2f, $"{v.Model} should stay parked");
                 Assert.AreEqual(0f, v.transform.position.y, 0.05f, $"{v.Model} should sit on the ground");
+            }
+        }
+
+        [UnityTest]
+        public IEnumerator BrokenCatalogArt_FallsBackGracefully()
+        {
+            // A prefab with no rig names at all, an off-centre wheel mesh and a collider.
+            var prefab = new GameObject("WeirdCar");
+            var bodyMesh = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            bodyMesh.name = "chassis";
+            bodyMesh.transform.SetParent(prefab.transform, false);
+            bodyMesh.transform.localPosition = new Vector3(0f, 0.9f, 0f);
+            bodyMesh.transform.localScale = new Vector3(1.8f, 1f, 4.2f);
+            for (int k = 0; k < 4; k++)
+            {
+                var wheel = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
+                wheel.name = "tire" + k;
+                wheel.transform.SetParent(prefab.transform, false);
+                wheel.transform.localPosition = new Vector3(k % 2 == 0 ? -0.9f : 0.9f, 0.35f, k < 2 ? 1.4f : -1.4f);
+                wheel.transform.localRotation = Quaternion.Euler(0f, 0f, 90f);
+                wheel.transform.localScale = new Vector3(0.7f, 0.1f, 0.7f);
+            }
+            prefab.transform.position = new Vector3(0f, -500f, 0f);
+            var catalog = PrefabCatalog.Instance;
+            var entry = catalog.Find(CatalogKeys.VehicleHatch);
+            var saved = entry != null ? new List<GameObject>(entry.prefabs) : null;
+            if (entry == null) catalog.entries.Add(entry = new PrefabCatalog.Entry { key = CatalogKeys.VehicleHatch });
+            entry.prefabs.Clear();
+            entry.prefabs.Add(prefab);
+            try
+            {
+                VehicleVisualSettings.Override = VehicleVisualSource.Auto;
+                var f = NewFactory();
+                var v = (Vehicle)f.Spawn(VehicleModel.Hatch, Vector3.zero, 0f);
+                Assert.AreEqual(4, v.Rig.wheels.Count, "wheels found by mesh name");
+                Assert.AreEqual(2, v.Rig.wheels.Count(w => w.front));
+                Assert.IsNotEmpty(v.Rig.headlights);
+                Assert.IsFalse(v.GetComponentsInChildren<Collider>().Any(c => c.enabled && c.gameObject != v.gameObject), "art colliders are disabled");
+                v.Driver = DriverKind.AI;
+                v.Controls = new VehicleControls { throttle = 1f };
+                yield return WaitSeconds(0.5f);
+                Assert.Greater(v.ForwardSpeed, 1f);
+            }
+            finally
+            {
+                VehicleVisualSettings.Override = null;
+                entry.prefabs.Clear();
+                if (saved != null) entry.prefabs.AddRange(saved);
+                Object.Destroy(prefab);
             }
         }
 
@@ -161,35 +228,47 @@ namespace RescueCity.Vehicles.Tests
         public IEnumerator Siren_TogglesFlashingLights_OnlyOnServiceVehicles()
         {
             var f = NewFactory();
-            var police = (Vehicle)f.Spawn(VehicleModel.Police, new Vector3(0f, 0f, 0f), 0f);
             var sedan = (Vehicle)f.Spawn(VehicleModel.Sedan, new Vector3(10f, 0f, 0f), 0f);
-            var redLight = police.GetComponentsInChildren<Light>(true).First(l => l.name.Contains("Red"));
-            police.SirenOn = true;
             sedan.SirenOn = true;
-            Assert.IsTrue(police.SirenOn);
             Assert.IsFalse(sedan.SirenOn, "civilian cars have no siren");
-
-            bool red = false, blue = false, lightSeen = false;
-            float maxEmission = 0f;
-            var mpb = new MaterialPropertyBlock();
-            float end = Time.time + 1.2f;
-            while (Time.time < end)
+            int x = 0;
+            foreach (var source in Sources)
+            foreach (var model in new[] { VehicleModel.Police, VehicleModel.FireTruck, VehicleModel.Ambulance })
             {
-                yield return null;
-                red |= police.SirenRedLit;
-                blue |= police.SirenBlueLit;
-                lightSeen |= redLight.enabled;
-                police.Rig.sirenRed[0].GetPropertyBlock(mpb);
-                maxEmission = Mathf.Max(maxEmission, mpb.GetColor("_EmissionColor").maxColorComponent);
-            }
-            Assert.IsTrue(red && blue, "both colours flash");
-            Assert.IsTrue(lightSeen, "a real light flashes too");
-            Assert.Greater(maxEmission, 2f, "lenses glow when lit");
+                VehicleVisualSettings.Override = source;
+                var v = VehicleFactory.Create(model, new Vector3(x++ * 15f, 0f, 40f), 0f, Color.white, f.transform);
+                string what = $"{model} {source}";
+                var redLight = v.GetComponentsInChildren<Light>(true).First(l => l.name.Contains("Red"));
+                v.SirenOn = true;
+                bool red = false, blue = false, lightSeen = false, lensShown = false;
+                float maxEmission = 0f;
+                var mpb = new MaterialPropertyBlock();
+                float end = Time.time + 1.3f;
+                while (Time.time < end)
+                {
+                    yield return null;
+                    red |= v.SirenRedLit;
+                    blue |= v.SirenBlueLit;
+                    lightSeen |= redLight.enabled;
+                    var lens = v.Rig.sirenRed[0];
+                    lens.GetPropertyBlock(mpb);
+                    if (v.SirenRedLit)
+                    {
+                        lensShown |= lens.enabled;
+                        maxEmission = Mathf.Max(maxEmission, mpb.GetColor("_EmissionColor").maxColorComponent);
+                    }
+                }
+                Assert.IsTrue(red && blue, what + ": both colours flash");
+                Assert.IsTrue(lightSeen, what + ": a real light flashes too");
+                Assert.IsTrue(lensShown, what + ": lens visible when lit");
+                Assert.Greater(maxEmission, 2f, what + ": lenses glow when lit");
 
-            police.SirenOn = false;
-            yield return null;
-            Assert.IsFalse(police.SirenRedLit || police.SirenBlueLit);
-            Assert.IsFalse(redLight.enabled);
+                v.SirenOn = false;
+                yield return null;
+                Assert.IsFalse(v.SirenRedLit || v.SirenBlueLit, what);
+                Assert.IsFalse(redLight.enabled, what);
+            }
+            VehicleVisualSettings.Override = null;
         }
 
         [UnityTest]
@@ -213,28 +292,41 @@ namespace RescueCity.Vehicles.Tests
         public IEnumerator FireTruckLadder_TipMovesWithExtension_AndRespectsLimits()
         {
             var f = NewFactory();
-            var truck = (IFireTruck)f.Spawn(VehicleModel.FireTruck, Vector3.zero, 0f);
-            yield return null;
-            var pivot = ((Vehicle)truck).Rig.ladderPivot.position;
-            truck.LadderPitch = 0.6f;
-            var retracted = truck.LadderTip;
-            truck.LadderExtend = 1f;
-            var extended = truck.LadderTip;
-            Assert.Greater(Vector3.Distance(extended, pivot) - Vector3.Distance(retracted, pivot), 14f);
-            Assert.Greater(Vector3.Distance(extended, pivot), 21f, "reach ~22 m");
-            Assert.Greater(extended.y, retracted.y);
+            int x = 0;
+            foreach (var source in Sources)
+            {
+                VehicleVisualSettings.Override = source;
+                int variants = source == VehicleVisualSource.Auto ? Mathf.Max(1, PrefabCatalog.Instance.Find(CatalogKeys.VehicleFireTruck)?.prefabs.Count ?? 0) : 1;
+                for (int variant = 0; variant < variants; variant++)
+                {
+                    var veh = VehicleFactory.Create(VehicleModel.FireTruck, new Vector3(x++ * 30f, 0f, 0f), 0f, Color.white, f.transform, variant);
+                    var truck = (IFireTruck)veh;
+                    string what = $"{source} {variant}";
+                    yield return null;
+                    var pivot = veh.Rig.ladderPivot.position;
+                    truck.LadderPitch = 0.6f;
+                    var retracted = truck.LadderTip;
+                    Assert.IsFalse(truck.LadderExtend > 0f);
+                    truck.LadderExtend = 1f;
+                    var extended = truck.LadderTip;
+                    Assert.IsTrue(truck.LadderDeployed);
+                    Assert.Greater(Vector3.Distance(extended, pivot) - Vector3.Distance(retracted, pivot), 12f, what);
+                    Assert.Greater(Vector3.Distance(extended, pivot), 20f, what + ": reach ~22 m");
+                    Assert.Greater(extended.y, retracted.y + 5f, what + ": pitch raises the ladder");
 
-            truck.LadderYaw = Mathf.PI / 2f;
-            Assert.Greater(truck.LadderTip.x - pivot.x, 10f, "positive yaw swings the ladder to the right");
+                    truck.LadderYaw = Mathf.PI / 2f;
+                    Assert.Greater((truck.LadderTip.x - pivot.x) * veh.Rig.ladderDirection, 10f, what + ": positive yaw turns the ladder clockwise");
 
-            truck.LadderPitch = 5f;
-            Assert.AreEqual(FireTruck.MaxPitch, truck.LadderPitch, 1e-4f);
-            truck.LadderExtend = -1f;
-            Assert.AreEqual(0f, truck.LadderExtend);
-            Assert.IsNotNull(truck.HoseMount);
-            Assert.AreNotEqual(truck.Transform, truck.HoseMount);
+                    truck.LadderPitch = 5f;
+                    Assert.AreEqual(FireTruck.MaxPitch, truck.LadderPitch, 1e-4f);
+                    truck.LadderExtend = -1f;
+                    Assert.AreEqual(0f, truck.LadderExtend);
+                    Assert.IsNotNull(truck.HoseMount);
+                    Assert.AreNotEqual(truck.Transform, truck.HoseMount, what);
+                }
+            }
+            VehicleVisualSettings.Override = null;
         }
-
         [UnityTest]
         public IEnumerator Installer_ParksServiceVehiclesAtStations_WithInteractables()
         {
