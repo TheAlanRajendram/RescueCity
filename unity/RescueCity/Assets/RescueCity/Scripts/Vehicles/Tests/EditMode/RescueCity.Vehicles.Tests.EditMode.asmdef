@@ -1,0 +1,26 @@
+{
+    "name": "RescueCity.Vehicles.Tests.EditMode",
+    "rootNamespace": "RescueCity.Vehicles.Tests",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts",
+        "RescueCity.Vehicles",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
