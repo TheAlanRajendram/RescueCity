@@ -1,0 +1,17 @@
+{
+    "name": "RescueCity.Traffic",
+    "rootNamespace": "RescueCity.Traffic",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -6,6 +6,7 @@
   <assembly fullname="RescueCity.Contracts" preserve="all" />
   <assembly fullname="RescueCity.Logic" preserve="all" />
   <assembly fullname="RescueCity.Player" preserve="all" />
+  <assembly fullname="RescueCity.Traffic" preserve="all" />
   <assembly fullname="RescueCity.UI" preserve="all" />
   <assembly fullname="RescueCity.Vehicles" preserve="all" />
 </linker>
