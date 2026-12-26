@@ -1,0 +1,19 @@
+{
+    "name": "RescueCity.Player.Dev",
+    "rootNamespace": "RescueCity.Player.Dev",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_EDITOR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
