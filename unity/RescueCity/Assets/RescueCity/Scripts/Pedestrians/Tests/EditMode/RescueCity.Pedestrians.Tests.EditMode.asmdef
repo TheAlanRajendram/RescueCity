@@ -1,0 +1,26 @@
+{
+    "name": "RescueCity.Pedestrians.Tests.EditMode",
+    "rootNamespace": "RescueCity.Pedestrians.Tests",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts",
+        "RescueCity.Pedestrians",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
