@@ -26,9 +26,10 @@ if ($live) {
 }
 else {
     Write-Host "Building in batch mode..." -ForegroundColor Cyan
-    $extra = @("-executeMethod", "RescueCity.EditorTools.BuildScript.BuildWindows", "-buildOutput", $output, "-quit")
+    $extra = @("-executeMethod", "RescueCity.EditorTools.BuildScript.BuildWindows", "-buildOutput", $output)
     if ($Development) { $extra += "-development" }
     & $unity run $Project -- @extra
+    if ($LASTEXITCODE -ne 0) { Write-Host "BUILD FAILED (exit $LASTEXITCODE)" -ForegroundColor Red; exit $LASTEXITCODE }
 }
 if (-not (Test-Path $output)) { Write-Host "BUILD FAILED (no exe)" -ForegroundColor Red; exit 1 }
 Write-Host "Built: $output" -ForegroundColor Green

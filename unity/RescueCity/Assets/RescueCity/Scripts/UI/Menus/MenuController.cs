@@ -631,6 +631,11 @@ namespace RescueCity.UI
                 seg.Add(b);
                 segButtons.Add(b);
             }
+            ToggleRow(left, "Fullscreen (F11 / Alt+Enter)", s.fullscreen, v =>
+            {
+                s.fullscreen = v;
+                Commit();
+            }).name = "fullscreen";
             var fps = ToggleRow(left, "Show FPS counter", s.showFps, v =>
             {
                 s.showFps = v;

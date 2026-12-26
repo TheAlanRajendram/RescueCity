@@ -276,6 +276,12 @@ namespace RescueCity.UI
 
         void HandleModeInput()
         {
+            if (Keyboard.current != null && Keyboard.current.f11Key.wasPressedThisFrame && Settings != null)
+            {
+                var next = PlayerPrefsSettingsService.Clone(Settings.Current);
+                next.fullscreen = !Screen.fullScreen;
+                Settings.Apply(next);
+            }
             if (Time.frameCount == _modeChangedFrame || Input == null) return;
             if (!GameServices.TryGet<IGameState>(out var gs)) return;
             bool pause = Input.WasPressed(UiInput.Pause);

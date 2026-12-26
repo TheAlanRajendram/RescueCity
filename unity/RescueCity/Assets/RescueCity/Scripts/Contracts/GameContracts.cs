@@ -39,6 +39,7 @@ namespace RescueCity.Contracts
         public float lookSensitivity = 1f;
         public bool invertY;
         public bool showFps;
+        public bool fullscreen = true;
         /// <summary>Input System binding overrides as JSON (InputActionAsset.SaveBindingOverridesAsJson).</summary>
         public string bindingOverrides = "";
     }

@@ -79,6 +79,11 @@ namespace RescueCity.UI
                 QualityLevel.High => 1.5f,
                 _ => 2f,
             };
+            if (!Application.isEditor)
+            {
+                Screen.fullScreenMode = s.fullscreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
+                Screen.fullScreen = s.fullscreen;
+            }
             AudioListener.volume = s.masterVolume;
             if (_controls != null)
             {
