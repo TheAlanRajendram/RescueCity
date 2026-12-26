@@ -1,0 +1,50 @@
+RESCUE CITY - Offline Windows Edition
+=====================================
+
+How to play
+-----------
+1. Double-click RescueCity.exe.
+2. No internet, no Epic/Unity account, no launcher and no installation needed.
+3. To play on another PC: copy this entire folder onto a USB drive and copy it
+   to any Windows 10 or Windows 11 (64-bit) PC with a DirectX 12 graphics card.
+
+Controls
+--------
+On foot:
+  WASD / Arrow keys / Left stick .... Walk
+  Shift ............................. Run
+  Space / A ......................... Jump
+  E / Enter / Y ..................... Enter vehicle, talk, connect hose, interact
+  F / Left Click / X ................ Spray water hose (when connected)
+
+Driving:
+  W / Up / RT ....................... Accelerate
+  S / Down / LT ..................... Brake & reverse
+  A / D / Left / Right / Left stick . Steer
+  Space / A ......................... Handbrake
+  Q / LB ............................ Siren on / off
+  H / B ............................. Horn
+  G / RB ............................ Drop spike strip (during police pursuit)
+  C ................................. Look behind
+  E / Enter / Y ..................... Get out (when stopped)
+
+Missions & menus:
+  Y ................................. Accept dispatch radio call
+  N ................................. Decline dispatch radio call
+  M ................................. City map (click to set GPS waypoint)
+  R ................................. Retry a failed mission
+  Esc / P / Start ................... Pause / Settings / Key rebinding
+  F11 or Alt+Enter .................. Toggle fullscreen / resizable window
+
+Story & saving
+--------------
+- Follow the gold * marker at the Police Station, Fire Station and Hospital to
+  play the 4-part story campaign (including the Storm Day finale).
+- Answer dispatch radio calls anytime in free roam to earn XP, rank up and
+  unlock vehicle upgrades and the golden hero livery.
+- Progress is saved locally only on this PC (3 save slots, no cloud).
+
+Safety & privacy
+----------------
+- Made for players under 15: no weapons, no blood, nobody ever gets hurt.
+- No chat, no ads, no in-app purchases and no data collection.

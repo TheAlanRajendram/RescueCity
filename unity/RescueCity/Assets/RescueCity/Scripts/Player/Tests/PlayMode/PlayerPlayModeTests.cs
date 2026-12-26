@@ -19,9 +19,17 @@ namespace RescueCity.Player.Tests
         ScriptedPlayerInput _input;
         PlayerDevInstaller _dev;
 
+        UnityEngine.SceneManagement.Scene _testScene;
+
         [UnitySetUp]
         public IEnumerator SetUp()
         {
+            var prev = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+            _testScene = UnityEngine.SceneManagement.SceneManager.CreateScene("PlayerTest_" + System.Guid.NewGuid().ToString("N"));
+            UnityEngine.SceneManagement.SceneManager.SetActiveScene(_testScene);
+            if (prev.isLoaded && prev != _testScene)
+                yield return UnityEngine.SceneManagement.SceneManager.UnloadSceneAsync(prev);
+
             GameServices.Clear();
             _boot = new GameObject("TestBootstrap");
             _boot.SetActive(false);
