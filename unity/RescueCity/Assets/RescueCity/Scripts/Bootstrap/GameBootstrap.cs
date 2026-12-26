@@ -49,6 +49,7 @@ namespace RescueCity.Bootstrap
             GameServices.Register<IGameState>(state);
             var ticker = gameObject.AddComponent<GameStateTicker>();
             ticker.state = state;
+            gameObject.AddComponent<VehicleHudFeeder>();
         }
 
         async void Start()
