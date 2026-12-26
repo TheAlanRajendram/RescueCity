@@ -42,3 +42,6 @@ unity/**/[Aa]ssets/[Ss]treamingAssets/aa/
 
 # Large third-party asset packs are re-downloadable; see unity/THIRD_PARTY.md
 unity/**/[Aa]ssets/ThirdParty/**/_Downloads/
+
+# Local scratch scripts for editor automation
+.agent/
