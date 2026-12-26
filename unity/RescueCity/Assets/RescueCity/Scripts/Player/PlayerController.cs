@@ -179,7 +179,7 @@ namespace RescueCity.Player
         void UpdateVehicle(bool control)
         {
             UsingTool = false;
-            var c = new VehicleControls { brake = 1f };
+            var c = VehicleControls.Parked;
             if (control)
             {
                 c = new VehicleControls
@@ -191,6 +191,7 @@ namespace RescueCity.Player
                 };
                 if (Input.Pressed(PlayerButton.Siren) && _vehicle.IsService) _vehicle.SirenOn = !_vehicle.SirenOn;
             }
+            _vehicle.Horn = control && Input.Held(PlayerButton.Horn);
             _vehicle.Controls = c;
         }
 
@@ -268,6 +269,7 @@ namespace RescueCity.Player
             if (!TryFindExit(_vehicle, out var pose)) return false;
             var v = _vehicle;
             v.Controls = VehicleControls.Parked;
+            v.Horn = false;
             v.Driver = DriverKind.None;
             Leave(pose.position, pose.rotation.eulerAngles.y);
             GameEvents.RaisePlayerExitedVehicle(v);
