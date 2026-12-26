@@ -225,11 +225,12 @@ namespace RescueCity.Vehicles
         void SetupLights()
         {
             bool pal = rig.paletteLamps;
-            _head = new LightGroup(rig.headlights, pal ? Color.white : new Color(1f, 0.95f, 0.82f));
-            _brakeLamps = new LightGroup(rig.brakeLights, pal ? Color.white : new Color(1f, 0.05f, 0.04f));
-            _reverse = new LightGroup(rig.reverseLights, pal ? Color.white : Color.white);
-            _red = new LightGroup(rig.sirenRed, pal ? Color.white : new Color(1f, 0.05f, 0.04f));
-            _blue = new LightGroup(rig.sirenBlue, pal ? Color.white : new Color(0.1f, 0.3f, 1f));
+            float baseLevel = pal ? LightLevels.Off : 0f;
+            _head = new LightGroup(rig.headlights, pal ? Color.white : new Color(1f, 0.95f, 0.82f), baseLevel);
+            _brakeLamps = new LightGroup(rig.brakeLights, pal ? Color.white : new Color(1f, 0.05f, 0.04f), baseLevel);
+            _reverse = new LightGroup(rig.reverseLights, Color.white, baseLevel);
+            _red = new LightGroup(rig.sirenRed, pal ? Color.white : new Color(1f, 0.05f, 0.04f), baseLevel);
+            _blue = new LightGroup(rig.sirenBlue, pal ? Color.white : new Color(0.1f, 0.3f, 1f), baseLevel);
             float off = pal ? LightLevels.Off : 0f;
             foreach (var g in new[] { _head, _brakeLamps, _reverse, _red, _blue }) g.Set(off);
 
@@ -256,7 +257,7 @@ namespace RescueCity.Vehicles
                 l.intensity = 6f;
             }
             _headLight = MakeLight("HeadlightBeam", new Color(1f, 0.94f, 0.82f), rig.body, new Vector3(0f, 1.0f, _spec.length / 2f + 0.2f));
-            _headLight.transform.localRotation = Quaternion.Euler(10f, 0f, 0f);
+            _headLight.transform.localRotation = Quaternion.Euler(6f, 0f, 0f);
             _headLight.type = LightType.Spot;
             _headLight.spotAngle = 80f;
             _headLight.innerSpotAngle = 40f;

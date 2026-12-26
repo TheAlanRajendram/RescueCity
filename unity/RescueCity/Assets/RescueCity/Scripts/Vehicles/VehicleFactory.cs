@@ -71,7 +71,7 @@ namespace RescueCity.Vehicles
                 v.gameObject.SetActive(true);
                 v.Teleport(position, heading);
             }
-            else v = Create(model, position, heading, color, transform);
+            else v = Create(model, position, heading, color, transform, _rng.Next(1000));
             _active.Add(v);
             return v;
         }
@@ -103,7 +103,7 @@ namespace RescueCity.Vehicles
         }
 
         /// <summary>Creates a vehicle GameObject: catalog art if the slot is filled, otherwise the procedural placeholder.</summary>
-        public static Vehicle Create(VehicleModel model, Vector3 position, float heading, Color paint, Transform parent)
+        public static Vehicle Create(VehicleModel model, Vector3 position, float heading, Color paint, Transform parent, int variant = 0)
         {
             var rot = WorldMath.HeadingToRotation(heading);
             var go = new GameObject($"Vehicle_{model}") { layer = Layers.Vehicle };
@@ -112,7 +112,7 @@ namespace RescueCity.Vehicles
 
             Transform visual;
             VehicleRig rig;
-            var art = PrefabCatalog.Instance.Instantiate(VehicleSpecs.CatalogKey(model), position, rot, go.transform);
+            var art = PrefabCatalog.Instance.Instantiate(VehicleSpecs.CatalogKey(model), position, rot, go.transform, variant);
             if (art)
             {
                 art.name = "Model";

@@ -9,13 +9,16 @@ namespace RescueCity.Vehicles
         static readonly int EmissionColor = Shader.PropertyToID("_EmissionColor");
         readonly List<Renderer> _renderers;
         readonly Color _tint;
+        readonly float _baseLevel;
         readonly MaterialPropertyBlock _mpb = new MaterialPropertyBlock();
         float _level = -1f;
 
-        public LightGroup(List<Renderer> renderers, Color tint)
+        /// <param name="baseLevel">Emission level the shared material already has; at that level no property block is used (keeps SRP batching).</param>
+        public LightGroup(List<Renderer> renderers, Color tint, float baseLevel = 0f)
         {
             _renderers = renderers ?? new List<Renderer>();
             _tint = tint;
+            _baseLevel = baseLevel;
         }
 
         public bool Empty => _renderers.Count == 0;
@@ -26,9 +29,14 @@ namespace RescueCity.Vehicles
         {
             if (Mathf.Approximately(level, _level)) return;
             _level = level;
-            _mpb.SetColor(EmissionColor, _tint * level);
+            bool plain = Mathf.Approximately(level, _baseLevel);
+            if (!plain) _mpb.SetColor(EmissionColor, _tint * level);
             foreach (var r in _renderers)
-                if (r) r.SetPropertyBlock(_mpb);
+            {
+                if (!r) continue;
+                if (plain) r.SetPropertyBlock(null);
+                else r.SetPropertyBlock(_mpb);
+            }
         }
     }
 }

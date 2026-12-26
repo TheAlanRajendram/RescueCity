@@ -100,7 +100,7 @@ namespace RescueCity.Vehicles
             float vf2 = wx * fx + wz * fz;
             vr = wx * fz - wz * fx;
             // While cornering normally, grip turns most of the lost sideways speed back into forward speed (arcade feel).
-            float grip = (c.handbrake ? 1.3f : s.grip) * (0.35f + 0.65f * health);
+            float grip = (c.handbrake ? 2.0f : s.grip) * (0.35f + 0.65f * health);
             float vrNew = vr * (float)Math.Exp(-grip * dt);
             if (Math.Abs(vf2) > 2f * Math.Abs(vr))
                 vf = Math.Sign(vf2) * (float)Math.Sqrt(vf2 * vf2 + (vr * vr - vrNew * vrNew) * (c.handbrake ? 0.3f : 0.9f));
