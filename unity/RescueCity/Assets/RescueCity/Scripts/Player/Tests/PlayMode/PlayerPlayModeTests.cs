@@ -301,6 +301,26 @@ namespace RescueCity.Player.Tests
         }
 
         [UnityTest]
+        public IEnumerator Walks_UpStairsAndRamp()
+        {
+            var o = _dev.Spawn.position;
+            var f = _dev.Spawn.rotation * Vector3.forward;
+            var r = _dev.Spawn.rotation * Vector3.right;
+            float yaw = _dev.Spawn.rotation.eulerAngles.y;
+
+            _player.Teleport(o - r * 21f - f * 2.5f, yaw * Mathf.Deg2Rad);
+            _player.CameraRig.SetView(yaw, 12f);
+            _input.Move = Vector2.up;
+            yield return new WaitForSeconds(2f);
+            Assert.AreEqual(1.44f, _player.transform.position.y, 0.1f, "climbed the stairs onto the platform");
+
+            _player.Teleport(o - r * 16f - f * 2.5f, yaw * Mathf.Deg2Rad);
+            _player.CameraRig.SetView(yaw, 12f);
+            yield return new WaitForSeconds(2f);
+            Assert.Greater(_player.transform.position.y, 1f, "walked up the ramp");
+        }
+
+        [UnityTest]
         public IEnumerator BindingOverrides_AppliedFromSettingsService()
         {
             var asset = PlayerControls.Load();

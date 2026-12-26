@@ -185,6 +185,12 @@ namespace RescueCity.Player
             {
                 Yaw = Mathf.Repeat(Yaw + look.x, 360f);
                 Pitch = Mathf.Clamp(Pitch + look.y, MinPitch, MaxPitch);
+                // CameraBehind on foot swings the camera back behind the character.
+                if (input != null && input.Held(PlayerButton.CameraBehind) && dt > 0f)
+                {
+                    Yaw = PlayerMath.DampAngle(Yaw, _player.transform.eulerAngles.y, 10f, dt);
+                    Pitch = PlayerMath.Damp(Pitch, 12f, 10f, dt);
+                }
             }
             UpdatePivots(dt);
         }
