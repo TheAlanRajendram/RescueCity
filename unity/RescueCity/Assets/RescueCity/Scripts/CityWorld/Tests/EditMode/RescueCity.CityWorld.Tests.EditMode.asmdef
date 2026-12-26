@@ -1,0 +1,26 @@
+{
+    "name": "RescueCity.CityWorld.Tests.EditMode",
+    "rootNamespace": "RescueCity.CityWorld.Tests",
+    "references": [
+        "RescueCity.Logic",
+        "RescueCity.Contracts",
+        "RescueCity.CityWorld",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
