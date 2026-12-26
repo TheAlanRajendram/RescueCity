@@ -110,7 +110,9 @@ namespace RescueCity.UI
         void EnsureEventSystem()
         {
             if (EventSystem.current || FindAnyObjectByType<EventSystem>()) return;
+            // Built inactive so the module never falls back to (and enables) its static default actions.
             var go = new GameObject("EventSystem");
+            go.SetActive(false);
             go.transform.SetParent(transform, false);
             go.AddComponent<EventSystem>();
             var module = go.AddComponent<InputSystemUIInputModule>();
@@ -132,6 +134,7 @@ namespace RescueCity.UI
                 var right = ui.FindAction("RightClick");
                 if (right != null) module.rightClick = InputActionReference.Create(right);
             }
+            go.SetActive(true);
         }
 
         void Subscribe()

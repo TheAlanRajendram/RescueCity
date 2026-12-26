@@ -25,12 +25,13 @@ namespace RescueCity.UI.Tests
 
         public override void Setup()
         {
+            // Earlier tests may leave a loaded Main scene with its own UI on the same panel. Remove it before the input
+            // fixture swaps the input system, so its actions are disabled in the real one (no stale state monitors).
+            foreach (var r in Object.FindObjectsByType<UiRoot>()) Object.DestroyImmediate(r.gameObject);
+            foreach (var es in Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>()) Object.DestroyImmediate(es.gameObject);
             base.Setup();
             _kb = InputSystem.AddDevice<Keyboard>();
             GameServices.Clear();
-            // Earlier tests may leave a loaded Main scene with its own UI on the same panel; remove it.
-            foreach (var r in Object.FindObjectsByType<UiRoot>()) Object.DestroyImmediate(r.gameObject);
-            foreach (var es in Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>()) Object.DestroyImmediate(es.gameObject);
             PlayerPrefs.DeleteKey(TestKey);
             UiInstaller.SettingsKey = TestKey;
             Time.timeScale = 1f;

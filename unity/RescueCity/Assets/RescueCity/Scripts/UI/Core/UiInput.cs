@@ -92,6 +92,15 @@ namespace RescueCity.UI
             _subscriptions.Clear();
             _choices.Disable();
             _choices.Dispose();
+            // Leave the shared Controls asset as we found it (no stale enabled actions across play sessions / tests).
+            foreach (var a in _enabledByUs) a.Disable();
+            _enabledByUs.Clear();
+            if (_uiMapEnabledByUs && Ui != null) Ui.Disable();
+            if (UsingFallback && Asset)
+            {
+                Asset.Disable();
+                UnityEngine.Object.Destroy(Asset);
+            }
         }
 
         public InputAction Action(string name)
@@ -104,18 +113,29 @@ namespace RescueCity.UI
 
         public static bool Pressed(InputAction a) => a != null && a.enabled && a.WasPressedThisFrame();
 
+        readonly HashSet<InputAction> _enabledByUs = new HashSet<InputAction>();
+        bool _uiMapEnabledByUs;
+
         public void EnsureEnabled(params string[] names)
         {
             foreach (var n in names)
             {
                 var a = Action(n);
-                if (a != null && !a.enabled) a.Enable();
+                if (a != null && !a.enabled)
+                {
+                    a.Enable();
+                    _enabledByUs.Add(a);
+                }
             }
         }
 
         public void EnableUiMap()
         {
-            if (Ui != null && !Ui.enabled) Ui.Enable();
+            if (Ui != null && !Ui.enabled)
+            {
+                Ui.Enable();
+                _uiMapEnabledByUs = true;
+            }
         }
 
         /// <summary>Polls devices; call once per frame.</summary>

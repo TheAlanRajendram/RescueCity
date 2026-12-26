@@ -2,7 +2,7 @@
    Reference resolution 1920x1080. Sizes: caption 16, body 20, label 24, heading 34, display 104. */
 
 .rc-root {
-    --panel: rgba(14, 22, 42, 0.82);
+    --panel: rgba(14, 22, 42, 0.92);
     --panel-solid: rgb(18, 27, 48);
     --panel-2: rgba(255, 255, 255, 0.07);
     --panel-3: rgba(255, 255, 255, 0.13);
