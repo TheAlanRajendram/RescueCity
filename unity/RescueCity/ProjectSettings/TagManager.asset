@@ -13,13 +13,13 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Ground
+  - Building
+  - Vehicle
+  - Character
+  - Interactable
+  - Prop
+  - Trigger
   - 
   - 
   - 
