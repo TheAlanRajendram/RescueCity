@@ -39,6 +39,7 @@ namespace RescueCity.Player.Dev
         public float TireHealth { get; set; } = 1f;
         public bool Persistent { get; set; }
         public string Tag { get; set; } = "";
+        public bool Horn { get; set; }
         public event Action<IVehicle, float, Vector3> Impacted;
 
         public static MockVehicle Create(VehicleModel model, Vector3 position, float headingDeg, Transform parent)

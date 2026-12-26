@@ -37,6 +37,8 @@ namespace RescueCity.Contracts
         float Length { get; }
         float Width { get; }
         bool SirenOn { get; set; }
+        /// <summary>True while the horn is held (audio reads it).</summary>
+        bool Horn { get; set; }
         /// <summary>1 = healthy tyres, lower after driving over spike strips.</summary>
         float TireHealth { get; set; }
         /// <summary>Stops despawning by traffic/cleanup systems (mission and player vehicles).</summary>
@@ -62,6 +64,8 @@ namespace RescueCity.Contracts
         float LadderPitch { get; set; }
         float LadderExtend { get; set; }
         Vector3 LadderTip { get; }
+        /// <summary>True when the ladder is raised or extended (the truck should not drive).</summary>
+        bool LadderDeployed { get; }
         /// <summary>Point on the truck where the hose connects.</summary>
         Transform HoseMount { get; }
     }
@@ -71,5 +75,11 @@ namespace RescueCity.Contracts
     {
         IVehicle Spawn(VehicleModel model, Vector3 position, float heading, Color? paint = null);
         void Despawn(IVehicle vehicle);
+
+        /// <summary>The parked/assigned police car, fire truck or ambulance (null if none).</summary>
+        IVehicle GetServiceVehicle(Role role);
+
+        /// <summary>Replaces the service vehicle with a fresh one at its station (unless the player is driving it).</summary>
+        IVehicle RespawnServiceVehicle(Role role);
     }
 }

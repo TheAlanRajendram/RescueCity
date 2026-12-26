@@ -25,6 +25,8 @@ namespace RescueCity.CityWorld
             return WorldMath.SpotToPose(s, GroundHeight(s.x, s.z));
         }
 
+        public bool PedestrianNavMeshReady => CityNavMesh.Ready;
+
         public Pose StationVehicleSpot(Role role)
         {
             var s = City.StationFor(role).vehicle;

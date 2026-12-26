@@ -10,6 +10,7 @@ namespace RescueCity.Contracts
         Transform Transform { get; }
         /// <summary>Position of the player or of the vehicle they are driving.</summary>
         Vector3 Position { get; }
+        /// <summary>Radians around +Y; forward = (sin h, 0, cos h).</summary>
         float Heading { get; }
         Role Role { get; }
         IVehicle Vehicle { get; }

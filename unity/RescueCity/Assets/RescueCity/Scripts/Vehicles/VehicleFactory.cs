@@ -153,6 +153,8 @@ namespace RescueCity.Vehicles
 
         // ------------------------------------------------------------------ service vehicles
 
+        public IVehicle GetServiceVehicle(Role role) => ServiceVehicle(role);
+
         public Vehicle ServiceVehicle(Role role) => _service.TryGetValue(role, out var v) && v ? v : null;
 
         public void SpawnServiceVehicles()

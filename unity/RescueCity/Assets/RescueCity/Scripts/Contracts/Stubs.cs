@@ -22,6 +22,7 @@ namespace RescueCity.Contracts.Stubs
         public SignalColor Signal(SignalAxis axis) => (SignalColor)Signals.State(axis == SignalAxis.EastWest);
         public Pose StationEntrance(Role role) => WorldMath.SpotToPose(City.StationFor(role).entrance);
         public Pose StationVehicleSpot(Role role) => WorldMath.SpotToPose(City.StationFor(role).vehicle);
+        public bool PedestrianNavMeshReady => false;
     }
 
     /// <summary>Prints HUD calls to the console (rate-limited for per-frame calls).</summary>

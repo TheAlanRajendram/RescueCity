@@ -26,6 +26,9 @@ namespace RescueCity.Contracts
 
         /// <summary>Where that service's vehicle is parked at its station.</summary>
         Pose StationVehicleSpot(Role role);
+
+        /// <summary>True once the pedestrian NavMesh (sidewalks, parks, crosswalks) is built. False when there is none.</summary>
+        bool PedestrianNavMeshReady { get; }
     }
 
     public static class WorldMath
