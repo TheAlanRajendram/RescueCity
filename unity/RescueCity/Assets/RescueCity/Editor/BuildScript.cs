@@ -34,6 +34,7 @@ namespace RescueCity.EditorTools
 
         public static BuildReport Build(string output, bool development)
         {
+            RuntimeMaterialsBuilder.BuildAll();
             SceneBuilder.BuildMain();
             PlayerSettings.companyName = "Rescue City";
             PlayerSettings.productName = "Rescue City";

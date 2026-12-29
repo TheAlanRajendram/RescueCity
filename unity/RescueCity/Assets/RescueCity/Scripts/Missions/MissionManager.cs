@@ -212,11 +212,18 @@ namespace RescueCity.Missions
 
             if (_runner.state == MissionState.Running)
             {
+                string extra = _runner.ctx.ExtraText;
+                if (string.IsNullOrEmpty(extra) && GameServices.TryGet<IMarkerService>(out var ms) && ms.GpsTarget != null && GameServices.TryGet<IPlayer>(out var pl))
+                {
+                    var tp = ms.GpsTarget.Position;
+                    float dist = Vector2.Distance(new Vector2(pl.Position.x, pl.Position.z), new Vector2(tp.x, tp.z));
+                    if (dist > 5f) extra = $"Follow the purple line on the map ({Mathf.RoundToInt(dist)} m)";
+                }
                 hud?.SetObjective(new ObjectiveInfo
                 {
                     title = _runner.def.title,
                     text = _runner.Objective,
-                    extra = _runner.ctx.ExtraText,
+                    extra = extra,
                     timer = _runner.timeLeft,
                     meter = _runner.ctx.MeterValue,
                     meterColor = _runner.ctx.MeterColor,
@@ -337,14 +344,14 @@ namespace RescueCity.Missions
         {
             int idx = gs.Progress.story;
             if (idx == _shownStoryIdx) return;
-            _shownStoryIdx = idx;
             if (!GameServices.TryGet<IMarkerService>(out var ms) || !GameServices.TryGet<IWorldQuery>(out var world)) return;
             if (_storyMarker != null) { ms.Remove(_storyMarker); _storyMarker = null; }
             if (idx >= 0 && idx < _story.Count)
             {
                 var pos = world.StationEntrance(_story[idx].role).position;
-                _storyMarker = ms.Add(new MarkerSpec { position = pos, color = new Color(1f, 0.77f, 0.19f), icon = "*", radius = 2.2f, gps = false, style = MarkerStyle.Station });
+                _storyMarker = ms.Add(new MarkerSpec { position = pos, color = new Color(1f, 0.77f, 0.19f), icon = "★", radius = 2.4f, gps = false, style = MarkerStyle.Station });
             }
+            _shownStoryIdx = idx;
         }
 
         async System.Threading.Tasks.Task OpenStationAsync(Role role, string stationName)

@@ -91,9 +91,17 @@ namespace RescueCity.Look
 
         void SetupSky()
         {
-            var shader = Shader.Find("Skybox/Procedural");
-            if (!shader) return;
-            _sky = new Material(shader);
+            var tpl = Resources.Load<Material>("RescueCity/Materials/ProceduralSky");
+            if (tpl)
+            {
+                _sky = new Material(tpl);
+            }
+            else
+            {
+                var shader = Shader.Find("Skybox/Procedural");
+                if (!shader) return;
+                _sky = new Material(shader);
+            }
             _sky.SetFloat("_SunSize", 0.035f);
             _sky.SetFloat("_SunSizeConvergence", 6f);
             RenderSettings.skybox = _sky;
@@ -165,10 +173,11 @@ namespace RescueCity.Look
             ren.velocityScale = 0.04f;
             ren.shadowCastingMode = ShadowCastingMode.Off;
             ren.receiveShadows = false;
-            var shader = Shader.Find("Universal Render Pipeline/Particles/Unlit") ?? Shader.Find("Particles/Standard Unlit");
-            if (shader)
+            var tpl = Resources.Load<Material>("RescueCity/Materials/ParticleAlpha");
+            var shader = tpl ? null : (Shader.Find("Universal Render Pipeline/Particles/Unlit") ?? Shader.Find("Particles/Standard Unlit"));
+            var mat = tpl ? new Material(tpl) : shader ? new Material(shader) : null;
+            if (mat)
             {
-                var mat = new Material(shader);
                 var tex = CreateRaindropTexture();
                 if (mat.HasProperty("_BaseMap")) mat.SetTexture("_BaseMap", tex);
                 if (mat.HasProperty("_MainTex")) mat.SetTexture("_MainTex", tex);

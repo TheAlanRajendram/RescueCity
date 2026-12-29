@@ -25,9 +25,11 @@ namespace RescueCity.Missions.Content
         void Awake()
         {
             _dotTex = CreateSoftDot();
-            var shader = Shader.Find("Universal Render Pipeline/Particles/Unlit") ?? Shader.Find("Particles/Standard Unlit");
-            _softMat = MakeParticleMat(shader, _dotTex, true);
-            _waterMat = MakeParticleMat(shader, _dotTex, false);
+            var addTpl = Resources.Load<Material>("RescueCity/Materials/ParticleAdditive");
+            var alphaTpl = Resources.Load<Material>("RescueCity/Materials/ParticleAlpha");
+            var shader = addTpl || alphaTpl ? null : (Shader.Find("Universal Render Pipeline/Particles/Unlit") ?? Shader.Find("Particles/Standard Unlit"));
+            _softMat = MakeParticleMat(addTpl, shader, _dotTex, true);
+            _waterMat = MakeParticleMat(alphaTpl, shader, _dotTex, false);
 
             _fire = MakePs("Flames", _softMat, 800, 0.7f, 2.2f);
             _smoke = MakePs("Smoke", _waterMat, 400, 3.2f, 4.5f);
@@ -51,9 +53,22 @@ namespace RescueCity.Missions.Content
             _hose.positionCount = 11;
             _hose.startWidth = 0.09f;
             _hose.endWidth = 0.09f;
-            var litShader = Shader.Find("Universal Render Pipeline/Unlit") ?? Shader.Find("Standard");
-            _hoseMat = new Material(litShader) { color = new Color(0.92f, 0.85f, 0.62f) };
-            _hose.material = _hoseMat;
+            var hoseTpl = Resources.Load<Material>("RescueCity/Materials/HoseLine");
+            if (hoseTpl)
+            {
+                _hoseMat = new Material(hoseTpl);
+            }
+            else
+            {
+                var litShader = Shader.Find("Universal Render Pipeline/Unlit") ?? Shader.Find("Standard");
+                if (litShader) _hoseMat = new Material(litShader);
+            }
+            if (_hoseMat)
+            {
+                if (_hoseMat.HasProperty("_BaseColor")) _hoseMat.SetColor("_BaseColor", new Color(0.92f, 0.85f, 0.62f));
+                _hoseMat.color = new Color(0.92f, 0.85f, 0.62f);
+                _hose.material = _hoseMat;
+            }
             _hose.enabled = false;
         }
 
@@ -74,9 +89,10 @@ namespace RescueCity.Missions.Content
             return tex;
         }
 
-        static Material MakeParticleMat(Shader shader, Texture2D tex, bool additive)
+        static Material MakeParticleMat(Material template, Shader fallbackShader, Texture2D tex, bool additive)
         {
-            var m = new Material(shader);
+            var m = template ? new Material(template) : fallbackShader ? new Material(fallbackShader) : null;
+            if (!m) return null;
             if (m.HasProperty("_BaseMap")) m.SetTexture("_BaseMap", tex);
             if (m.HasProperty("_MainTex")) m.SetTexture("_MainTex", tex);
             if (m.HasProperty("_Surface")) m.SetFloat("_Surface", 1f);
