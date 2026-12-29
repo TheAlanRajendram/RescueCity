@@ -21,19 +21,38 @@ namespace RescueCity.Player
             inputGo.transform.SetParent(root.transform, false);
             var input = inputGo.AddComponent<PlayerInputService>();
 
-            var character = new GameObject("PlayerCharacter");
-            character.transform.SetParent(root.transform, false);
-            character.AddComponent<CharacterController>();
-            var player = character.AddComponent<PlayerController>();
-            player.Input = input.Input;
+            GameServices.TryGet<IWorldQuery>(out var world);
 
-            if (GameServices.TryGet<IWorldQuery>(out var world)) player.SpawnAt(world.StationEntrance(Role.Police));
+            PlayerController CreateHero(Role role, string name)
+            {
+                var go = new GameObject(name);
+                go.transform.SetParent(root.transform, false);
+                go.AddComponent<CharacterController>();
+                var c = go.AddComponent<PlayerController>();
+                c.Input = input.Input;
+                c.SetRole(role);
+                if (world != null) c.SpawnAt(world.StationEntrance(role));
+                return c;
+            }
+
+            var police = CreateHero(Role.Police, "Hero_Police_Maya");
+            var fire = CreateHero(Role.Fire, "Hero_Fire_Sam");
+            var medic = CreateHero(Role.Medic, "Hero_EMT_Leo");
 
             var rigGo = new GameObject("PlayerCameraRig");
             rigGo.transform.SetParent(root.transform, false);
-            rigGo.AddComponent<PlayerCameraRig>().Init(player);
+            var rig = rigGo.AddComponent<PlayerCameraRig>();
+            rig.Init(police);
+            fire.CameraRig = rig;
+            medic.CameraRig = rig;
 
-            GameServices.Register<IPlayer>(player);
+            var rosterGo = new GameObject("CharacterRoster");
+            rosterGo.transform.SetParent(root.transform, false);
+            var roster = rosterGo.AddComponent<CharacterRoster>();
+            roster.Init(rig, police, fire, medic);
+
+            GameServices.Register<IPlayer>(police);
+            GameServices.Register<ICharacterRoster>(roster);
         }
     }
 }

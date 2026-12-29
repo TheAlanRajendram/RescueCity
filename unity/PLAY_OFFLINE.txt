@@ -10,6 +10,11 @@ How to play
 
 Controls
 --------
+Switch hero (each keeps their own spot & brings their car next to you):
+  1 ................................. Officer Maya (Police Officer)
+  2 ................................. Firefighter Sam (Firefighter)
+  3 ................................. EMT Leo (EMT / Ambulance)
+
 On foot:
   WASD / Arrow keys / Left stick .... Walk
   Shift ............................. Run

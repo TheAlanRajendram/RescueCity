@@ -40,6 +40,11 @@ namespace RescueCity.Player
         public IPlayerInput Input { get; set; }
         public PlayerCameraRig CameraRig { get; set; }
         public PlayerVisual Visual { get; private set; }
+        /// <summary>False for inactive heroes standing in the world while another character is controlled.</summary>
+        public bool IsActive { get; set; } = true;
+        /// <summary>False in multi-character mode so each hero keeps their own uniform when driving any vehicle.</summary>
+        public bool ChangeRoleOnVehicleEnter { get; set; } = true;
+        public string CharacterName { get; set; } = "";
 
         public Transform Transform => transform;
         public Vector3 Position => VehicleAlive ? _vehicle.Transform.position : transform.position;
@@ -91,13 +96,16 @@ namespace RescueCity.Player
             if (dt <= 0f) return;
             if (_vehicle != null && !VehicleAlive) DetachFromLostVehicle();
 
-            bool control = Playing && !InputLocked && Input != null;
+            bool control = IsActive && Playing && !InputLocked && Input != null;
             bool interact = control && Input.Pressed(PlayerButton.Interact);
 
-            if (_vehicle != null) UpdateVehicle(control);
+            if (_vehicle != null)
+            {
+                if (IsActive) UpdateVehicle(control);
+            }
             else UpdateFoot(dt, control);
 
-            UpdateInteraction(control, interact);
+            if (IsActive) UpdateInteraction(control, interact);
 
             float speed = InVehicle ? 0f : new Vector2(_cc.velocity.x, _cc.velocity.z).magnitude;
             Visual.Tick(speed, _grounded, InVehicle, UsingTool, dt);
@@ -251,10 +259,10 @@ namespace RescueCity.Player
             UsingTool = false;
             _cc.enabled = false;
             Visual.SetVisible(false);
-            if (vehicle.IsService) SetRole(vehicle.ServiceRole);
+            if (ChangeRoleOnVehicleEnter && vehicle.IsService) SetRole(vehicle.ServiceRole);
             LateUpdate();
-            if (CameraRig) CameraRig.OnEnterVehicle(vehicle);
-            GameEvents.RaisePlayerEnteredVehicle(vehicle);
+            if (IsActive && CameraRig) CameraRig.OnEnterVehicle(vehicle);
+            if (IsActive) GameEvents.RaisePlayerEnteredVehicle(vehicle);
             return true;
         }
 
@@ -337,6 +345,23 @@ namespace RescueCity.Player
                 _vy = 0f;
             }
             if (CameraRig) CameraRig.Snap();
+        }
+
+        public void ClearPromptCache()
+        {
+            _prompt = null;
+            _promptHud = null;
+        }
+
+        public void ParkAndIdle()
+        {
+            UsingTool = false;
+            _velocity = Vector3.zero;
+            if (VehicleAlive)
+            {
+                _vehicle.Controls = VehicleControls.Parked;
+                _vehicle.Horn = false;
+            }
         }
 
         public void SetLeash(Vector3? anchor, float length)

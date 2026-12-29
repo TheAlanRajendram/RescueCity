@@ -14,8 +14,8 @@ namespace RescueCity.UI
         public static readonly Color Medic = Hex("#18c37e");
 
         public static Color ColorOf(Role r) => r == Role.Police ? Police : r == Role.Fire ? Fire : Medic;
-        public static string NameOf(Role r) => r == Role.Police ? "Police" : r == Role.Fire ? "Fire" : "Ambulance";
-        public static string TitleOf(Role r) => r == Role.Police ? "Police Officer" : r == Role.Fire ? "Firefighter" : "Paramedic";
+        public static string NameOf(Role r) => r == Role.Police ? "Police" : r == Role.Fire ? "Fire" : "EMT";
+        public static string TitleOf(Role r) => r == Role.Police ? "Officer Maya • Police" : r == Role.Fire ? "Firefighter Sam • Fire" : "EMT Leo • Ambulance";
         public static IconKind IconOf(Role r) => r == Role.Police ? IconKind.Police : r == Role.Fire ? IconKind.Fire : IconKind.Medic;
         public static string ClassOf(Role r) => r == Role.Police ? "role-police" : r == Role.Fire ? "role-fire" : "role-medic";
         public static string StationLetter(Role r) => r == Role.Police ? "P" : r == Role.Fire ? "F" : "H";

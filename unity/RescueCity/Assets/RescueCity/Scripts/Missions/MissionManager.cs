@@ -158,6 +158,8 @@ namespace RescueCity.Missions
 
             _lastFactory = factory;
             var def = factory();
+            if (GameServices.TryGet<ICharacterRoster>(out var roster) && roster.ActiveRole != def.role)
+                roster.SwitchTo(def.role, true);
             var rt = new MissionRuntime(this);
             _runner = new MissionRunner<MissionRuntime>(def, rt);
             GameEvents.RaiseMissionStarted(def.title, def.role);
@@ -367,11 +369,12 @@ namespace RescueCity.Missions
                 choices.Add($"Story: {st.title}");
                 actions.Add(() => StartMission(st.create));
             }
-            choices.Add($"Go on duty ({role})");
+            string heroName = role == Role.Police ? "Officer Maya (Police)" : role == Role.Fire ? "Firefighter Sam (Fire)" : "EMT Leo (EMT)";
+            choices.Add($"Switch to {heroName}");
             actions.Add(() =>
             {
-                if (GameServices.TryGet<IPlayer>(out var pl)) pl.SetRole(role);
-                GameEvents.RaiseToast($"You are now on duty as {role}!", ToastKind.Good);
+                if (GameServices.TryGet<ICharacterRoster>(out var roster)) roster.SwitchTo(role, true);
+                else if (GameServices.TryGet<IPlayer>(out var pl)) pl.SetRole(role);
             });
             choices.Add("Get a fresh vehicle outside");
             actions.Add(() =>

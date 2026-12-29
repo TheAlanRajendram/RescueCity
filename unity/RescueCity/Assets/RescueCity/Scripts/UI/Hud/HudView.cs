@@ -383,9 +383,9 @@ namespace RescueCity.UI
             }
             SetText(_rankLabel, rankTitle ?? "");
             _xpFill.style.width = Length.Percent(Mathf.Clamp01(rankProgress) * 100f);
-            SetText(_levels[0], $"Lv {policeLevel}");
-            SetText(_levels[1], $"Lv {fireLevel}");
-            SetText(_levels[2], $"Lv {medicLevel}");
+            SetText(_levels[0], $"[1] Police Lv {policeLevel}");
+            SetText(_levels[1], $"[2] Fire Lv {fireLevel}");
+            SetText(_levels[2], $"[3] EMT Lv {medicLevel}");
         }
 
         public void SetXpText(int totalXp) => SetText(_xpText, $"{totalXp} XP");

@@ -117,6 +117,8 @@ namespace RescueCity.Missions.Content
                 },
                 enter = (c, _) =>
                 {
+                    if (GameServices.TryGet<ICharacterRoster>(out var roster) && roster.ActiveRole != role)
+                        roster.SwitchTo(role, true);
                     if (!GameServices.TryGet<IPlayer>(out var pl) || !GameServices.TryGet<IVehicleFactory>(out var vf)) return;
                     if (pl.InVehicle && pl.Vehicle.IsService && pl.Vehicle.ServiceRole == role) return;
                     var v = vf.GetServiceVehicle(role);

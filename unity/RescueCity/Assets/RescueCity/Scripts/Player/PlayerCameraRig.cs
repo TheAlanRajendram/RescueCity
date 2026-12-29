@@ -148,6 +148,24 @@ namespace RescueCity.Player
             _lookTimer = RecenterDelay;
         }
 
+        public void SetTarget(PlayerController player)
+        {
+            if (!player) return;
+            _player = player;
+            player.CameraRig = this;
+            if (player.InVehicle && player.Vehicle != null)
+            {
+                _carDist = PlayerMath.ChaseDistance(player.Vehicle.Length, 0f);
+                _carFollow.CameraDistance = _carDist;
+                SetActive(true);
+            }
+            else
+            {
+                SetActive(false);
+            }
+            Snap();
+        }
+
         /// <summary>Puts the camera behind the player / vehicle immediately (after teleports).</summary>
         public void Snap()
         {

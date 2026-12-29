@@ -812,7 +812,7 @@ namespace RescueCity.UI
             scroll.AddToClassList("help-scroll");
             card.Add(scroll);
             var c = scroll.contentContainer;
-            UiKit.Text(c, "You are the hero of Rescue City! Walk up to a <b>police car</b>, <b>fire truck</b> or <b>ambulance</b> and jump in – your uniform changes to match. Answer dispatch calls on the radio, or visit a station for story missions.", "card__text");
+            UiKit.Text(c, "Play as <b>3 heroes</b> in Rescue City: press <b>1</b> for Officer Maya (Police), <b>2</b> for Firefighter Sam (Fire), or <b>3</b> for EMT Leo (EMT). Each hero stays where you leave them, and switching brings their vehicle right next to you!", "card__text");
 
             var grid = UiKit.Div(c, "help-grid");
             ControlsBox(grid, "On foot", IconKind.Walk, ("Move", "Walk"), ("Sprint", "Run"), ("Handbrake", "Jump"), ("Interact", "Talk, enter vehicle, use"), ("Use", "Spray hose / use tool"));

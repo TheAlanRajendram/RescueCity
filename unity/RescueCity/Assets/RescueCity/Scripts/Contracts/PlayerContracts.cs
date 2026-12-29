@@ -41,6 +41,16 @@ namespace RescueCity.Contracts
         void Use();
     }
 
+    /// <summary>Registry of the 3 distinct playable heroes (Police Officer, Firefighter, EMT).</summary>
+    public interface ICharacterRoster
+    {
+        Role ActiveRole { get; }
+        IPlayer GetCharacter(Role role);
+        /// <summary>Switches control and camera to that hero; optionally brings their service vehicle next to them.</summary>
+        bool SwitchTo(Role role, bool bringVehicle = true);
+        event Action<Role, IPlayer> ActiveChanged;
+    }
+
     /// <summary>Registry of interactables. Implemented by the Player stream (stub available).</summary>
     public interface IInteractionRegistry
     {

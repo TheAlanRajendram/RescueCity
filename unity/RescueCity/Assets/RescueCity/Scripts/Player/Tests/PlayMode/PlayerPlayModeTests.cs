@@ -153,8 +153,8 @@ namespace RescueCity.Player.Tests
                 Assert.AreSame(car, _player.Vehicle);
                 Assert.AreEqual(DriverKind.Player, car.Driver);
                 Assert.IsTrue(car.Persistent);
-                Assert.AreEqual(Role.Police, _player.Role, "service vehicle sets the role");
-                Assert.AreEqual(Role.Police, changed);
+                Assert.AreEqual(Role.Medic, _player.Role, "hero keeps their own identity in multi-character mode");
+                Assert.IsNull(changed);
                 Assert.AreSame(car, entered);
                 Assert.IsFalse(_player.Visual.Visible);
                 Assert.Less(Flat(_player.Position, car.transform.position), 0.01f);
@@ -245,7 +245,7 @@ namespace RescueCity.Player.Tests
         }
 
         [UnityTest]
-        public IEnumerator FireTruck_SwitchesToFirefighterUniform()
+        public IEnumerator FireTruck_KeepsHeroIdentity()
         {
             Role? changed = null;
             System.Action<Role> onRole = r => changed = r;
@@ -253,9 +253,9 @@ namespace RescueCity.Player.Tests
             Assert.IsTrue(_player.EnterVehicle(_dev.FireTruck));
             GameEvents.RoleChanged -= onRole;
             yield return null;
-            Assert.AreEqual(Role.Fire, _player.Role);
-            Assert.AreEqual(Role.Fire, changed);
-            Assert.AreEqual(Role.Fire, _player.Visual.Role);
+            Assert.AreEqual(Role.Police, _player.Role);
+            Assert.IsNull(changed);
+            Assert.AreEqual(Role.Police, _player.Visual.Role);
             Assert.IsFalse(_player.EnterVehicle(_dev.Ambulance), "already driving");
         }
 
